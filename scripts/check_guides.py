@@ -66,7 +66,11 @@ for f in files:
             problems.append(f"{rel}: missing anchor {target}")
 
 # Every indexed article is listed in its folder index and in the A-Z index; titles are unique.
+# The A-Z index is split into one page per letter (topics/<letter>.md) so no
+# single page is too large to load; an entry there links one level up.
 topics = open(os.path.join(ROOT, "topics.md"), encoding="utf-8").read()
+for letter_page in sorted(glob.glob(os.path.join(ROOT, "topics", "*.md"))):
+    topics += open(letter_page, encoding="utf-8").read().replace("](../", "](")
 titles = {}
 for folder in INDEXED:
     base = os.path.join(ROOT, folder)

@@ -1,0 +1,120 @@
+# Smarter.Poker feature index: W
+
+[Feature index](../topics.md) · [All guides](../README.md)
+
+[A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · **W**
+
+110 entries starting with W. For a private table, hand or account, follow the instructions using your own signed-in profile.
+
+- [Waitlist](../manual/finding-your-first-table.md#waitlist) · Finding your first table
+- [Waitlist](../manual/using-club-commander-at-a-live-venue.md#waitlist) · Using Club Commander at a live venue
+- [Wallet](../manual/reading-a-wallet-or-cashier-record.md#wallet) · Reading a wallet or cashier record
+- [Warmup and cooldown](../manual/planning-and-reviewing-a-session.md#warmup-and-cooldown) · Planning and reviewing a session
+- [Watch page](../manual/video-study-and-player-discovery.md#watch-page) · Video study and player discovery
+- [Weak Spot Autopilot](../manual/building-a-repeatable-training-session.md#weak-spot-autopilot) · Building a repeatable training session
+- [Weakness scanner](../manual/reading-progress-without-chasing-a-score.md#weakness-scanner) · Reading progress without chasing a score
+- [Weekly Wire](../manual/reading-the-magazine-and-weekly-wire.md#weekly-wire) · Reading the magazine and Weekly Wire
+- [Welcome messages](../manual/running-the-membership-desk.md#welcome-messages) · Running the membership desk
+- [What are message requests in Messenger and how do I review them?](../features/messages-posts-and-community-pages/message-requests.md) · Feature article
+- [What bet size gets all the chips in by the river?](../tools/geometric-bet-calculator.md) · Tool article
+- [What can a poker quiz score tell me?](../tools/poker-iq-test.md) · Tool article
+- [What can I do from the Poker Arena home screen?](../features/finding-your-first-table/arena-home.md) · Feature article
+- [What can I see and do on a community page?](../features/messages-posts-and-community-pages/community-page.md) · Feature article
+- [What changes a tournament decision?](../tournaments.md) · Field guide
+- [What do the numbers on the Smarter HUD mean in Poker Arena?](../features/checking-changes-and-personal-progress/smarter-hud.md) · Feature article
+- [What do the Poker Arena Terms of Service cover?](../features/publishing-club-information-responsibly/terms-of-service.md) · Feature article
+- [What do the Preflop Charts achievements measure?](../features/memory-charts-and-coaching/chart-achievements.md) · Feature article
+- [What do training milestones in World Hub mean?](../features/reading-progress-without-chasing-a-score/milestones.md) · Feature article
+- [What does a Club Commander venue details page tell me?](../features/using-club-commander-at-a-live-venue/venue-details.md) · Feature article
+- [What does a guaranteed prize pool mean on the Smarter.Poker tournament listings?](../features/following-a-tournament-calendar/guarantees.md) · Feature article
+- [What does a home game host's listing show and how do I request a seat?](../features/finding-and-hosting-a-home-game/host-listing.md) · Feature article
+- [What does a host do when nine people want eight seats?](../articles/home-games.md) · In depth
+- [What does a Lightning pool link open in Poker Arena?](../features/opening-the-right-invitation-or-shared-link/lightning-pool-links.md) · Feature article
+- [What does a poker room's venue page show and how do I confirm the details?](../features/finding-a-room-and-following-a-tour/venue-page.md) · Feature article
+- [What does a poker tour's detail page show?](../features/finding-a-room-and-following-a-tour/tour-detail.md) · Feature article
+- [What does a shared Poker Academy certificate show?](../features/poker-academy-from-the-first-lesson-to-a-study-group/certificate.md) · Feature article
+- [What does Club Commander do for a live poker venue?](../features/player-tools-and-live-room-displays/club-commander-for-venues.md) · Feature article
+- [What does each card in the Poker Arena Rewards Center open?](../features/a-first-visit-to-the-rewards-center/rewards.md) · Feature article
+- [What does my Club Commander player profile show a venue?](../features/using-club-commander-at-a-live-venue/player-profile.md) · Feature article
+- [What does my own Smarter.Poker profile look like to other players?](../features/getting-oriented-in-world-hub/profile.md) · Feature article
+- [What does My Venues show for card rooms where I work?](../features/getting-oriented-in-world-hub/my-venues.md) · Feature article
+- [What does Rabbit Hunt show after a hand in Poker Arena?](../features/publishing-club-information-responsibly/rabbit-hunt.md) · Feature article
+- [What does stack-to-pot ratio tell me on the flop?](../tools/spr-calculator.md) · Tool article
+- [What does the Training feed show and how should I use it?](../features/preparing-for-a-tournament-with-other-players/training-feed.md) · Feature article
+- [What does VIP membership include and how do I view the plans?](../features/shopping-rewards-and-membership/vip-membership.md) · Feature article
+- [What happens after I scan a poker receipt?](../articles/receipts.md) · In depth
+- [What happens if someone raises after I select a pre-action?](../articles/preactions.md) · In depth
+- [What happens when I am moved to a new table in a Poker Arena tournament?](../features/planning-a-club-night/multi-table-events.md) · Feature article
+- [What is a fair way to chop a tournament?](../tools/chop-calculator.md) · Tool article
+- [What is a squad in Club Commander and how do I find mine?](../features/using-club-commander-at-a-live-venue/squads.md) · Feature article
+- [What is a stop and go, and how does it compare with shoving preflop?](../features/multi-table-tournaments-practice-exercises/stop-and-go.md) · Feature article
+- [What is a Training Clinic and how do I use one?](../features/building-a-repeatable-training-session/clinic.md) · Feature article
+- [What is Course 2 in the Poker Academy and how do I open it?](../features/poker-academy-from-the-first-lesson-to-a-study-group/course-two.md) · Feature article
+- [What is my tournament stack worth in prize money?](../tools/icm-calculator.md) · Tool article
+- [What is the Club Operations page in Poker Arena?](../features/running-the-membership-desk/operations-center.md) · Feature article
+- [What is the Community Center in Poker Arena and how do I use it?](../features/how-club-members-stay-in-touch/community.md) · Feature article
+- [What is the difference between a friend invitation and a club invitation on Smarter.Poker?](../features/opening-the-right-invitation-or-shared-link/friends-and-users.md) · Feature article
+- [What is the difference between a top-up, a rebuy and an add-on?](../articles/automatic.md) · In depth
+- [What is the difference between raising to nine and adding nine in Limp-Raise Math?](../features/spins-and-sit-and-go-practice-exercises/limp-raise-math.md) · Feature article
+- [What is the Famous finals archive and what can I do there?](../features/preparing-for-a-tournament-with-other-players/famous-finals.md) · Feature article
+- [What is the Virtual Sandbox and when should I use it instead of a graded drill?](../features/memory-charts-and-coaching/sandbox.md) · Feature article
+- [What is the Weekly Wire and how do I use it to plan a study week?](../features/reading-the-magazine-and-weekly-wire/weekly-wire.md) · Feature article
+- [What makes a flop wet or dry?](../tools/board-texture-analyzer.md) · Tool article
+- [What price does the small blind get when everyone folds?](../tools/blind-vs-blind-calculator.md) · Tool article
+- [What records should a poker player keep for taxes?](../tools/poker-tax-calculator.md) · Tool article
+- [What should a club manager check at a shift handoff?](../articles/operator.md) · In depth
+- [What should I check before sharing a hand replay or profile from Poker Arena?](../features/publishing-club-information-responsibly/privacy.md) · Feature article
+- [What should I check on a Club Shop item page before I confirm?](../features/shopping-rewards-and-membership/club-item-detail.md) · Feature article
+- [What should I check on a club's home page in Poker Arena?](../features/finding-your-first-table/club-home.md) · Feature article
+- [What should I check on a Merch Store product page before adding to cart?](../features/shopping-rewards-and-membership/product-view.md) · Feature article
+- [What should I do before and after a poker session?](../tools/warmup-cooldown-routine.md) · Tool article
+- [What should I do if Smarter.Poker says it is not available in my region?](../features/opening-the-right-invitation-or-shared-link/location-restrictions.md) · Feature article
+- [What should I do if there is a dispute at a live poker table?](../features/following-a-tournament-calendar/disputes-at-a-venue.md) · Feature article
+- [What should I do on my first visit to a live poker room?](../features/following-a-tournament-calendar/first-visit.md) · Feature article
+- [What should I see between joining a waitlist and taking a seat?](../articles/room-arrival.md) · In depth
+- [When can I treat my chip share as my share of the prize in Chip Lead Math?](../features/spins-and-sit-and-go-practice-exercises/chip-lead-math.md) · Feature article
+- [When do I use the settlement dashboard or Settlement History in Poker Arena?](../features/reading-a-wallet-or-cashier-record/settlement-dashboard-and-history.md) · Feature article
+- [When is moving all-in with ten big blinds correct?](../tools/push-fold-calculator.md) · Tool article
+- [When should I take a shot at higher stakes?](../tools/shot-taking-calculator.md) · Tool article
+- [Where are performance heatmaps, and how do I read position results?](../features/reading-progress-without-chasing-a-score/performance-heatmaps.md) · Feature article
+- [Where are the account settings in World Hub and what does each section do?](../features/getting-oriented-in-world-hub/settings.md) · Feature article
+- [Where can I look up a specific Hold'em matchup?](../tools/holdem-matchups.md) · Tool article
+- [Where did Bankroll coaching go, and how do I use the report it opens?](../features/reading-progress-without-chasing-a-score/bankroll-coaching.md) · Feature article
+- [Where did my club item, gift or merchandise order go?](../articles/market.md) · In depth
+- [Where did the Hand analyzer go, and how do I review a hand now?](../features/making-sense-of-hand-analysis-and-solver-results/hand-analyzer.md) · Feature article
+- [Where do I check my own seat and entry in a live tournament?](../features/using-club-commander-at-a-live-venue/my-tournament-status.md) · Feature article
+- [Where do I find answers to common Club Commander questions?](../features/using-club-commander-at-a-live-venue/frequently-asked-questions.md) · Feature article
+- [Where do I find my Marketplace order history?](../features/shopping-rewards-and-membership/orders.md) · Feature article
+- [Where do I find the clubs and pages I already belong to in World Hub?](../features/getting-oriented-in-world-hub/my-clubs.md) · Feature article
+- [Where do I find the rules, terms and privacy policy for Smarter.Poker?](../features/how-to-cite-and-share-a-poker-resource/rules-terms-and-privacy.md) · Feature article
+- [Where do I find the rules that apply to a Poker Arena promotion?](../features/publishing-club-information-responsibly/promotion-rules.md) · Feature article
+- [Where do I see messages from a poker room in Club Commander?](../features/using-club-commander-at-a-live-venue/commander-alerts.md) · Feature article
+- [Where do I start in the Poker Academy if I am new to poker?](../features/poker-academy-from-the-first-lesson-to-a-study-group/poker-academy.md) · Feature article
+- [Where should a first-time player begin in Poker Academy?](../articles/study.md) · In depth
+- [Which bounties can be won in a three-way all-in?](../features/multi-table-tournaments-practice-exercises/multiway-bounties.md) · Feature article
+- [Which name, notes and statistics can other players see?](../articles/identity.md) · In depth
+- [Which ratios stay the same when the blinds change but the chips do not in Spin Math Challenge?](../features/spins-and-sit-and-go-practice-exercises/spin-math-challenge.md) · Feature article
+- [Who benefits when two players go all in with equal prizes left in Equal Payout Survival?](../features/spins-and-sit-and-go-practice-exercises/equal-payout-survival.md) · Feature article
+- [Who posts the small blind and who acts first in heads-up play?](../features/multi-table-tournaments-practice-exercises/heads-up-duel.md) · Feature article
+- [Who wins when two players hold the same pair?](../tools/who-wins-calculator.md) · Tool article
+- [Who wins](../manual/calculating-a-price-at-the-table.md#who-wins) · Calculating a price at the table
+- [Why can two preflop charts give different answers for ace-jack?](../articles/charts.md) · In depth
+- [Why did my bankroll rise when my session lost money?](../articles/bankroll.md) · In depth
+- [Why do club and union reports show different totals?](../articles/reports.md) · In depth
+- [Why do continuation-bet and showdown percentages look so different?](../articles/postflop-hud.md) · In depth
+- [Why do good players fold aces in a satellite?](../tools/satellite-calculator.md) · Tool article
+- [Why does an old shared sandbox link on Smarter.Poker no longer open?](../features/opening-the-right-invitation-or-shared-link/older-sandbox-links.md) · Feature article
+- [Why does my equity against a range change with the weighting in the Range Equity game?](../features/advanced-decisions-practice-exercises/range-equity.md) · Feature article
+- [Why does my stack get shallower when my chip count stays the same in Blind Level Shifts?](../features/spins-and-sit-and-go-practice-exercises/blind-level-shifts.md) · Feature article
+- [Why is a completed challenge missing from the rewards I can use?](../articles/rewards.md) · In depth
+- [Why should I fold more near the money?](../tools/bubble-factor-calculator.md) · Tool article
+- [Win rate](../manual/planning-and-reviewing-a-session.md#win-rate) · Planning and reviewing a session
+- [Winners tilt](../manual/mental-game-practice-exercises.md#winners-tilt) · Mental game practice exercises
+- [Win-rate confidence](../manual/planning-and-reviewing-a-session.md#win-rate-confidence) · Planning and reviewing a session
+- [Wire edition](../manual/reading-the-magazine-and-weekly-wire.md#wire-edition) · Reading the magazine and Weekly Wire
+- [Wire feed](../manual/reading-the-magazine-and-weekly-wire.md#wire-feed) · Reading the magazine and Weekly Wire
+- [Wishlist](../manual/shopping-rewards-and-membership.md#wishlist) · Shopping, rewards and membership
+- [World Hub guide for players, organizers and creators](../world-hub.md) · Field guide
+- [World Hub home](../manual/getting-oriented-in-world-hub.md#world-hub-home) · Getting oriented in World Hub
+
+[Back to top](../topics.md)
