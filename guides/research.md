@@ -4,6 +4,10 @@ Record the unit and sample before quoting a headline. For example, one poker roo
 
 Use [About](https://smarter.poker/about) for the publisher, check the date and scope on the report, and keep a link to the methodology with any excerpt. The [publishing guide](publishing.md) covers citations and machine-readable formats.
 
+## Original data studies
+
+- [Live Poker Rooms in the United States: December 2026 Data Study](research/live-poker-rooms-2026.md), with its [analysis script and CSV tables](https://github.com/Smarter-Poker/Smarter-Poker/tree/main/guides/research/live-poker-rooms-2026-data)
+
 ## Who prepared the material?
 
 Select the desk responsible for the subject and check its stated methods.

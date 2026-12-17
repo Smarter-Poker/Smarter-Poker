@@ -1,6 +1,6 @@
 # Smarter.Poker field guides
 
-[Find a feature A–Z](topics.md) · [Read practical questions and worked examples](articles/README.md) · [Read the poker tool articles](tools/README.md) · [Read the feature articles](features/README.md)
+[Find a feature A–Z](topics.md) · [Read practical questions and worked examples](articles/README.md) · [Read the poker tool articles](tools/README.md) · [Read the feature articles](features/README.md) · [Read the live poker room data study](research/live-poker-rooms-2026.md)
 
 [Browse the player and organizer manual](manual/README.md) for screen-by-screen help, worked calculator examples and individual practice exercises.
 
