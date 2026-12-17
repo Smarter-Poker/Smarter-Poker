@@ -44,3 +44,8 @@ For a disputed hand, preserve the hand reference, table, time and the exact acti
 - [Understanding club and union reports](manual/understanding-club-and-union-reports.md)
 - [Reading a wallet or cashier record](manual/reading-a-wallet-or-cashier-record.md)
 - [Publishing club information responsibly](manual/publishing-club-information-responsibly.md)
+
+## Questions from the table
+
+- [What should a club manager check at a shift handoff?](articles/operator.md)
+- [Why do club and union reports show different totals?](articles/reports.md)

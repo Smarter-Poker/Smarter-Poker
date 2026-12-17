@@ -28,3 +28,11 @@ First identify which players were eligible for each pot. Next count the boards u
 For a result you cannot reproduce, open the completed hand in Hand History. Record the hand ID, board and disputed street. Use [Arena support](https://smarter.poker/hub/club-arena/help) for account-specific questions. Keep opponents' identifiers out of public discussion.
 
 [All field guides](README.md) · [World Hub](https://smarter.poker/hub) · [Poker Arena](https://smarter.poker/hub/club-arena)
+
+## Questions from the table
+
+- [What happens if someone raises after I select a pre-action?](articles/preactions.md)
+- [Should I sit out, stand up at the big blind or leave the table?](articles/seat.md)
+- [How do I make a table readable on a small screen?](articles/table-controls.md)
+- [What is the difference between a top-up, a rebuy and an add-on?](articles/automatic.md)
+- [How do I keep two Poker Arena tables straight?](articles/multitable.md)

@@ -38,3 +38,7 @@ For a room website, review the [embed options](https://smarter.poker/club-comman
 
 - [Finding and hosting a home game](manual/finding-and-hosting-a-home-game.md)
 - [Directing a home game](manual/directing-a-home-game.md)
+
+## Questions from the table
+
+- [What does a host do when nine people want eight seats?](articles/home-games.md)

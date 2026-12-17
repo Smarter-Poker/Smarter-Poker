@@ -29,3 +29,9 @@ A **Versus You** figure is limited to the encounters it describes. Club comparis
 
 - [Replaying hands and finding patterns](manual/replaying-hands-and-finding-patterns.md)
 - [Checking changes and personal progress](manual/checking-changes-and-personal-progress.md)
+
+## Questions from the table
+
+- [Which name, notes and statistics can other players see?](articles/identity.md)
+- [How do I read the Smarter HUD before the flop?](articles/preflop-hud.md)
+- [Why do continuation-bet and showdown percentages look so different?](articles/postflop-hud.md)

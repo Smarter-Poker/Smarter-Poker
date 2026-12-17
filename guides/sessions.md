@@ -28,3 +28,11 @@ Use the [bankroll and reporting overview](https://smarter.poker/features/bankrol
 
 - [Sessions, records and the dealer shift](manual/sessions-records-and-the-dealer-shift.md)
 - [Planning and reviewing a session](manual/planning-and-reviewing-a-session.md)
+
+## Questions from the table
+
+- [Why did my bankroll rise when my session lost money?](articles/bankroll.md)
+- [How should I record a series that spans two trips?](articles/trips.md)
+- [What happens after I scan a poker receipt?](articles/receipts.md)
+- [Can I connect a bankroll result to the hand that mattered?](articles/session-study.md)
+- [How does a dealer reconcile a shift with several downs?](articles/dealer.md)

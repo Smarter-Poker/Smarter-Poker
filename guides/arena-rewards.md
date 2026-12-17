@@ -30,3 +30,7 @@ If a completed record and item inventory disagree, keep the receipt reference, t
 ## Companion chapters
 
 - [A first visit to the rewards center](manual/a-first-visit-to-the-rewards-center.md)
+
+## Questions from the table
+
+- [Why is a completed challenge missing from the rewards I can use?](articles/rewards.md)

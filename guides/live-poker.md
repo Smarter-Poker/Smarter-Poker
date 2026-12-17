@@ -38,3 +38,9 @@ For a narrower field, compare [tonight’s events](https://smarter.poker/daily-t
 - [Using Club Commander at a live venue](manual/using-club-commander-at-a-live-venue.md)
 - [Daily rewards and local poker plans](manual/daily-rewards-and-local-poker-plans.md)
 - [Following a tournament calendar](manual/following-a-tournament-calendar.md)
+
+## Questions from the table
+
+- [How do I decide whether a poker room is worth the drive tonight?](articles/rooms.md)
+- [How do I turn a series schedule into an itinerary?](articles/festival.md)
+- [What should I see between joining a waitlist and taking a seat?](articles/room-arrival.md)

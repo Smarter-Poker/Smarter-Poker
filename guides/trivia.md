@@ -54,3 +54,7 @@ For example, a question asks whether a draw has the right price. One player coun
 ## Companion chapters
 
 - [Choosing a trivia challenge](manual/choosing-a-trivia-challenge.md)
+
+## Questions from the table
+
+- [How do I run a poker quiz where everyone learns something?](articles/trivia-night.md)

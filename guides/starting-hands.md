@@ -42,3 +42,7 @@ The examples below fix both hands. A range contains several possible holdings, s
 - [TT Vs AQo](https://smarter.poker/learn/matchups/tt-vs-aqo)
 
 [All field guides](README.md) · [World Hub](https://smarter.poker/hub) · [Poker Arena](https://smarter.poker/hub/club-arena)
+
+## Questions from the table
+
+- [Why can two preflop charts give different answers for ace-jack?](articles/charts.md)

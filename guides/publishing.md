@@ -28,3 +28,7 @@ Keep private hand records, messages, balances and contact information out of pub
 
 - [Reading the magazine and Weekly Wire](manual/reading-the-magazine-and-weekly-wire.md)
 - [How to cite and share a poker resource](manual/how-to-cite-and-share-a-poker-resource.md)
+
+## Questions from the table
+
+- [How can a club publish a weekly poker reading list?](articles/media.md)

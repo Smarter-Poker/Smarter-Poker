@@ -57,3 +57,7 @@ Try a [format quiz](https://smarter.poker/tools/format-quiz) if you are deciding
 ## Companion chapters
 
 - [Poker Academy from the first lesson to a study group](manual/poker-academy-from-the-first-lesson-to-a-study-group.md)
+
+## Questions from the table
+
+- [Where should a first-time player begin in Poker Academy?](articles/study.md)

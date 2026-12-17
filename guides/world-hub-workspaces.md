@@ -31,3 +31,7 @@ Use [Install](https://smarter.poker/hub/install) for the device you are using an
 ## Companion chapters
 
 - [Shopping, rewards and membership](manual/shopping-rewards-and-membership.md)
+
+## Questions from the table
+
+- [Where did my club item, gift or merchandise order go?](articles/market.md)
