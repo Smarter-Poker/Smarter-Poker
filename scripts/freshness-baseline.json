@@ -1,0 +1,2057 @@
+{
+ "features/a-first-visit-to-the-rewards-center/achievements.md": {
+  "repo": "Smarter-Software-PIQ/Smarter-Poker-Club-Arena",
+  "path": "src/pages/AchievementsPage.tsx",
+  "blob": "2bc44aa7afd1137787cad9e100c498de82bcfac3",
+  "route": "achievements"
+ },
+ "features/a-first-visit-to-the-rewards-center/bonuses.md": {
+  "repo": "Smarter-Software-PIQ/Smarter-Poker-Club-Arena",
+  "path": "src/pages/DailyBonusPage.tsx",
+  "blob": "3136bfd4b78a167deb0dea14ac03e4ca076e36cf",
+  "route": "bonuses"
+ },
+ "features/a-first-visit-to-the-rewards-center/jackpot.md": {
+  "repo": "Smarter-Software-PIQ/Smarter-Poker-Club-Arena",
+  "path": "src/components/auth/ClubMemberGuard.tsx",
+  "blob": "d7d24505c88427734d3786c10762109fc7d22fb4",
+  "route": "clubs/:clubId/jackpot"
+ },
+ "features/a-first-visit-to-the-rewards-center/leaderboard.md": {
+  "repo": "Smarter-Software-PIQ/Smarter-Poker-Club-Arena",
+  "path": "src/pages/LeaderboardPage.tsx",
+  "blob": "87203928212ea4362887df7743e972cac3694cd8",
+  "route": "leaderboard"
+ },
+ "features/a-first-visit-to-the-rewards-center/promo-vault.md": {
+  "repo": "Smarter-Software-PIQ/Smarter-Poker-Club-Arena",
+  "path": "src/components/auth/ClubMemberGuard.tsx",
+  "blob": "d7d24505c88427734d3786c10762109fc7d22fb4",
+  "route": "clubs/:clubId/promo-vault"
+ },
+ "features/a-first-visit-to-the-rewards-center/promotions.md": {
+  "repo": "Smarter-Software-PIQ/Smarter-Poker-Club-Arena",
+  "path": "src/pages/legal/PromotionsPage.tsx",
+  "blob": "573df783e013ce213994d0d092b0f1e24b6c5cbc",
+  "route": "promotions"
+ },
+ "features/a-first-visit-to-the-rewards-center/vip.md": {
+  "repo": "Smarter-Software-PIQ/Smarter-Poker-Club-Arena",
+  "path": "src/pages/VIPPage.tsx",
+  "blob": "5053eef0415b7a0ca60583b7c8f38de1c41ac3ab",
+  "route": "vip"
+ },
+ "features/a-readers-map-of-the-learning-library/board-textures.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/learn/board-textures/index.js",
+  "blob": "6149f84585c5ebe2002d02c43d8e80094353ec89"
+ },
+ "features/a-readers-map-of-the-learning-library/cash-game-players.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/learn/best-cash-game-poker-players.js",
+  "blob": "743bcba72b233002f2721d79cc278df333c9af46"
+ },
+ "features/a-readers-map-of-the-learning-library/changing-formats.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/learn/format-migration-guide.js",
+  "blob": "d35fa0689ea945a559066d1f9eab7d2061a52008"
+ },
+ "features/a-readers-map-of-the-learning-library/cheat-sheets.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/learn/cheat-sheets.js",
+  "blob": "01c0272143b58ec809f4c42e501476f6d3d8f0b0"
+ },
+ "features/a-readers-map-of-the-learning-library/common-leaks.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/learn/leaks/index.js",
+  "blob": "26a93deec76462bd5b6a14b21dbd493055ed41de"
+ },
+ "features/a-readers-map-of-the-learning-library/common-myths.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/learn/poker-myths-debunked.js",
+  "blob": "98c163e6d7657cddee349b3768ac6dc0e9d9189a"
+ },
+ "features/a-readers-map-of-the-learning-library/famous-hands.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/learn/famous-hands/index.js",
+  "blob": "89f6bd92dc9e609840f2c8d36d55d7c1d0c19ce4"
+ },
+ "features/a-readers-map-of-the-learning-library/formula-library.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/learn/formulas/index.js",
+  "blob": "14c23ed27a872850173f41a017142eb37434e165"
+ },
+ "features/a-readers-map-of-the-learning-library/game-variants.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/games/index.js",
+  "blob": "e3b5ac75f046b87d788d23c254c4756f3a24bfcc"
+ },
+ "features/a-readers-map-of-the-learning-library/glossary.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/glossary/index.js",
+  "blob": "805af6843d001cd054aca589e1f23ebfacf6a257"
+ },
+ "features/a-readers-map-of-the-learning-library/hand-library.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/learn/hands/index.js",
+  "blob": "a7663391735968568c8954e60b9612c69a3246c8"
+ },
+ "features/a-readers-map-of-the-learning-library/hand-rankings.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/learn/poker-hand-rankings.js",
+  "blob": "91e8c80e33f27db13d2c5f9da54c6532386c7593"
+ },
+ "features/a-readers-map-of-the-learning-library/hud-statistics.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/learn/hud-stats/index.js",
+  "blob": "ae066ec881ae6e4ba4e9f734403b2a92f8624ced"
+ },
+ "features/a-readers-map-of-the-learning-library/learning-topics.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/learn/index.js",
+  "blob": "33810a41ac55af6b0426a0197cb5525c27fc8ebe"
+ },
+ "features/a-readers-map-of-the-learning-library/live-tells.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/learn/live-poker-tells.js",
+  "blob": "dd5c00b40cee3e1f5b5dfa5274d86ca89e59032f"
+ },
+ "features/a-readers-map-of-the-learning-library/matchups.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/learn/matchups/index.js",
+  "blob": "ae8c36a4dcdbf64801f271a9affff305c5144db9"
+ },
+ "features/a-readers-map-of-the-learning-library/mental-game.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/learn/mental-game.js",
+  "blob": "d29d4d38f07ff0dd60b0ba1a3ad71725ea57e19c"
+ },
+ "features/a-readers-map-of-the-learning-library/player-profiles-and-rankings.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/learn/best-poker-players-of-all-time.js",
+  "blob": "fc516860b9327f6c95e93b254a8cbfe345319a2f"
+ },
+ "features/a-readers-map-of-the-learning-library/player-types.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/learn/player-types/index.js",
+  "blob": "9e3c5ee939b13c6f0e696dc4779dbb63f4bd69b0"
+ },
+ "features/a-readers-map-of-the-learning-library/poker-math.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/learn/poker-math.js",
+  "blob": "f38b1145e6fbabaeb747ad5f903c8553e90c7416"
+ },
+ "features/a-readers-map-of-the-learning-library/positions.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/learn/positions/index.js",
+  "blob": "6f0a9d89d7357583e63a76f742d06f457b7f44ef"
+ },
+ "features/a-readers-map-of-the-learning-library/record-keeping.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/learn/poker-as-a-business.js",
+  "blob": "0217c2f2fd3e5c34bcea3e1fcd6168b42ffa890f"
+ },
+ "features/a-readers-map-of-the-learning-library/roadmaps.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/learn/roadmaps/index.js",
+  "blob": "248653caeb16771abbcdc64f7cebf7ac98516d58"
+ },
+ "features/a-readers-map-of-the-learning-library/rules-directory.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/rules/index.js",
+  "blob": "586c9c337393525f84075afce97570a4a7543281"
+ },
+ "features/a-readers-map-of-the-learning-library/stakes.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/learn/stakes/index.js",
+  "blob": "5a296184a43f41b797f3f0e73e7ad95326c6a2e4"
+ },
+ "features/a-readers-map-of-the-learning-library/tournament-records.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/learn/best-tournament-poker-players.js",
+  "blob": "b7597c866e5a696dc89969fa152329db65406c95"
+ },
+ "features/a-readers-map-of-the-learning-library/tournament-stages.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/learn/tournament-stages/index.js",
+  "blob": "f7ca0bbae7fd6023abfee1668a37d4662485b592"
+ },
+ "features/advanced-decisions-practice-exercises/bet-sizing-theory.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/advanced-decisions-practice-exercises/blocker-logic.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/advanced-decisions-practice-exercises/board-coverage.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/advanced-decisions-practice-exercises/combo-counting.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/advanced-decisions-practice-exercises/ev-calculations.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/advanced-decisions-practice-exercises/exploit-math.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/advanced-decisions-practice-exercises/frequency-math.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/advanced-decisions-practice-exercises/indifference-theory.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/advanced-decisions-practice-exercises/minimum-defense-math.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/advanced-decisions-practice-exercises/node-locking.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/advanced-decisions-practice-exercises/nut-advantage.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/advanced-decisions-practice-exercises/polarized-betting.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/advanced-decisions-practice-exercises/population-reads.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/advanced-decisions-practice-exercises/range-caps.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/advanced-decisions-practice-exercises/range-construction.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/advanced-decisions-practice-exercises/range-equity.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/advanced-decisions-practice-exercises/solver-output-math.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/advanced-decisions-practice-exercises/spr-mastery.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/advanced-decisions-practice-exercises/strategy-math-challenge.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/advanced-decisions-practice-exercises/strategy-sampling.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/building-a-repeatable-training-session/coach-mode.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/coach-mode.js",
+  "blob": "90d3971e6e8c6af9949246421b30cc06c92eaa3f"
+ },
+ "features/building-a-repeatable-training-session/daily-challenge.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/daily-challenge.js",
+  "blob": "3bc159b151d1c96aa75149a023bcde9c07f966ca"
+ },
+ "features/building-a-repeatable-training-session/drill-builder.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/drill-builder.js",
+  "blob": "4e415aaa2bdd51dfa6c0a91dc5ae924d484a63eb"
+ },
+ "features/building-a-repeatable-training-session/flashcards.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/flashcards.js",
+  "blob": "ad058bbe8e50f2de20863f4fa37327ded09dbc3d"
+ },
+ "features/building-a-repeatable-training-session/focus-timer.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/focus-timer.js",
+  "blob": "7a654dd4a901ed265b47281c9fb57376f9032b8d"
+ },
+ "features/building-a-repeatable-training-session/gto-news.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/gto-news.js",
+  "blob": "36da21d371f7e7f9024f3e7b66b05cfff5d20d11"
+ },
+ "features/building-a-repeatable-training-session/practice-downloads.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/gto-preloader.js",
+  "blob": "df1c6d8a7a86fe5b10d3bc8e04682a9c8dedb844"
+ },
+ "features/building-a-repeatable-training-session/quick-warmup.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/quick-warmup.js",
+  "blob": "b2b2c7f367a7b23197f8aa34c617cb754c994fef"
+ },
+ "features/building-a-repeatable-training-session/session-warmup.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/session-warmup.js",
+  "blob": "ef64dec69a716da35388ae5d4a4bc517cc4a2311"
+ },
+ "features/building-a-repeatable-training-session/skill-tree.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/skill-tree.js",
+  "blob": "cd50b5dc90973622963b61cc73efdc79efb9a515"
+ },
+ "features/building-a-repeatable-training-session/training-library.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training.js",
+  "blob": "4cdba984cae336a41932abe80a61e865e47fa043"
+ },
+ "features/building-a-repeatable-training-session/weak-spot-autopilot.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/autopilot.js",
+  "blob": "104b6c3873334c34651e79a7d63c2a1cc5b9c609"
+ },
+ "features/cash-games-practice-exercises/blind-versus-blind.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/cash-games-practice-exercises/cash-math-challenge.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/cash-games-practice-exercises/check-raise-math.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/cash-games-practice-exercises/continuation-bet-sizing.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/drills/[gameId].js",
+  "blob": "d2e024f6797f8459a51c157ce22001e58a978fd0"
+ },
+ "features/cash-games-practice-exercises/deep-cash-stacks.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/cash-games-practice-exercises/equity-denial.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/cash-games-practice-exercises/facing-a-bet.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/cash-games-practice-exercises/facing-a-flop-lead.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/cash-games-practice-exercises/four-bet-pots.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/cash-games-practice-exercises/live-straddles.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/cash-games-practice-exercises/mixed-strategies.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/drills/[gameId].js",
+  "blob": "d2e024f6797f8459a51c157ce22001e58a978fd0"
+ },
+ "features/cash-games-practice-exercises/multiway-pots.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/cash-games-practice-exercises/omaha-pot-limits.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/cash-games-practice-exercises/overbets.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/cash-games-practice-exercises/position.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/drills/[gameId].js",
+  "blob": "d2e024f6797f8459a51c157ce22001e58a978fd0"
+ },
+ "features/cash-games-practice-exercises/pot-control.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/cash-games-practice-exercises/preflop-math.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/cash-games-practice-exercises/rake-awareness.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/cash-games-practice-exercises/river-decisions.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/cash-games-practice-exercises/river-value.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/cash-games-practice-exercises/short-cash-stacks.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/cash-games-practice-exercises/table-selection-math.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/cash-games-practice-exercises/texture-reading.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/drills/[gameId].js",
+  "blob": "d2e024f6797f8459a51c157ce22001e58a978fd0"
+ },
+ "features/cash-games-practice-exercises/three-bet-pots.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/cash-games-practice-exercises/turn-probe-bets.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/checking-changes-and-personal-progress/bankroll-challenge.md": {
+  "repo": "Smarter-Software-PIQ/Smarter-Poker-Club-Arena",
+  "path": "src/pages/BankrollChallengePage.tsx",
+  "blob": "0f07ccea00624f7ed2c17d32fe8601116649656a",
+  "route": "bankroll-challenge"
+ },
+ "features/checking-changes-and-personal-progress/roster-export.md": {
+  "repo": "Smarter-Software-PIQ/Smarter-Poker-Club-Arena",
+  "path": "src/components/auth/ClubMemberGuard.tsx",
+  "blob": "d7d24505c88427734d3786c10762109fc7d22fb4",
+  "route": "clubs/:clubId/roster-export"
+ },
+ "features/checking-changes-and-personal-progress/smarter-hud.md": {
+  "repo": "Smarter-Software-PIQ/Smarter-Poker-Club-Arena",
+  "path": "src/pages/SmarterHudHelpPage.tsx",
+  "blob": "1a59abc2a7b8c1f27d1b60f239d441c013293f50",
+  "route": "smarter-hud"
+ },
+ "features/choosing-a-product-for-a-particular-job/chart-training.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/compare/best-free-poker-preflop-charts-and-range-trainers.js",
+  "blob": "961622dc27d6d4c01c3a86ca451ff2a9e957b55a"
+ },
+ "features/choosing-a-product-for-a-particular-job/club-platforms.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/compare/best-free-online-poker-clubs-with-friends.js",
+  "blob": "7543db783443a2435f9a9c2d02f1536fc6d8c040"
+ },
+ "features/choosing-a-product-for-a-particular-job/courses.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/compare/best-free-poker-courses.js",
+  "blob": "f0a2b8d9366722384e79ce8f684f92bcc6d19dd0"
+ },
+ "features/choosing-a-product-for-a-particular-job/decision-matrix.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/compare/decision-matrix.js",
+  "blob": "8e7310a3e60751798631f1a474083d24a5e77382"
+ },
+ "features/choosing-a-product-for-a-particular-job/icm-tools.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/compare/best-free-poker-icm-calculators.js",
+  "blob": "f423a88d42f5cf30429b998e3ebba0d95531802e"
+ },
+ "features/choosing-a-product-for-a-particular-job/knockout-calculators.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/compare/best-free-pko-bounty-calculators.js",
+  "blob": "40f58fd0bb9a90022197dbcbd5e7481d6690bd04"
+ },
+ "features/choosing-a-product-for-a-particular-job/odds-tools.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/compare/best-free-poker-odds-calculators.js",
+  "blob": "156491366fd485d1020c091dde5b7aa853b5d43b"
+ },
+ "features/choosing-a-product-for-a-particular-job/omaha-trainers.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/compare/best-free-plo-trainers-and-calculators.js",
+  "blob": "5119eba8854df992fba5bd79ccdd9dc1e931b23f"
+ },
+ "features/choosing-a-product-for-a-particular-job/product-comparisons.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/compare/index.js",
+  "blob": "6ec6e3003c9188f71033a98214fe38db696efe5e"
+ },
+ "features/choosing-a-product-for-a-particular-job/product-finder.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/compare/finder.js",
+  "blob": "02e702c62cacaba2c800444333ca6e66f4d2d46d"
+ },
+ "features/choosing-a-product-for-a-particular-job/room-finders.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/compare/best-live-poker-room-finders.js",
+  "blob": "40a3e4774d43dcbe39b2cc3ea74434018ab9e620"
+ },
+ "features/choosing-a-product-for-a-particular-job/strategy-study-alternatives.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/compare/best-free-gto-wizard-alternatives.js",
+  "blob": "10ef3fd207edf103ef4aa9d61ead83267326fb28"
+ },
+ "features/choosing-a-trivia-challenge/endless-mode.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/trivia/endless.js",
+  "blob": "31276aad9be4b7d3fb2db322f4de5832cd896f02"
+ },
+ "features/choosing-a-trivia-challenge/mixed-questions.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/trivia/mixed.js",
+  "blob": "c9ba1f741eda53544c111140732c51d8066ab17a"
+ },
+ "features/choosing-a-trivia-challenge/survival-mode.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/trivia/survival-game.js",
+  "blob": "2e31ea0878d7c4b8557a4fec293579e0aff55b5a"
+ },
+ "features/choosing-a-trivia-challenge/time-attack.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/trivia/time-attack.js",
+  "blob": "8ebfef9e49072d2219bc0b3812f7c9b876160d23"
+ },
+ "features/choosing-a-trivia-challenge/trivia-leaderboard.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/trivia/leaderboard.js",
+  "blob": "23cd11072ce467e12f1b4dd2e79309a282f2fa87"
+ },
+ "features/choosing-a-trivia-challenge/trivia-lobby.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/trivia/index.js",
+  "blob": "06b451fa09744834902711a3a3439a0278a75e3a"
+ },
+ "features/connecting-practice-replays-and-quizzes/diagnostic.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/diagnostic.js",
+  "blob": "09cb898c437dc1f80d4f8f8ae632813e285c14f6"
+ },
+ "features/connecting-practice-replays-and-quizzes/group-quiz.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/trivia/group-quiz.js",
+  "blob": "894d700d8822d916e89cb6386b84905475ac1278"
+ },
+ "features/connecting-practice-replays-and-quizzes/quiz-embeds.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/trivia/embeds.js",
+  "blob": "db4ab19c6d0fd5af4c41ac6c9f52479c5013de67"
+ },
+ "features/connecting-practice-replays-and-quizzes/quiz-library.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/trivia/quiz/index.js",
+  "blob": "dd76dd01f16d6b6369c7a4ecead2641a0e143d28"
+ },
+ "features/connecting-practice-replays-and-quizzes/review-my-play.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/personal-assistant/review.js",
+  "blob": "43868d8f4544923caeb99d8dbac4e245568dc0e6"
+ },
+ "features/connecting-practice-replays-and-quizzes/spot-lab.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/spot-lab.js",
+  "blob": "f9f54d4c5572b612f50ba393dae96d4d3bd2a7c1"
+ },
+ "features/daily-rewards-and-local-poker-plans/compare-venues.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/poker-near-me/compare.js",
+  "blob": "23a91160be4a6557331e94c1cbf22521538e6854"
+ },
+ "features/finding-a-room-and-following-a-tour/daily-tournaments.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/daily-tournaments.js",
+  "blob": "a2118dd21b07a92a0cd4d20c0ca198d7cb516da7"
+ },
+ "features/finding-a-room-and-following-a-tour/events-calendar.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/events-calendar.js",
+  "blob": "b77f611aab1a263e8d5c61e49de08c7b5a23ad7b"
+ },
+ "features/finding-a-room-and-following-a-tour/location-directory.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/poker-near-me/in/index.js",
+  "blob": "29c70ef49a11560b95f5ca9206380de976cf48f8"
+ },
+ "features/finding-a-room-and-following-a-tour/poker-near-me-lobby.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/poker-near-me/lobby.js",
+  "blob": "99506a4c49a72bce1415a414068b6a2afa151ef5"
+ },
+ "features/finding-a-room-and-following-a-tour/poker-series.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/poker-series.js",
+  "blob": "15904a7cc6e7d00fd18eb3d52bf71f5106e2483e"
+ },
+ "features/finding-a-room-and-following-a-tour/poker-tours.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/poker-tours.js",
+  "blob": "f23ecb4be9b16a431bf3c14174c6a001d897e983"
+ },
+ "features/finding-a-room-and-following-a-tour/this-weekend.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/tournaments/this-weekend.js",
+  "blob": "097f6cb81ce254f14ce2e717c1ec417104847b97"
+ },
+ "features/finding-and-hosting-a-home-game/commander-home-games.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/commander/home-games/index.js",
+  "blob": "95ea8e83441e7219aed3f1162ebc713b44009c31"
+ },
+ "features/finding-and-hosting-a-home-game/home-game-locations.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/home-games/in/index.js",
+  "blob": "257bd271cb1e84c784d8d2dec60499bd79df4555"
+ },
+ "features/finding-and-hosting-a-home-game/home-games-directory.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/home-games.js",
+  "blob": "0a08238908b4b6b1cfe8f70fbc0e845313207f4b"
+ },
+ "features/finding-and-hosting-a-home-game/nearby-games.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/home-games/near-me.js",
+  "blob": "17737c83947eec167e047a972ae5a475614207cd"
+ },
+ "features/finding-your-first-table/create-a-club.md": {
+  "repo": "Smarter-Software-PIQ/Smarter-Poker-Club-Arena",
+  "path": "src/components/auth/UnionCreationGuard.tsx",
+  "blob": "21a65d035335ba5cd3f09ebcdf8b057ce2e44b6b",
+  "route": "unions/create"
+ },
+ "features/finding-your-first-table/lightning-table.md": {
+  "repo": "Smarter-Software-PIQ/Smarter-Poker-Club-Arena",
+  "path": "src/components/auth/ClubMemberGuard.tsx",
+  "blob": "d7d24505c88427734d3786c10762109fc7d22fb4",
+  "route": "clubs/:clubId/lightning"
+ },
+ "features/finding-your-first-table/lobby.md": {
+  "repo": "Smarter-Software-PIQ/Smarter-Poker-Club-Arena",
+  "path": "src/components/auth/ClubMemberGuard.tsx",
+  "blob": "d7d24505c88427734d3786c10762109fc7d22fb4",
+  "route": "clubs/:clubId/lobby"
+ },
+ "features/finding-your-first-table/table.md": {
+  "repo": "Smarter-Software-PIQ/Smarter-Poker-Club-Arena",
+  "path": "src/components/auth/ClubMemberGuard.tsx",
+  "blob": "d7d24505c88427734d3786c10762109fc7d22fb4",
+  "route": "clubs/:clubId/table-management"
+ },
+ "features/following-a-tournament-calendar/city-guides.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/poker-rooms/guides/index.js",
+  "blob": "8ed0fc4167470d21972351fbdd6f50e2e51beaac"
+ },
+ "features/following-a-tournament-calendar/comps-and-tipping.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/poker-rooms/comps-and-tipping-guide.js",
+  "blob": "57d6ca504a30c459be7e6fc12bb5161509e70fd5"
+ },
+ "features/following-a-tournament-calendar/disputes-at-a-venue.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/poker-rooms/security-and-disputes-guide.js",
+  "blob": "c161ab1d74d80459e87a8931e116868c4d4cb335"
+ },
+ "features/following-a-tournament-calendar/first-visit.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/poker-rooms/first-time-guide.js",
+  "blob": "e7c84d1a254bb021bca035f075532c926f646ac3"
+ },
+ "features/following-a-tournament-calendar/freerolls.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/freerolls.js",
+  "blob": "c124274fcb4a59c63de3fc53583980236f3dc988"
+ },
+ "features/following-a-tournament-calendar/guarantees.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/daily-tournaments/guaranteed.js",
+  "blob": "cee8cae363f2f12fc77ff0cef0f8d0b90697f2ed"
+ },
+ "features/following-a-tournament-calendar/international-guides.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/poker-rooms/international/index.js",
+  "blob": "4af04b77bfbd3d04e912f5e51dde9d99609ae006"
+ },
+ "features/following-a-tournament-calendar/local-daily-events.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/daily-tournaments/index.js",
+  "blob": "fd980128d3d672b2ae30394045c7bdfcd7b6f8fc"
+ },
+ "features/following-a-tournament-calendar/lower-entry-events.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/daily-tournaments/under-100.js",
+  "blob": "fc2cb5832874686b3932539fbb18a9c5be95cd6b"
+ },
+ "features/following-a-tournament-calendar/omaha-events.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/daily-tournaments/plo.js",
+  "blob": "a7e193a2b06089b40bb671e0e4d4a0748d220568"
+ },
+ "features/following-a-tournament-calendar/poker-room-directory.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/poker-rooms/states/index.js",
+  "blob": "34e44a03d14d3a559309d986f8e64fdbd0ff0a40"
+ },
+ "features/following-a-tournament-calendar/rooms-by-game.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/poker-rooms/by-game/index.js",
+  "blob": "c48ed56574496bf6b9f089e47dd2fd5ad93bd133"
+ },
+ "features/following-a-tournament-calendar/seasonal-calendar.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/poker-rooms/seasonal-calendar.js",
+  "blob": "8c1715bbbc9a9442c0660001dff1c11b29feb3ec"
+ },
+ "features/following-a-tournament-calendar/seniors-events.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/daily-tournaments/seniors.js",
+  "blob": "c215eb52597b0215475d047f3f9d174786afa1df"
+ },
+ "features/following-a-tournament-calendar/series-guides.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/poker-series/guides/index.js",
+  "blob": "0d6aa10abb401a55c579dafc87eed0e5605a2aaf"
+ },
+ "features/following-a-tournament-calendar/tonight.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/daily-tournaments/tonight.js",
+  "blob": "1de5477e2d746b256eaa6156b115bff7307762ba"
+ },
+ "features/following-a-tournament-calendar/travel-corridors.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/poker-rooms/corridors/index.js",
+  "blob": "fba853d9309616f4e68664c5af2088df84aa30e7"
+ },
+ "features/following-a-tournament-calendar/upcoming-series.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/poker-series/2027/index.js",
+  "blob": "328f21e88a0caf0bba8dda0af72be4cedd5639c0"
+ },
+ "features/from-the-news-desk-to-a-saved-clip/live-broadcasts.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/lives.js",
+  "blob": "410fcc54abb6a499101dc8b764f833e4cbeec5e9"
+ },
+ "features/from-the-news-desk-to-a-saved-clip/news-sources.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/news/sources.js",
+  "blob": "48a0808e8d3fc7fae5ad7db95c4e6cd493998aec"
+ },
+ "features/from-the-news-desk-to-a-saved-clip/news.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/news.js",
+  "blob": "cfae7c2a10678120635072d2059becd464f35741"
+ },
+ "features/from-the-news-desk-to-a-saved-clip/reels.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/reels.js",
+  "blob": "fdf19963db1a64409fe1bf6c0307d4fd311b5038"
+ },
+ "features/getting-oriented-in-world-hub/help.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/help.js",
+  "blob": "c5cf4cc0191327cc940e1eafb4170b40f45bab7d"
+ },
+ "features/getting-oriented-in-world-hub/install.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/install.js",
+  "blob": "9506f4585456c771207bcbe968914ffd72e1b588"
+ },
+ "features/how-club-members-stay-in-touch/friends.md": {
+  "repo": "Smarter-Software-PIQ/Smarter-Poker-Club-Arena",
+  "path": "src/pages/FriendsPage.tsx",
+  "blob": "fa1343f8076cb94067d2a5f0700cff8e890b789e",
+  "route": "friends"
+ },
+ "features/how-club-members-stay-in-touch/help.md": {
+  "repo": "Smarter-Software-PIQ/Smarter-Poker-Club-Arena",
+  "path": "src/pages/HelpPage.tsx",
+  "blob": "711767654acc99b5bebf3573792350ef47c14897"
+ },
+ "features/how-club-members-stay-in-touch/notification-center.md": {
+  "repo": "Smarter-Software-PIQ/Smarter-Poker-Club-Arena",
+  "path": "src/pages/NotificationCenter.tsx",
+  "blob": "ed074b6dac1fb710843e8b1895f8788844d2f812",
+  "route": "notification-center"
+ },
+ "features/how-club-members-stay-in-touch/search.md": {
+  "repo": "Smarter-Software-PIQ/Smarter-Poker-Club-Arena",
+  "path": "src/pages/SearchPage.tsx",
+  "blob": "1dce6038d5d051eca78df487881444e774a00bd7",
+  "route": "search"
+ },
+ "features/how-club-members-stay-in-touch/settings.md": {
+  "repo": "Smarter-Software-PIQ/Smarter-Poker-Club-Arena",
+  "path": "src/pages/SettingsPage.tsx",
+  "blob": "f8c5ce3225af8333955565fd2f09727d8b59d97f",
+  "route": "settings"
+ },
+ "features/how-to-cite-and-share-a-poker-resource/about-facts-and-press.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/about.js",
+  "blob": "d91c2d636b943bdc407894e321aef398a3530da2"
+ },
+ "features/how-to-cite-and-share-a-poker-resource/academy-spot-embed.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/embed/poker-academy-spot.js",
+  "blob": "f6e8801f93b275406654992071df636506f61da8"
+ },
+ "features/how-to-cite-and-share-a-poker-resource/authors.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/authors/index.js",
+  "blob": "b6bb2038afafbfe5aac4e9ce01c6f28e1ca915f0"
+ },
+ "features/how-to-cite-and-share-a-poker-resource/benchmarks.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/research/benchmarks.js",
+  "blob": "1598a0f3d3f434dd9f1941ec284409a518567ca8"
+ },
+ "features/how-to-cite-and-share-a-poker-resource/editorial-standards-and-verification.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/editorial-standards.js",
+  "blob": "58a27a1bd2b1ace0112929b0cab649999cc1f639"
+ },
+ "features/how-to-cite-and-share-a-poker-resource/research-library.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/research/2027-us-live-poker-room-and-tournament-index.js",
+  "blob": "677ef233981d16a8da512e33dda97c793f3faf85"
+ },
+ "features/how-to-cite-and-share-a-poker-resource/rules-terms-and-privacy.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/legal/official-rules.js",
+  "blob": "84ec821b72bc61e2ccf8bae533c959180e648fdd"
+ },
+ "features/how-to-cite-and-share-a-poker-resource/search-and-site-map.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/search.js",
+  "blob": "ce06b1df58a18a4bed0743f5b08c741cc89f2881"
+ },
+ "features/making-sense-of-hand-analysis-and-solver-results/custom-rake.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/custom-rake.js",
+  "blob": "7723423beb4d77235529c417f014189f67b78af6"
+ },
+ "features/making-sense-of-hand-analysis-and-solver-results/custom-solve.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/custom-solve.js",
+  "blob": "70c0d6488717a38f2b217906615ae569ee75aa18"
+ },
+ "features/making-sense-of-hand-analysis-and-solver-results/equity-calculator.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/equity-calculator.js",
+  "blob": "45b0c00d6548297140c2506f1fee443cc144edca"
+ },
+ "features/making-sense-of-hand-analysis-and-solver-results/hand-comparison.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/hand-comparison.js",
+  "blob": "5cda0e8201869f7e86ad072b3ace48e2d8a3d30c"
+ },
+ "features/making-sense-of-hand-analysis-and-solver-results/hand-history-upload.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/hand-history-upload.js",
+  "blob": "bf8e16f3ebde9e2b275df1481920004597bb47aa"
+ },
+ "features/making-sense-of-hand-analysis-and-solver-results/hand-lab.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/hand-lab.js",
+  "blob": "98f9e5c9635daa8dbf8b92485d74258d23b440e4"
+ },
+ "features/making-sense-of-hand-analysis-and-solver-results/jarvis.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/jarvis.js",
+  "blob": "7c26932d883596fbd2ad2cacaf9e34925ad43a7f"
+ },
+ "features/making-sense-of-hand-analysis-and-solver-results/qre-explorer.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/qre-explorer.js",
+  "blob": "5bbb6651074e02ad24cdb056a1156fec14e44db1"
+ },
+ "features/making-sense-of-hand-analysis-and-solver-results/rake-solutions.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/rake-solutions.js",
+  "blob": "f28c453fd9433565d4e406020455aac3c091b541"
+ },
+ "features/making-sense-of-hand-analysis-and-solver-results/scenario-demonstration.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/scenario-demo.js",
+  "blob": "52803453fd072aa34fe97e68dd69a49737428157"
+ },
+ "features/making-sense-of-hand-analysis-and-solver-results/solutions.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/solutions.js",
+  "blob": "fa493515bf9a7c179415ef86b7b6eccf0a859250"
+ },
+ "features/memory-charts-and-coaching/chart-tutorial.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/preflop-charts/tutorial.js",
+  "blob": "a7f0d993940ea9392d8a7dd85d8dfb2301fea871"
+ },
+ "features/memory-charts-and-coaching/leaderboards.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/leaderboards.js",
+  "blob": "50364489671ff53d05986b9f676f1eef3b19cf10"
+ },
+ "features/memory-charts-and-coaching/leak-review.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/personal-assistant/leaks.js",
+  "blob": "4c5ffefca1a8cedc5f2faa8c1af831a723f4d9b5"
+ },
+ "features/memory-charts-and-coaching/personal-assistant.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/personal-assistant/index.js",
+  "blob": "81146c925c22b67b83b84016716cfdb8678804a0"
+ },
+ "features/memory-charts-and-coaching/poker-tools.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/poker-tools.js",
+  "blob": "235ed60c487a45da2c6883375cd353ce81a24f85"
+ },
+ "features/memory-charts-and-coaching/preflop-charts.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/preflop-charts.js",
+  "blob": "069b8a70d2f9b93f850d2082cda46c961e53f7af"
+ },
+ "features/memory-charts-and-coaching/sandbox.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/personal-assistant/sandbox.js",
+  "blob": "b2af289f0e1d0b3f0ecccccb1594f364c5a7ed7a"
+ },
+ "features/mental-game-practice-exercises/autopilot-escape.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/mental-game-practice-exercises/bankroll.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/mental-game-practice-exercises/confidence.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/mental-game-practice-exercises/cooler-cage.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/mental-game-practice-exercises/ego-killer.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/mental-game-practice-exercises/fear-eraser.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/mental-game-practice-exercises/focus.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/mental-game-practice-exercises/mind-master.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/mental-game-practice-exercises/patience.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/mental-game-practice-exercises/pressure.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/mental-game-practice-exercises/result-detachment.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/mental-game-practice-exercises/session-stamina.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/mental-game-practice-exercises/snap-decision.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/mental-game-practice-exercises/study-habits.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/mental-game-practice-exercises/table-image.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/mental-game-practice-exercises/tell-blindness.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/mental-game-practice-exercises/tilt-control.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/mental-game-practice-exercises/timing.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/mental-game-practice-exercises/variance-zen.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/mental-game-practice-exercises/winners-tilt.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/messages-posts-and-community-pages/pages-directory.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/pages.js",
+  "blob": "aac0f4c1a761f07a6377dceb79f95b4c95e0f6d7"
+ },
+ "features/messages-posts-and-community-pages/social-feed.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/social-media/index.js",
+  "blob": "d0e56b5f662b7d8efd1ef787d2681b652bbce55a"
+ },
+ "features/mixed-skills-practice-exercises/bluff-catcher.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/mixed-skills-practice-exercises/final-table-payouts.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/mixed-skills-practice-exercises/hand-math-lab.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/mixed-skills-practice-exercises/mixed-strategy-lab.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/mixed-skills-practice-exercises/poker-math-gauntlet.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/mixed-skills-practice-exercises/study-group.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/mixed-skills-practice-exercises/tournament-prep.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/multi-table-tournaments-practice-exercises/ante-theft.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/multi-table-tournaments-practice-exercises/big-blind-defense.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/multi-table-tournaments-practice-exercises/big-stack-pressure.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/multi-table-tournaments-practice-exercises/bubble-pressure.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/multi-table-tournaments-practice-exercises/button-opening-math.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/multi-table-tournaments-practice-exercises/check-shove-math.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/multi-table-tournaments-practice-exercises/chip-and-chair.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/multi-table-tournaments-practice-exercises/deep-stack-mtt.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/multi-table-tournaments-practice-exercises/final-table-icm.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/multi-table-tournaments-practice-exercises/heads-up-duel.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/multi-table-tournaments-practice-exercises/icm-fundamentals.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/multi-table-tournaments-practice-exercises/ladder-jumps.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/multi-table-tournaments-practice-exercises/multiway-bounties.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/multi-table-tournaments-practice-exercises/pko-bounty-math.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/multi-table-tournaments-practice-exercises/registration-math.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/multi-table-tournaments-practice-exercises/resteal-math.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/multi-table-tournaments-practice-exercises/satellite-survival.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/multi-table-tournaments-practice-exercises/short-stack-mtt.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/multi-table-tournaments-practice-exercises/shove-math.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/multi-table-tournaments-practice-exercises/squeeze-math.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/multi-table-tournaments-practice-exercises/stop-and-go.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/multi-table-tournaments-practice-exercises/three-handed-math.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/multi-table-tournaments-practice-exercises/tournament-clock.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/multi-table-tournaments-practice-exercises/tournament-math-challenge.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/multi-table-tournaments-practice-exercises/triple-barrel-math.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/opening-the-right-invitation-or-shared-link/start-page-and-feature-directory.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/features/index.js",
+  "blob": "8a3fb2a40d083e4c94f0423fa96b91e370c7be1e"
+ },
+ "features/planning-a-club-night/bomb-pot-report.md": {
+  "repo": "Smarter-Software-PIQ/Smarter-Poker-Club-Arena",
+  "path": "src/components/auth/ClubMemberGuard.tsx",
+  "blob": "d7d24505c88427734d3786c10762109fc7d22fb4",
+  "route": "clubs/:clubId/bomb-pot-report"
+ },
+ "features/planning-a-club-night/create-a-table.md": {
+  "repo": "Smarter-Software-PIQ/Smarter-Poker-Club-Arena",
+  "path": "src/components/auth/UnionCreationGuard.tsx",
+  "blob": "21a65d035335ba5cd3f09ebcdf8b057ce2e44b6b",
+  "route": "unions/create"
+ },
+ "features/planning-a-club-night/hand-review.md": {
+  "repo": "Smarter-Software-PIQ/Smarter-Poker-Club-Arena",
+  "path": "src/components/auth/ClubMemberGuard.tsx",
+  "blob": "d7d24505c88427734d3786c10762109fc7d22fb4",
+  "route": "clubs/:clubId/hand-review"
+ },
+ "features/planning-a-club-night/insurance-report.md": {
+  "repo": "Smarter-Software-PIQ/Smarter-Poker-Club-Arena",
+  "path": "src/components/auth/ClubMemberGuard.tsx",
+  "blob": "d7d24505c88427734d3786c10762109fc7d22fb4",
+  "route": "clubs/:clubId/insurance-report"
+ },
+ "features/planning-a-club-night/table-management.md": {
+  "repo": "Smarter-Software-PIQ/Smarter-Poker-Club-Arena",
+  "path": "src/components/auth/ClubMemberGuard.tsx",
+  "blob": "d7d24505c88427734d3786c10762109fc7d22fb4",
+  "route": "clubs/:clubId/table-management"
+ },
+ "features/player-tools-and-live-room-displays/bankroll-tracking.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/features/bankroll-tax-tracker.js",
+  "blob": "6c5b9d83968d38a8d221b0f8b1d128fea73f1ce0"
+ },
+ "features/player-tools-and-live-room-displays/chart-matrix.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/features/preflop-charts-matrix.js",
+  "blob": "7260ef0c596d28a81f65d737ea5f0ec8b63ad785"
+ },
+ "features/player-tools-and-live-room-displays/club-commander-for-venues.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/club-commander/index.js",
+  "blob": "a4bca08ca1359b8fac53e93c9db7158da92447ad"
+ },
+ "features/player-tools-and-live-room-displays/daily-spot.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/daily-spot.js",
+  "blob": "3ddd199bd877bd0dfb27ee6f5f5334f912140cd6"
+ },
+ "features/player-tools-and-live-room-displays/dealer-tracking.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/features/poker-dealer-toke-tracker.js",
+  "blob": "9131361613c60663c094cc0ae13a485dbb6b3d2e"
+ },
+ "features/player-tools-and-live-room-displays/equity-tools.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/features/poker-equity-calculators.js",
+  "blob": "00d0ceaee644ebf3ba28f78217dc63f2c222e618"
+ },
+ "features/player-tools-and-live-room-displays/home-poker-games.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/features/home-poker-games.js",
+  "blob": "8c7c4b7c6870a3f75fa0b74414efa2ca4b655d3b"
+ },
+ "features/player-tools-and-live-room-displays/interactive-video-study.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/features/interactive-video-coaching.js",
+  "blob": "13185f2da6430f51354bed6e104b503c89f3d212"
+ },
+ "features/player-tools-and-live-room-displays/messenger-and-video-calls.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/features/poker-messenger-video-calls.js",
+  "blob": "87e410a177a0e108ca0f3ac74efa954a0c1f8298"
+ },
+ "features/player-tools-and-live-room-displays/poker-coaching.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/features/poker-ai-coach.js",
+  "blob": "a22afac8e3a241de522f055f9435314ebd6699aa"
+ },
+ "features/player-tools-and-live-room-displays/portuguese-resources.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/pt/ferramentas-poker.js",
+  "blob": "f2dad784a10cf2ff04df8d69f6b1fe398f8871d5"
+ },
+ "features/player-tools-and-live-room-displays/private-clubs.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/features/private-poker-clubs.js",
+  "blob": "7391c59e01c785e86154cf8ab8c82a17b716dfba"
+ },
+ "features/player-tools-and-live-room-displays/room-discovery.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/features/poker-near-me.js",
+  "blob": "5c424f4db67c92df61c008672b9422e2f526e940"
+ },
+ "features/player-tools-and-live-room-displays/social-reels.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/features/poker-reels-social-feed.js",
+  "blob": "ae4be1ae61b388f5aeadf3da8639776eefe2ed10"
+ },
+ "features/player-tools-and-live-room-displays/spanish-resources.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/es/herramientas-poker.js",
+  "blob": "8ad193051a3fe7a0ea72897f84b4a3e305ec60ec"
+ },
+ "features/player-tools-and-live-room-displays/training-games.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/features/poker-training-games.js",
+  "blob": "4ff041020e5da0e02da2e6509f24edd6846beb42"
+ },
+ "features/player-tools-and-live-room-displays/trivia.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/features/poker-trivia.js",
+  "blob": "5bde53f31a6816424052c42915ff9fe4b5edb6eb"
+ },
+ "features/player-tools-and-live-room-displays/virtual-practice.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/features/virtual-poker-sandbox.js",
+  "blob": "e859a41179c16ea0d7942e0cd37faee887717a98"
+ },
+ "features/poker-academy-from-the-first-lesson-to-a-study-group/felt-lab.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/academy/felt-lab.js",
+  "blob": "a2dcea03b8f7f9806a845df369edb23fc059b545"
+ },
+ "features/poker-academy-from-the-first-lesson-to-a-study-group/lesson-library.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/poker-academy/lessons/index.js",
+  "blob": "9c98f6d63592f16a23d5370eb602022b8eadbaaf"
+ },
+ "features/poker-academy-from-the-first-lesson-to-a-study-group/poker-academy.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/poker-academy.js",
+  "blob": "3268913f7654625bce7033206c5b3d06bb22c94d"
+ },
+ "features/poker-academy-from-the-first-lesson-to-a-study-group/poker-lingo.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/poker-academy/lingo.js",
+  "blob": "3a820f3ff4a6f279292ab15d11c202655ebc5fe8"
+ },
+ "features/preparing-for-a-tournament-with-other-players/famous-finals.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/famous-finals.js",
+  "blob": "7ff293e2e948d891b359d6d92b949499d0d55eff"
+ },
+ "features/preparing-for-a-tournament-with-other-players/final-table-simulation.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/final-table-sim.js",
+  "blob": "2cb9359156602225ac037418d16256a936e70aaa"
+ },
+ "features/preparing-for-a-tournament-with-other-players/head-to-head-lobby.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/pvp-lobby.js",
+  "blob": "9ca21a68610cd1fa3746566f371f5c0bb1f3f509"
+ },
+ "features/preparing-for-a-tournament-with-other-players/icm-calculator.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/icm-calculator.js",
+  "blob": "6cd44048452c4cce0e4ec11c18ad0991765dcda8"
+ },
+ "features/preparing-for-a-tournament-with-other-players/icm-simulator.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/icm-simulator.js",
+  "blob": "515646da2bb5ced2a7ce077c4589e07b5f250c70"
+ },
+ "features/preparing-for-a-tournament-with-other-players/multi-table-practice.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/multi-table.js",
+  "blob": "58e62acb6fba323e8096c69d513e3e7c0b1c8391"
+ },
+ "features/preparing-for-a-tournament-with-other-players/quiz-builder.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/quiz-builder.js",
+  "blob": "3d49c48d02877ac63a1d94aa869dfc829a1e44fe"
+ },
+ "features/preparing-for-a-tournament-with-other-players/study-group-finder.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/study-group-finder.js",
+  "blob": "b8d4bfe030e29affd1f42b86aada075470360650"
+ },
+ "features/preparing-for-a-tournament-with-other-players/tournament-preparation.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/tournament-prep.js",
+  "blob": "ccb6eb961a3141be8af59952edb83434b929a413"
+ },
+ "features/preparing-for-a-tournament-with-other-players/training-feed.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/training-feed.js",
+  "blob": "9a633c136d9a29feaa6d148df64c7bf0d9dad569"
+ },
+ "features/preparing-for-a-tournament-with-other-players/training-tournaments.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/tournaments.js",
+  "blob": "65bf5d54669a50325287fb625d5da319afbe2567"
+ },
+ "features/publishing-club-information-responsibly/fair-gaming.md": {
+  "repo": "Smarter-Software-PIQ/Smarter-Poker-Club-Arena",
+  "path": "src/pages/legal/FairGamingPage.tsx",
+  "blob": "068a71b43a219cea758fcef0520727544f9b01ec"
+ },
+ "features/publishing-club-information-responsibly/marketplace.md": {
+  "repo": "Smarter-Software-PIQ/Smarter-Poker-Club-Arena",
+  "path": "src/pages/MarketplaceRoute.tsx",
+  "blob": "5c8e249505fa3a96b8669b22809d718fc0d3a812",
+  "route": "marketplace"
+ },
+ "features/publishing-club-information-responsibly/privacy.md": {
+  "repo": "Smarter-Software-PIQ/Smarter-Poker-Club-Arena",
+  "path": "src/pages/legal/PrivacyPolicyPage.tsx",
+  "blob": "bac236c633ea32f29ed113ea6efb4f0ec5b8aa31"
+ },
+ "features/publishing-club-information-responsibly/rabbit-hunt.md": {
+  "repo": "Smarter-Software-PIQ/Smarter-Poker-Club-Arena",
+  "path": "src/components/auth/PlatformStaffGuard.tsx",
+  "blob": "a7e27f538cddbf062e877a53cc922254f6d014f8",
+  "route": "rabbit-hunt-desk"
+ },
+ "features/range-study-from-the-blinds-to-the-river/multiway-preflop.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/multiway-preflop.js",
+  "blob": "d945ddf4f84b508b20f2b396df423bafdc4b36b9"
+ },
+ "features/range-study-from-the-blinds-to-the-river/node-locking-and-exploits.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/gto-vs-exploitative.js",
+  "blob": "09728ec424975084854749ba6e34f05022ffc5b4"
+ },
+ "features/range-study-from-the-blinds-to-the-river/position-mastery.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/position-mastery.js",
+  "blob": "5a5bbb84f30daadb9aa13feb7f46c668bef4eb3b"
+ },
+ "features/range-study-from-the-blinds-to-the-river/range-builder.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/range-builder.js",
+  "blob": "f478c690014b8ba491b90137343ac5782633591e"
+ },
+ "features/range-study-from-the-blinds-to-the-river/short-deck.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/short-deck-trainer.js",
+  "blob": "34bd79f4015d403cefe315b0d62048ea72f84053"
+ },
+ "features/range-study-from-the-blinds-to-the-river/spot-trainer.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/spot-trainer.js",
+  "blob": "1838380b94b6772b7d0b7e7911e556d4a2fddb3c"
+ },
+ "features/reading-a-wallet-or-cashier-record/cashier-statements.md": {
+  "repo": "Smarter-Software-PIQ/Smarter-Poker-Club-Arena",
+  "path": "src/components/navigation/CashierEntrance.tsx",
+  "blob": "5780afbbbbe8b495d349e39a673f50209db03efd",
+  "route": "cashier"
+ },
+ "features/reading-a-wallet-or-cashier-record/cashier.md": {
+  "repo": "Smarter-Software-PIQ/Smarter-Poker-Club-Arena",
+  "path": "src/components/navigation/CashierEntrance.tsx",
+  "blob": "5780afbbbbe8b495d349e39a673f50209db03efd",
+  "route": "cashier"
+ },
+ "features/reading-a-wallet-or-cashier-record/disputes.md": {
+  "repo": "Smarter-Software-PIQ/Smarter-Poker-Club-Arena",
+  "path": "src/pages/DisputeManagementPage.tsx",
+  "blob": "0d86a15f3843aee9b5a34729e9188bc7b05c69ad",
+  "route": "disputes"
+ },
+ "features/reading-a-wallet-or-cashier-record/rakeback.md": {
+  "repo": "Smarter-Software-PIQ/Smarter-Poker-Club-Arena",
+  "path": "src/pages/RakebackPage.tsx",
+  "blob": "4e2f5f82f8ae212f02e9261883ac8175d3d357e8",
+  "route": "rakeback"
+ },
+ "features/reading-a-wallet-or-cashier-record/rate-audit.md": {
+  "repo": "Smarter-Software-PIQ/Smarter-Poker-Club-Arena",
+  "path": "src/pages/RateAuditPage.tsx",
+  "blob": "e87bc05460725d264eaffec6c4141dc65db9101c",
+  "route": "rate-audit"
+ },
+ "features/reading-a-wallet-or-cashier-record/settlement-dashboard-and-history.md": {
+  "repo": "Smarter-Software-PIQ/Smarter-Poker-Club-Arena",
+  "path": "src/components/auth/UnionOverseerGuard.tsx",
+  "blob": "38d768c3822e9e65be272871b040a8aa298e73d7",
+  "route": "unions/:unionId/settlement"
+ },
+ "features/reading-a-wallet-or-cashier-record/transactions.md": {
+  "repo": "Smarter-Software-PIQ/Smarter-Poker-Club-Arena",
+  "path": "src/pages/TransactionHistoryPage.tsx",
+  "blob": "fec2790e0d18b42cfd50d2c43219c5c991a78bf6",
+  "route": "transactions"
+ },
+ "features/reading-a-wallet-or-cashier-record/wallet.md": {
+  "repo": "Smarter-Software-PIQ/Smarter-Poker-Club-Arena",
+  "path": "src/pages/PlayerWalletPage.tsx",
+  "blob": "feb795b3d15c03b5143515b3331d16b785ee3a8b",
+  "route": "wallet"
+ },
+ "features/reading-progress-without-chasing-a-score/community-leaderboard.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/community-leaderboard.js",
+  "blob": "fb7a5bbead01f6648d09124fab543e1be917f766"
+ },
+ "features/reading-progress-without-chasing-a-score/risk-analyzer.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/risk-analyzer.js",
+  "blob": "d69e7899d0114f18b73a8969063b1f03a37ba39a"
+ },
+ "features/reading-progress-without-chasing-a-score/tilt-guard.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/tilt-guard.js",
+  "blob": "7c0bd357e613713c1fa675c6be158fd6264dfe64"
+ },
+ "features/reading-progress-without-chasing-a-score/training-leaderboard.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/leaderboard.js",
+  "blob": "d6a2e69e3f0214308c66de15aea253cf83a30d3f"
+ },
+ "features/reading-progress-without-chasing-a-score/weakness-scanner.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/weakness-scanner.js",
+  "blob": "7ad8378ea690df7d255517e2f267f1fd137206fe"
+ },
+ "features/reading-the-magazine-and-weekly-wire/channel-directory.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/video-library/channels/index.js",
+  "blob": "84ba7a7a0f0b5219dbcbf1ddc86c7985e584386c"
+ },
+ "features/reading-the-magazine-and-weekly-wire/magazine-for-poker-rooms.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/magazine/poker-rooms.js",
+  "blob": "743c0a5029fd1c4ef2cc61babaa42e85001defcc"
+ },
+ "features/reading-the-magazine-and-weekly-wire/magazine-library.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/magazine/index.js",
+  "blob": "2db16e04e56c47cb6999cca44372cef9d2015b2a"
+ },
+ "features/reading-the-magazine-and-weekly-wire/news-archive.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/news/archive/index.js",
+  "blob": "ec3342365cbd17d7f2c272c2e1dc341cafe3637d"
+ },
+ "features/reading-the-magazine-and-weekly-wire/table-tent.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/magazine/table-tent.js",
+  "blob": "726290fb334e19b8804db03143c6c8350212cf0f"
+ },
+ "features/reading-the-magazine-and-weekly-wire/video-archive.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/video-library/archive/index.js",
+  "blob": "24dba428155534ac4ff76ee43076ea4700eb8532"
+ },
+ "features/reading-the-magazine-and-weekly-wire/weekly-wire.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/wire/index.js",
+  "blob": "19defa1ff7119d2d2a54e8c8e469435e3877e4e2"
+ },
+ "features/replaying-hands-and-finding-patterns/hand-history.md": {
+  "repo": "Smarter-Software-PIQ/Smarter-Poker-Club-Arena",
+  "path": "src/pages/HandHistoryPage.tsx",
+  "blob": "11813fcd1209fcf63dadcaac458e288e868280f3",
+  "route": "hand-history"
+ },
+ "features/replaying-hands-and-finding-patterns/session-history.md": {
+  "repo": "Smarter-Software-PIQ/Smarter-Poker-Club-Arena",
+  "path": "src/pages/SessionHistoryPage.tsx",
+  "blob": "1321760c4da117512eb747762dcf9ed7ae6ac80d",
+  "route": "session-history"
+ },
+ "features/running-the-membership-desk/advanced-club-data.md": {
+  "repo": "Smarter-Software-PIQ/Smarter-Poker-Club-Arena",
+  "path": "src/pages/UnionReportRedirect.tsx",
+  "blob": "c10848780ac6f8b101020a535efd4c0a6831598d",
+  "route": "unions/:unionId/data/advanced"
+ },
+ "features/running-the-membership-desk/announcements.md": {
+  "repo": "Smarter-Software-PIQ/Smarter-Poker-Club-Arena",
+  "path": "src/components/auth/ClubMemberGuard.tsx",
+  "blob": "d7d24505c88427734d3786c10762109fc7d22fb4",
+  "route": "clubs/:clubId/announcements"
+ },
+ "features/running-the-membership-desk/applicants.md": {
+  "repo": "Smarter-Software-PIQ/Smarter-Poker-Club-Arena",
+  "path": "src/components/auth/ClubMemberGuard.tsx",
+  "blob": "d7d24505c88427734d3786c10762109fc7d22fb4",
+  "route": "clubs/:clubId/applicants"
+ },
+ "features/running-the-membership-desk/banner-displays.md": {
+  "repo": "Smarter-Software-PIQ/Smarter-Poker-Club-Arena",
+  "path": "src/components/auth/ClubMemberGuard.tsx",
+  "blob": "d7d24505c88427734d3786c10762109fc7d22fb4",
+  "route": "clubs/:clubId/banner-displays"
+ },
+ "features/running-the-membership-desk/blacklist.md": {
+  "repo": "Smarter-Software-PIQ/Smarter-Poker-Club-Arena",
+  "path": "src/components/auth/ClubMemberGuard.tsx",
+  "blob": "d7d24505c88427734d3786c10762109fc7d22fb4",
+  "route": "clubs/:clubId/blacklist"
+ },
+ "features/running-the-membership-desk/members-and-players.md": {
+  "repo": "Smarter-Software-PIQ/Smarter-Poker-Club-Arena",
+  "path": "src/components/auth/ClubMemberGuard.tsx",
+  "blob": "d7d24505c88427734d3786c10762109fc7d22fb4",
+  "route": "clubs/:clubId/members"
+ },
+ "features/running-the-membership-desk/operations-center.md": {
+  "repo": "Smarter-Software-PIQ/Smarter-Poker-Club-Arena",
+  "path": "src/components/auth/ClubMemberGuard.tsx",
+  "blob": "d7d24505c88427734d3786c10762109fc7d22fb4",
+  "route": "clubs/:clubId/operations"
+ },
+ "features/running-the-membership-desk/welcome-messages.md": {
+  "repo": "Smarter-Software-PIQ/Smarter-Poker-Club-Arena",
+  "path": "src/pages/ClubWelcomeMessagePage.tsx",
+  "blob": "00620f2082632692591d225694d4426df12715e7",
+  "route": "welcome-messages"
+ },
+ "features/sessions-records-and-the-dealer-shift/bankroll-manager.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/bankroll-manager.js",
+  "blob": "868817ca3092da7b6508feb6ee0e62fb8008b335"
+ },
+ "features/shopping-rewards-and-membership/club-shop.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/club-shop.js",
+  "blob": "e6724c40fdc740df765eb497d3a1e51045798b5d"
+ },
+ "features/shopping-rewards-and-membership/compare-plans.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/vip-membership/compare.js",
+  "blob": "49601ca3f7b3980370fbca8efac4aff5d35ae4af"
+ },
+ "features/shopping-rewards-and-membership/diamond-store.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/diamond-store.js",
+  "blob": "9850edb322e973b79ae515c62a228fa55a71985c"
+ },
+ "features/shopping-rewards-and-membership/merchandise.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/merch-store.js",
+  "blob": "83f0cce64034eb1c72de3e6801a8020ecf45d798"
+ },
+ "features/shopping-rewards-and-membership/promotions.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/promotions.js",
+  "blob": "c5be3f290e8c4a82693efeb27a7e5cb1d0b05879"
+ },
+ "features/shopping-rewards-and-membership/smarter-rewards.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/smarter-rewards.js",
+  "blob": "f78e61b6c1a653853f65fd828b119851ae7f4954"
+ },
+ "features/shopping-rewards-and-membership/vip-membership.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/vip-membership.js",
+  "blob": "c8785309f5a811a90cd7a7b2af759ebfd6464b77"
+ },
+ "features/spins-and-sit-and-go-practice-exercises/aggression-math.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/spins-and-sit-and-go-practice-exercises/blind-level-shifts.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/spins-and-sit-and-go-practice-exercises/button-limps.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/spins-and-sit-and-go-practice-exercises/chip-lead-math.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/spins-and-sit-and-go-practice-exercises/equal-payout-survival.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/spins-and-sit-and-go-practice-exercises/hyper-opens.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/spins-and-sit-and-go-practice-exercises/jackpot-payouts.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/spins-and-sit-and-go-practice-exercises/limp-raise-math.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/spins-and-sit-and-go-practice-exercises/spin-endgame.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/spins-and-sit-and-go-practice-exercises/spin-math-challenge.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/training/play/[gameId].js",
+  "blob": "3437faeac00166f296d670dfdcc4e331eb4eef7d"
+ },
+ "features/understanding-club-and-union-reports/agent-dashboard-and-portal.md": {
+  "repo": "Smarter-Software-PIQ/Smarter-Poker-Club-Arena",
+  "path": "src/pages/AgentDashboardPage.tsx",
+  "blob": "e360b66234ea5b2b729d2041a8ee011b7d50bde1",
+  "route": "agent-dashboard"
+ },
+ "features/understanding-club-and-union-reports/agent-management.md": {
+  "repo": "Smarter-Software-PIQ/Smarter-Poker-Club-Arena",
+  "path": "src/components/navigation/LegacyClubToolRedirect.tsx",
+  "blob": "b60bbc3f62cbfbfb85411d1ad4e271bf7601e65c",
+  "route": "agent-management"
+ },
+ "features/using-club-commander-at-a-live-venue/club-commander.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/commander/index.js",
+  "blob": "03eb9e475fb00428278f4ae77f713eb76c7bd38a"
+ },
+ "features/using-club-commander-at-a-live-venue/frequently-asked-questions.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/commander/faq.js",
+  "blob": "dc31fb8d52475cd56094b9bbdb3341b112527fa2"
+ },
+ "features/using-club-commander-at-a-live-venue/leagues.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/commander/leagues/index.js",
+  "blob": "97755e6913d941aab7c3c39940f5aeb4f8c4ecb2"
+ },
+ "features/using-club-commander-at-a-live-venue/responsible-gaming.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/commander/responsible-gaming/index.js",
+  "blob": "3b4eca827ea60093389486280cf96c4f4843b0d7"
+ },
+ "features/using-club-commander-at-a-live-venue/tournament-listings.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/commander/tournaments/index.js",
+  "blob": "70542349e5e7c35717bd3b41b26284d66fba7849"
+ },
+ "features/using-club-commander-at-a-live-venue/venue-directory.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/commander/venues/index.js",
+  "blob": "586a14c706fa5cd58374d32eb4da7ca2ff0c9c96"
+ },
+ "features/video-study-and-player-discovery/player-directory.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/video-library/players/index.js",
+  "blob": "18e32036fda7e0065cd0daeeb067b4d68ffa6ffa"
+ },
+ "features/video-study-and-player-discovery/video-library.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/hub/video-library.js",
+  "blob": "14e83a023bc0e5297a05dd33c46a5ba688a6a855"
+ },
+ "tools/3bet-calculator.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/tools/3bet-calculator.js",
+  "blob": "5df48a5909ce8cd60a41d2d8731fff4279babdfc"
+ },
+ "tools/bankroll-calculator.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/tools/bankroll-calculator.js",
+  "blob": "d1ecfa6ab24c630ed40cb0a22a791b53a40b142f"
+ },
+ "tools/blind-structure-calculator.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/tools/blind-structure-calculator.js",
+  "blob": "a0ef81ddb92bb92a9bde2091da795d290911e2a0"
+ },
+ "tools/blind-vs-blind-calculator.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/tools/blind-vs-blind-calculator.js",
+  "blob": "5bca41b899938da04df75fcbb07a7ff8f993384e"
+ },
+ "tools/bluff-catching-calculator.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/tools/bluff-catching-calculator.js",
+  "blob": "8a1155ad539bfe14f188bac3d61dee9b94a061e9"
+ },
+ "tools/board-texture-analyzer.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/tools/board-texture-analyzer.js",
+  "blob": "2dd01e76ef8ece97848cbf22038de3ef0f03d720"
+ },
+ "tools/bounty-calculator.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/tools/bounty-calculator.js",
+  "blob": "43dbd965dd686f4818fd475770e5576d71d60e91"
+ },
+ "tools/bubble-factor-calculator.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/tools/bubble-factor-calculator.js",
+  "blob": "a6c983952dfe06374574938351435555062a8a3c"
+ },
+ "tools/chop-calculator.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/tools/chop-calculator.js",
+  "blob": "97c691003fcff0634e102dee6f8c7233b264e2c5"
+ },
+ "tools/embeds.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/tools/embeds.js",
+  "blob": "5406d273c7270144200039e6c86e156a5c4317e2"
+ },
+ "tools/format-quiz.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/tools/format-quiz.js",
+  "blob": "3c01458a5d0b88a63b8a90402b8b0fd2ae3b614c"
+ },
+ "tools/geometric-bet-calculator.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/tools/geometric-bet-calculator.js",
+  "blob": "3d12418dd9bc7e4dac9c75b59c3c651365878946"
+ },
+ "tools/hand-converter.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/tools/hand-converter.js",
+  "blob": "91ffde4c202216e7c15de06b9f8c89b6ebda7e09"
+ },
+ "tools/heads-up-push-fold-calculator.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/tools/heads-up-push-fold-calculator.js",
+  "blob": "a2bae526ef576349908365a3cf0c256485b5fd64"
+ },
+ "tools/home-game-director.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/tools/home-game-director.js",
+  "blob": "2a7745be7c1e7d6914c7d7396527c2d1b80008d8"
+ },
+ "tools/home-game-kit.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/tools/home-game-kit.js",
+  "blob": "6fbc026201012604cb9aa8a0d4ee86ac2e01fdb0"
+ },
+ "tools/icm-calculator.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/tools/icm-calculator.js",
+  "blob": "f2e754b59e65c0e171b3c170f7943072c54fd0d4"
+ },
+ "tools/iso-calculator.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/tools/iso-calculator.js",
+  "blob": "f9f939cbb3988c2d115f36cfdfcbeaae02d732dd"
+ },
+ "tools/late-reg-calculator.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/tools/late-reg-calculator.js",
+  "blob": "818e506a1e7775ef4c803a7301e964f8195cb1b4"
+ },
+ "tools/m-ratio-calculator.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/tools/m-ratio-calculator.js",
+  "blob": "59a5ea926e045bbb50f0cad228d9af63d637b766"
+ },
+ "tools/mixed-game-placards.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/tools/mixed-game-placards.js",
+  "blob": "deda2190c29524271981f6bfd7f7d1b7cf66ca02"
+ },
+ "tools/mtt-grind-planner.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/tools/mtt-grind-planner.js",
+  "blob": "94aa336f322b00830ee8165902a41e6f1ce8e8c0"
+ },
+ "tools/multi-street-ev-calculator.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/tools/multi-street-ev-calculator.js",
+  "blob": "cf2695386aa2150005ac5846d294b590ab8dab31"
+ },
+ "tools/multiway-all-in-calculator.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/tools/multiway-all-in-calculator.js",
+  "blob": "44fd25d390240fe4a5061c6b858342484316d7ef"
+ },
+ "tools/mystery-bounty-tracker.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/tools/mystery-bounty-tracker.js",
+  "blob": "a944a8627be4f42c2ee95e53bcfdfad8df38a84e"
+ },
+ "tools/outs-calculator.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/tools/outs-calculator.js",
+  "blob": "0f7248a81c4a71454d16f38a4169c5b417602c3a"
+ },
+ "tools/payout-calculator.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/tools/payout-calculator.js",
+  "blob": "76c34294e206935dfe395f19be0e3485527b2029"
+ },
+ "tools/plo-bet-calculator.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/tools/plo-bet-calculator.js",
+  "blob": "7cd0b3d2b3365bdcdb989884fe25f0e9d598af73"
+ },
+ "tools/plo-outs-calculator.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/tools/plo-outs-calculator.js",
+  "blob": "dec597040f311cdc869afafcd2c83d8690a25385"
+ },
+ "tools/poker-iq-test.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/tools/poker-iq-test.js",
+  "blob": "25b1f1ceb8a1213b6fbad9febda1ea9912264209"
+ },
+ "tools/poker-odds-calculator.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/tools/poker-odds-calculator.js",
+  "blob": "de2bbc10ff3922307f1874e4b259fbbf48626da0"
+ },
+ "tools/poker-tax-calculator.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/tools/poker-tax-calculator.js",
+  "blob": "6aeb15b3d0f094ab6b7f3a2d1922dd6f68d006f0"
+ },
+ "tools/poker-trip-planner.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/tools/poker-trip-planner.js",
+  "blob": "e9d6ea04802249daf749c9a801f12160ebd213b6"
+ },
+ "tools/poker-winrate-calculator.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/tools/poker-winrate-calculator.js",
+  "blob": "8e207d70a0b879f9377c4f7f87f58144aa35593c"
+ },
+ "tools/pot-odds-calculator.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/tools/pot-odds-calculator.js",
+  "blob": "f59d5f6dbf946ab145bb372d3f11b3e7adb88288"
+ },
+ "tools/preflop-ranges.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/tools/preflop-ranges.js",
+  "blob": "d465d2c092eac9b7e939fa70ec15d50c211e7c82"
+ },
+ "tools/promo-ev-calculator.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/tools/promo-ev-calculator.js",
+  "blob": "b151693fecdc3d6998cc14613ffca26943d65509"
+ },
+ "tools/push-fold-calculator.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/tools/push-fold-calculator.js",
+  "blob": "fdcdb86be46fb128c30bd84241ac256cdaaac65e"
+ },
+ "tools/rake-calculator.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/tools/rake-calculator.js",
+  "blob": "9dbc7dec48fa1b48704c5848ebcf2c7564c01055"
+ },
+ "tools/satellite-calculator.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/tools/satellite-calculator.js",
+  "blob": "d9718def7d034a38977b72e627829a2b328acb06"
+ },
+ "tools/session-planner.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/tools/session-planner.js",
+  "blob": "fcd530cd75669008f2c30d82f6eb0655bf14262c"
+ },
+ "tools/shot-clock.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/tools/shot-clock.js",
+  "blob": "de849da85ffce2fe754ec84d3ec6e07957d4ee19"
+ },
+ "tools/shot-taking-calculator.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/tools/shot-taking-calculator.js",
+  "blob": "2ef74716f4fd27063352f78ae0d8de578622f2a0"
+ },
+ "tools/side-pot-calculator.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/tools/side-pot-calculator.js",
+  "blob": "8c3895ca712a299975f2a4f634868e6f2b5f5f6b"
+ },
+ "tools/spr-calculator.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/tools/spr-calculator.js",
+  "blob": "705ca6347910b7ce8b355069df87d185cbd5168a"
+ },
+ "tools/staking-calculator.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/tools/staking-calculator.js",
+  "blob": "b6978a44fccf1db3405ee1f50bcfc19b5dd9e5d6"
+ },
+ "tools/straddle-calculator.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/tools/straddle-calculator.js",
+  "blob": "7b98cfd469ef4d55086a553e40b07c5eac584de6"
+ },
+ "tools/table-selection-calculator.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/tools/table-selection-calculator.js",
+  "blob": "41dc2d4bac2954b581b2267abe78ce10d136e60d"
+ },
+ "tools/variance-calculator.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/tools/variance-calculator.js",
+  "blob": "0bc6ca1c078b58668ebc64e0e0dadf85bf0b7aaf"
+ },
+ "tools/warmup-cooldown-routine.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/tools/warmup-cooldown-routine.js",
+  "blob": "8b2f22d894cbe561c67f6dd1762dd4c98dd67ee9"
+ },
+ "tools/who-wins-calculator.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/tools/who-wins-calculator.js",
+  "blob": "6150d014c0e01a37898b6276faff3968c4acbf9b"
+ },
+ "tools/winrate-confidence-calculator.md": {
+  "repo": "Smarter-Poker/Smarter-Poker-World-Hub",
+  "path": "pages/tools/winrate-confidence-calculator.js",
+  "blob": "c7fd1e2b2ed22168f15944b58662c32d1a919baf"
+ }
+}
