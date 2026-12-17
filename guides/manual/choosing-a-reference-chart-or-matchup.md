@@ -16,7 +16,7 @@ Choose a calculator when the inputs are yours to set and a reference matchup whe
 
 ## Hold’em matchup pages
 
-Start with a pocket pair against two higher cards. Compare suited and offsuit versions of the overcards. Keep ties separate when explaining how often each hand wins outright.
+Start with a pocket pair against two higher cards. Compare suited and offsuit versions of the overcards. Keep ties separate when explaining how often each hand wins outright. [Read the full article](../tools/holdem-matchups.md)
 
 ## Omaha matchup pages
 

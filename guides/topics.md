@@ -283,19 +283,19 @@ Choose a letter or use Find in your browser. For a private table, hand or accoun
 - [Hand comparison](manual/making-sense-of-hand-analysis-and-solver-results.md#hand-comparison) · Making sense of hand analysis and solver results
 - [Hand converter](manual/preflop-and-format-decisions.md#hand-converter) · Preflop and format decisions
 - [Hand detail](manual/using-club-commander-at-a-live-venue.md#hand-detail) · Using Club Commander at a live venue
-- [Hand history](manual/sessions-records-and-the-dealer-shift.md#hand-history) · Sessions, records and the dealer shift
-- [Hand history](manual/replaying-hands-and-finding-patterns.md#hand-history) · Replaying hands and finding patterns
 - [Hand history upload](manual/making-sense-of-hand-analysis-and-solver-results.md#hand-history-upload) · Making sense of hand analysis and solver results
+- [Hand history](manual/replaying-hands-and-finding-patterns.md#hand-history) · Replaying hands and finding patterns
+- [Hand history](manual/sessions-records-and-the-dealer-shift.md#hand-history) · Sessions, records and the dealer shift
 - [Hand Lab](manual/making-sense-of-hand-analysis-and-solver-results.md#hand-lab) · Making sense of hand analysis and solver results
-- [Hand library](manual/using-club-commander-at-a-live-venue.md#hand-library) · Using Club Commander at a live venue
 - [Hand library](manual/a-readers-map-of-the-learning-library.md#hand-library) · A reader’s map of the learning library
+- [Hand library](manual/using-club-commander-at-a-live-venue.md#hand-library) · Using Club Commander at a live venue
 - [Hand Math Lab](manual/mixed-skills-practice-exercises.md#hand-math-lab) · Mixed skills practice exercises
 - [Hand rankings](manual/a-readers-map-of-the-learning-library.md#hand-rankings) · A reader’s map of the learning library
 - [Hand review](manual/planning-a-club-night.md#hand-review) · Planning a club night
-- [Head-to-head lobby](manual/preparing-for-a-tournament-with-other-players.md#head-to-head-lobby) · Preparing for a tournament with other players
-- [Head-to-head trivia](manual/choosing-a-trivia-challenge.md#head-to-head-trivia) · Choosing a trivia challenge
 - [Heads-Up Duel](manual/multi-table-tournaments-practice-exercises.md#heads-up-duel) · Multi-table tournaments practice exercises
 - [Heads-up push or fold](manual/preflop-and-format-decisions.md#heads-up-push-or-fold) · Preflop and format decisions
+- [Head-to-head lobby](manual/preparing-for-a-tournament-with-other-players.md#head-to-head-lobby) · Preparing for a tournament with other players
+- [Head-to-head trivia](manual/choosing-a-trivia-challenge.md#head-to-head-trivia) · Choosing a trivia challenge
 - [Help](manual/getting-oriented-in-world-hub.md#help) · Getting oriented in World Hub
 - [Help](manual/how-club-members-stay-in-touch.md#help) · How club members stay in touch
 - [Hold’em matchup pages](manual/choosing-a-reference-chart-or-matchup.md#holdem-matchup-pages) · Choosing a reference chart or matchup
@@ -308,22 +308,56 @@ Choose a letter or use Find in your browser. For a private table, hand or accoun
 - [Host dashboard](manual/finding-and-hosting-a-home-game.md#host-dashboard) · Finding and hosting a home game
 - [Host listing](manual/finding-and-hosting-a-home-game.md#host-listing) · Finding and hosting a home game
 - [House ads](manual/publishing-club-information-responsibly.md#house-ads) · Publishing club information responsibly
+- [How big should a three-bet be?](tools/3bet-calculator.md) · Tool article
 - [How can a club publish a weekly poker reading list?](articles/media.md) · In depth
 - [How can I ask Jarvis a question that another player can check?](articles/jarvis.md) · In depth
+- [How do I build a blind structure that ends on time?](tools/blind-structure-calculator.md) · Tool article
 - [How do I build a study queue from a poker broadcast?](articles/video.md) · In depth
+- [How do I calculate my win rate in big blinds per 100?](tools/poker-winrate-calculator.md) · Tool article
+- [How do I calculate the value of a bet that can be called?](tools/multi-street-ev-calculator.md) · Tool article
 - [How do I check a multi-day Arena tournament before inviting players?](articles/events.md) · In depth
 - [How do I compare two strategies in Pro Spot and Range Lab?](articles/spot-lab.md) · In depth
+- [How do I convert a hand history without changing the pot?](tools/hand-converter.md) · Tool article
 - [How do I decide whether a poker room is worth the drive tonight?](articles/rooms.md) · In depth
+- [How do I embed a poker calculator in an article?](tools/embeds.md) · Tool article
 - [How do I find something I used yesterday in World Hub?](articles/world-hub.md) · In depth
 - [How do I keep two Poker Arena tables straight?](articles/multitable.md) · In depth
 - [How do I make a table readable on a small screen?](articles/table-controls.md) · In depth
+- [How do I plan a day with several tournaments?](tools/mtt-grind-planner.md) · Tool article
+- [How do I read a preflop range chart?](tools/preflop-ranges.md) · Tool article
 - [How do I read the Smarter HUD before the flop?](articles/preflop-hud.md) · In depth
+- [How do I run a mixed game night?](tools/mixed-game-placards.md) · Tool article
 - [How do I run a poker quiz where everyone learns something?](articles/trivia-night.md) · In depth
+- [How do I run a tournament clock at a home game?](tools/home-game-director.md) · Tool article
+- [How do I set a stop-loss for a poker session?](tools/session-planner.md) · Tool article
 - [How do I share a poker hand without exposing the whole table?](articles/social.md) · In depth
 - [How do I turn a series schedule into an itinerary?](articles/festival.md) · In depth
+- [How do I turn outs into a percentage?](tools/outs-calculator.md) · Tool article
 - [How do I use the odds calculator to test a claim about a draw?](articles/odds.md) · In depth
+- [How do I value an all-in against two opponents?](tools/multiway-all-in-calculator.md) · Tool article
+- [How do I value the remaining mystery bounties?](tools/mystery-bounty-tracker.md) · Tool article
+- [How do side pots work when three players are all-in?](tools/side-pot-calculator.md) · Tool article
 - [How does a dealer reconcile a shift with several downs?](articles/dealer.md) · In depth
+- [How does a straddle change stack depth?](tools/straddle-calculator.md) · Tool article
+- [How does markup work when selling tournament action?](tools/staking-calculator.md) · Tool article
+- [How does push or fold change heads-up?](tools/heads-up-push-fold-calculator.md) · Tool article
+- [How long can a winning poker player lose?](tools/variance-calculator.md) · Tool article
+- [How many buy-ins should a bankroll hold?](tools/bankroll-calculator.md) · Tool article
+- [How many hands do I need before trusting a leak report?](tools/gto-leak-finder.md) · Tool article
+- [How many orbits can my stack survive?](tools/m-ratio-calculator.md) · Tool article
+- [How many outs does a wrap have in Omaha?](tools/plo-outs-calculator.md) · Tool article
+- [How many poker chips do I need for a home game?](tools/home-game-kit.md) · Tool article
+- [How much equity do I need to call a bet?](tools/pot-odds-calculator.md) · Tool article
+- [How much is a bounty worth in chips?](tools/bounty-calculator.md) · Tool article
+- [How much is a card room promotion worth per hour?](tools/promo-ev-calculator.md) · Tool article
+- [How much is a pot-sized raise in pot-limit Omaha?](tools/plo-bet-calculator.md) · Tool article
+- [How much rake am I paying per hour?](tools/rake-calculator.md) · Tool article
+- [How much should I raise after a player limps?](tools/iso-calculator.md) · Tool article
+- [How often does ace-king beat a pocket pair?](tools/poker-odds-calculator.md) · Tool article
+- [How often must a bluff catcher be good to call?](tools/bluff-catching-calculator.md) · Tool article
+- [How should a home tournament split the prize pool?](tools/payout-calculator.md) · Tool article
 - [How should I record a series that spans two trips?](articles/trips.md) · In depth
+- [How sure can I be of my win rate?](tools/winrate-confidence-calculator.md) · Tool article
 - [How to cite a poker result or embed a useful example](publishing.md) · Field guide
 - [How to compare poker hands without memorizing percentages](matchups.md) · Field guide
 - [How to host a recurring poker night without losing track of seats](home-games.md) · Field guide
@@ -354,6 +388,8 @@ Choose a letter or use Find in your browser. For a private table, hand or accoun
 - [International guides](manual/following-a-tournament-calendar.md#international-guides) · Following a tournament calendar
 - [Invitation codes](manual/finding-your-first-table.md#invitation-codes) · Finding your first table
 - [Invitations](manual/how-club-members-stay-in-touch.md#invitations) · How club members stay in touch
+- [Is a poker trip worth the travel cost?](tools/poker-trip-planner.md) · Tool article
+- [Is it worth registering late for a tournament?](tools/late-reg-calculator.md) · Tool article
 - [Isolation raises](manual/preflop-and-format-decisions.md#isolation-raises) · Preflop and format decisions
 
 [Back to top](#smarterpoker-feature-index)
@@ -648,8 +684,8 @@ Choose a letter or use Find in your browser. For a private table, hand or accoun
 - [Saved posts](manual/messages-posts-and-community-pages.md#saved-posts) · Messages, posts and community pages
 - [Saved reels](manual/from-the-news-desk-to-a-saved-clip.md#saved-reels) · From the news desk to a saved clip
 - [Scenario demonstration](manual/making-sense-of-hand-analysis-and-solver-results.md#scenario-demonstration) · Making sense of hand analysis and solver results
-- [Search](manual/how-club-members-stay-in-touch.md#search) · How club members stay in touch
 - [Search and site map](manual/how-to-cite-and-share-a-poker-resource.md#search-and-site-map) · How to cite and share a poker resource
+- [Search](manual/how-club-members-stay-in-touch.md#search) · How club members stay in touch
 - [Seasonal calendar](manual/following-a-tournament-calendar.md#seasonal-calendar) · Following a tournament calendar
 - [Second factor](manual/opening-the-right-invitation-or-shared-link.md#second-factor) · Opening the right invitation or shared link
 - [Seniors events](manual/following-a-tournament-calendar.md#seniors-events) · Following a tournament calendar
@@ -658,8 +694,8 @@ Choose a letter or use Find in your browser. For a private table, hand or accoun
 - [Series guides](manual/following-a-tournament-calendar.md#series-guides) · Following a tournament calendar
 - [Services](manual/using-club-commander-at-a-live-venue.md#services) · Using Club Commander at a live venue
 - [Session dashboard](manual/reading-progress-without-chasing-a-score.md#session-dashboard) · Reading progress without chasing a score
-- [Session history](manual/sessions-records-and-the-dealer-shift.md#session-history) · Sessions, records and the dealer shift
 - [Session history](manual/replaying-hands-and-finding-patterns.md#session-history) · Replaying hands and finding patterns
+- [Session history](manual/sessions-records-and-the-dealer-shift.md#session-history) · Sessions, records and the dealer shift
 - [Session notes](manual/reading-progress-without-chasing-a-score.md#session-notes) · Reading progress without chasing a score
 - [Session planner](manual/planning-and-reviewing-a-session.md#session-planner) · Planning and reviewing a session
 - [Session stamina](manual/mental-game-practice-exercises.md#session-stamina) · Mental game practice exercises
@@ -671,14 +707,17 @@ Choose a letter or use Find in your browser. For a private table, hand or accoun
 - [Shared hand replay](manual/replaying-hands-and-finding-patterns.md#shared-hand-replay) · Replaying hands and finding patterns
 - [Shared hands](manual/opening-the-right-invitation-or-shared-link.md#shared-hands) · Opening the right invitation or shared link
 - [Shared statement](manual/opening-the-right-invitation-or-shared-link.md#shared-statement) · Opening the right invitation or shared link
-- [Shift](manual/sessions-records-and-the-dealer-shift.md#shift) · Sessions, records and the dealer shift
 - [Shift analytics](manual/sessions-records-and-the-dealer-shift.md#shift-analytics) · Sessions, records and the dealer shift
+- [Shift](manual/sessions-records-and-the-dealer-shift.md#shift) · Sessions, records and the dealer shift
 - [Short Cash Stacks](manual/cash-games-practice-exercises.md#short-cash-stacks) · Cash games practice exercises
 - [Short deck](manual/range-study-from-the-blinds-to-the-river.md#short-deck) · Range study from the blinds to the river
 - [Short Stack MTT](manual/multi-table-tournaments-practice-exercises.md#short-stack-mtt) · Multi-table tournaments practice exercises
 - [Shot clock](manual/directing-a-home-game.md#shot-clock) · Directing a home game
 - [Shot taking](manual/planning-and-reviewing-a-session.md#shot-taking) · Planning and reviewing a session
+- [Should a home game use a shot clock?](tools/shot-clock.md) · Tool article
+- [Should I play cash games, tournaments or sit-and-gos?](tools/format-quiz.md) · Tool article
 - [Should I sit out, stand up at the big blind or leave the table?](articles/seat.md) · In depth
+- [Should I wait for a better table or play now?](tools/table-selection-calculator.md) · Tool article
 - [Shove Math](manual/multi-table-tournaments-practice-exercises.md#shove-math) · Multi-table tournaments practice exercises
 - [Side pots](manual/calculating-a-price-at-the-table.md#side-pots) · Calculating a price at the table
 - [Sign in](manual/finding-your-first-table.md#sign-in) · Finding your first table
@@ -702,8 +741,8 @@ Choose a letter or use Find in your browser. For a private table, hand or accoun
 - [Squad invitation](manual/using-club-commander-at-a-live-venue.md#squad-invitation) · Using Club Commander at a live venue
 - [Squads](manual/using-club-commander-at-a-live-venue.md#squads) · Using Club Commander at a live venue
 - [Squeeze Math](manual/multi-table-tournaments-practice-exercises.md#squeeze-math) · Multi-table tournaments practice exercises
-- [Stack-to-pot ratio](manual/range-study-from-the-blinds-to-the-river.md#stack-to-pot-ratio) · Range study from the blinds to the river
 - [Stack-to-pot ratio](manual/calculating-a-price-at-the-table.md#stack-to-pot-ratio) · Calculating a price at the table
+- [Stack-to-pot ratio](manual/range-study-from-the-blinds-to-the-river.md#stack-to-pot-ratio) · Range study from the blinds to the river
 - [Stakes](manual/a-readers-map-of-the-learning-library.md#stakes) · A reader’s map of the learning library
 - [Staking arithmetic](manual/understanding-tournament-structures-and-payouts.md#staking-arithmetic) · Understanding tournament structures and payouts
 - [Start page and feature directory](manual/opening-the-right-invitation-or-shared-link.md#start-page-and-feature-directory) · Opening the right invitation or shared link
@@ -715,9 +754,9 @@ Choose a letter or use Find in your browser. For a private table, hand or accoun
 - [Strategy Sampling](manual/advanced-decisions-practice-exercises.md#strategy-sampling) · Advanced decisions practice exercises
 - [Strategy study alternatives](manual/choosing-a-product-for-a-particular-job.md#strategy-study-alternatives) · Choosing a product for a particular job
 - [Streaks](manual/building-a-repeatable-training-session.md#streaks) · Building a repeatable training session
+- [Study group finder](manual/preparing-for-a-tournament-with-other-players.md#study-group-finder) · Preparing for a tournament with other players
 - [Study Group](manual/mixed-skills-practice-exercises.md#study-group) · Mixed skills practice exercises
 - [Study group](manual/preparing-for-a-tournament-with-other-players.md#study-group) · Preparing for a tournament with other players
-- [Study group finder](manual/preparing-for-a-tournament-with-other-players.md#study-group-finder) · Preparing for a tournament with other players
 - [Study habits](manual/mental-game-practice-exercises.md#study-habits) · Mental game practice exercises
 - [Study plan](manual/building-a-repeatable-training-session.md#study-plan) · Building a repeatable training session
 - [Survival mode](manual/choosing-a-trivia-challenge.md#survival-mode) · Choosing a trivia challenge
@@ -843,27 +882,42 @@ Choose a letter or use Find in your browser. For a private table, hand or accoun
 - [Weakness scanner](manual/reading-progress-without-chasing-a-score.md#weakness-scanner) · Reading progress without chasing a score
 - [Weekly Wire](manual/reading-the-magazine-and-weekly-wire.md#weekly-wire) · Reading the magazine and Weekly Wire
 - [Welcome messages](manual/running-the-membership-desk.md#welcome-messages) · Running the membership desk
+- [What bet size gets all the chips in by the river?](tools/geometric-bet-calculator.md) · Tool article
+- [What can a poker quiz score tell me?](tools/poker-iq-test.md) · Tool article
 - [What changes a tournament decision?](tournaments.md) · Field guide
 - [What does a host do when nine people want eight seats?](articles/home-games.md) · In depth
+- [What does stack-to-pot ratio tell me on the flop?](tools/spr-calculator.md) · Tool article
 - [What happens after I scan a poker receipt?](articles/receipts.md) · In depth
 - [What happens if someone raises after I select a pre-action?](articles/preactions.md) · In depth
+- [What is a fair way to chop a tournament?](tools/chop-calculator.md) · Tool article
+- [What is my tournament stack worth in prize money?](tools/icm-calculator.md) · Tool article
 - [What is the difference between a top-up, a rebuy and an add-on?](articles/automatic.md) · In depth
+- [What makes a flop wet or dry?](tools/board-texture-analyzer.md) · Tool article
+- [What price does the small blind get when everyone folds?](tools/blind-vs-blind-calculator.md) · Tool article
+- [What records should a poker player keep for taxes?](tools/poker-tax-calculator.md) · Tool article
 - [What should a club manager check at a shift handoff?](articles/operator.md) · In depth
+- [What should I do before and after a poker session?](tools/warmup-cooldown-routine.md) · Tool article
 - [What should I see between joining a waitlist and taking a seat?](articles/room-arrival.md) · In depth
-- [Wheel](manual/a-first-visit-to-the-rewards-center.md#wheel) · A first visit to the rewards center
 - [Wheel operations](manual/a-first-visit-to-the-rewards-center.md#wheel-operations) · A first visit to the rewards center
+- [Wheel](manual/a-first-visit-to-the-rewards-center.md#wheel) · A first visit to the rewards center
+- [When is moving all-in with ten big blinds correct?](tools/push-fold-calculator.md) · Tool article
+- [When should I take a shot at higher stakes?](tools/shot-taking-calculator.md) · Tool article
+- [Where can I look up a specific Hold'em matchup?](tools/holdem-matchups.md) · Tool article
 - [Where did my club item, gift or merchandise order go?](articles/market.md) · In depth
 - [Where should a first-time player begin in Poker Academy?](articles/study.md) · In depth
 - [Which name, notes and statistics can other players see?](articles/identity.md) · In depth
+- [Who wins when two players hold the same pair?](tools/who-wins-calculator.md) · Tool article
 - [Who wins](manual/calculating-a-price-at-the-table.md#who-wins) · Calculating a price at the table
 - [Why can two preflop charts give different answers for ace-jack?](articles/charts.md) · In depth
 - [Why did my bankroll rise when my session lost money?](articles/bankroll.md) · In depth
 - [Why do club and union reports show different totals?](articles/reports.md) · In depth
 - [Why do continuation-bet and showdown percentages look so different?](articles/postflop-hud.md) · In depth
+- [Why do good players fold aces in a satellite?](tools/satellite-calculator.md) · Tool article
 - [Why is a completed challenge missing from the rewards I can use?](articles/rewards.md) · In depth
+- [Why should I fold more near the money?](tools/bubble-factor-calculator.md) · Tool article
 - [Win rate](manual/planning-and-reviewing-a-session.md#win-rate) · Planning and reviewing a session
-- [Win-rate confidence](manual/planning-and-reviewing-a-session.md#win-rate-confidence) · Planning and reviewing a session
 - [Winners tilt](manual/mental-game-practice-exercises.md#winners-tilt) · Mental game practice exercises
+- [Win-rate confidence](manual/planning-and-reviewing-a-session.md#win-rate-confidence) · Planning and reviewing a session
 - [Wire edition](manual/reading-the-magazine-and-weekly-wire.md#wire-edition) · Reading the magazine and Weekly Wire
 - [Wire feed](manual/reading-the-magazine-and-weekly-wire.md#wire-feed) · Reading the magazine and Weekly Wire
 - [Wishlist](manual/shopping-rewards-and-membership.md#wishlist) · Shopping, rewards and membership
