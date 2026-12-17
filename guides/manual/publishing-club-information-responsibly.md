@@ -13,7 +13,6 @@ Club Arena appears as Poker Arena on Smarter.Poker. Online tables use play credi
 - [House ads](#house-ads)
 - [Commerce desk](#commerce-desk)
 - [Rabbit Hunt](#rabbit-hunt)
-- [Diamond support](#diamond-support)
 
 ## Advertising
 
@@ -50,10 +49,6 @@ For an item inquiry, match the listing to the order reference. Keep personal con
 ## Rabbit Hunt
 
 Cards revealed after a hand ends illustrate a possible runout. They cannot change the awarded pot or prove an earlier fold was wrong. [Read the full article](../features/publishing-club-information-responsibly/rabbit-hunt.md)
-
-## Diamond support
-
-Identify the product, round or offer behind a Diamond inquiry. Include only the minimum reference a support person needs.
 
 ## Further reading
 

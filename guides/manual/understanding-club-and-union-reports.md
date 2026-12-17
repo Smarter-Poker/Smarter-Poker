@@ -8,7 +8,6 @@ Club Arena appears as Poker Arena on Smarter.Poker. Online tables use play credi
 - [Create a union](#create-a-union)
 - [Union overview](#union-overview)
 - [Union operations](#union-operations)
-- [Union Diamond costs](#union-diamond-costs)
 - [Union table management](#union-table-management)
 - [Union games](#union-games)
 - [Union data](#union-data)
@@ -33,10 +32,6 @@ Identify which clubs are active for the period you are studying. A club that joi
 ## Union operations
 
 Decide whether a change belongs to a single club or the whole group. Confirm the intended scope with the organizer. [Read the full article](../features/understanding-club-and-union-reports/union-operations.md)
-
-## Union Diamond costs
-
-Compare club-level usage with the corresponding union period. Avoid adding the union total to the underlying club entries.
 
 ## Union table management
 

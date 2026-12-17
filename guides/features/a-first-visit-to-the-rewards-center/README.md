@@ -12,3 +12,4 @@ One article for each part of [A first visit to the rewards center](../../manual/
 - [How do I check whether a Poker Arena promotion applies to me?](promotions.md)
 - [How do I check my VIP membership and benefits in Poker Arena?](vip.md)
 - [How do I claim the Daily Bonus in Poker Arena?](bonuses.md)
+- [How do I read my daily, weekly and monthly challenges in Poker Arena?](challenges.md)

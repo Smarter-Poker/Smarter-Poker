@@ -64,7 +64,6 @@ Choose a letter or use Find in your browser. For a private table, hand or accoun
 - [Board textures](manual/a-readers-map-of-the-learning-library.md#board-textures) · A reader’s map of the learning library
 - [Bomb pot report](manual/planning-a-club-night.md#bomb-pot-report) · Planning a club night
 - [Bomb pot settings](manual/planning-a-club-night.md#bomb-pot-settings) · Planning a club night
-- [Bonus replay](manual/replaying-hands-and-finding-patterns.md#bonus-replay) · Replaying hands and finding patterns
 - [Bonuses](manual/a-first-visit-to-the-rewards-center.md#bonuses) · A first visit to the rewards center
 - [Bounties](manual/understanding-tournament-structures-and-payouts.md#bounties) · Understanding tournament structures and payouts
 - [Bounty trainer](manual/preparing-for-a-tournament-with-other-players.md#bounty-trainer) · Preparing for a tournament with other players
@@ -118,7 +117,6 @@ Choose a letter or use Find in your browser. For a private table, hand or accoun
 - [Club Commander for venues](manual/player-tools-and-live-room-displays.md#club-commander-for-venues) · Player tools and live room displays
 - [Club control](manual/running-the-membership-desk.md#club-control) · Running the membership desk
 - [Club Data](manual/running-the-membership-desk.md#club-data) · Running the membership desk
-- [Club Diamond costs](manual/a-first-visit-to-the-rewards-center.md#club-diamond-costs) · A first visit to the rewards center
 - [Club embed](manual/how-to-cite-and-share-a-poker-resource.md#club-embed) · How to cite and share a poker resource
 - [Club finances](manual/reading-a-wallet-or-cashier-record.md#club-finances) · Reading a wallet or cashier record
 - [Club home](manual/finding-your-first-table.md#club-home) · Finding your first table
@@ -158,7 +156,6 @@ Choose a letter or use Find in your browser. For a private table, hand or accoun
 - [Course two exam](manual/poker-academy-from-the-first-lesson-to-a-study-group.md#course-two-exam) · Poker Academy from the first lesson to a study group
 - [Course two unit](manual/poker-academy-from-the-first-lesson-to-a-study-group.md#course-two-unit) · Poker Academy from the first lesson to a study group
 - [Courses](manual/choosing-a-product-for-a-particular-job.md#courses) · Choosing a product for a particular job
-- [Crash](manual/a-first-visit-to-the-rewards-center.md#crash) · A first visit to the rewards center
 - [Create a club](manual/finding-your-first-table.md#create-a-club) · Finding your first table
 - [Create a home game](manual/finding-and-hosting-a-home-game.md#create-a-home-game) · Finding and hosting a home game
 - [Create a page](manual/messages-posts-and-community-pages.md#create-a-page) · Messages, posts and community pages
@@ -166,7 +163,6 @@ Choose a letter or use Find in your browser. For a private table, hand or accoun
 - [Create a table](manual/planning-a-club-night.md#create-a-table) · Planning a club night
 - [Create a union](manual/understanding-club-and-union-reports.md#create-a-union) · Understanding club and union reports
 - [Credit administration](manual/reading-a-wallet-or-cashier-record.md#credit-administration) · Reading a wallet or cashier record
-- [Crossing](manual/a-first-visit-to-the-rewards-center.md#crossing) · A first visit to the rewards center
 - [Custom rake](manual/making-sense-of-hand-analysis-and-solver-results.md#custom-rake) · Making sense of hand analysis and solver results
 - [Custom solve](manual/making-sense-of-hand-analysis-and-solver-results.md#custom-solve) · Making sense of hand analysis and solver results
 
@@ -186,10 +182,7 @@ Choose a letter or use Find in your browser. For a private table, hand or accoun
 - [Deep Cash Stacks](manual/cash-games-practice-exercises.md#deep-cash-stacks) · Cash games practice exercises
 - [Deep Stack MTT](manual/multi-table-tournaments-practice-exercises.md#deep-stack-mtt) · Multi-table tournaments practice exercises
 - [Diagnostic](manual/connecting-practice-replays-and-quizzes.md#diagnostic) · Connecting practice, replays and quizzes
-- [Diamond game operations](manual/a-first-visit-to-the-rewards-center.md#diamond-game-operations) · A first visit to the rewards center
-- [Diamond games](manual/a-first-visit-to-the-rewards-center.md#diamond-games) · A first visit to the rewards center
 - [Diamond Store](manual/shopping-rewards-and-membership.md#diamond-store) · Shopping, rewards and membership
-- [Diamond support](manual/publishing-club-information-responsibly.md#diamond-support) · Publishing club information responsibly
 - [Direct messages](manual/how-club-members-stay-in-touch.md#direct-messages) · How club members stay in touch
 - [Disputes](manual/reading-a-wallet-or-cashier-record.md#disputes) · Reading a wallet or cashier record
 - [Disputes at a venue](manual/following-a-tournament-calendar.md#disputes-at-a-venue) · Following a tournament calendar
@@ -199,7 +192,6 @@ Choose a letter or use Find in your browser. For a private table, hand or accoun
 
 ## E
 
-- [Earn Diamonds](manual/a-first-visit-to-the-rewards-center.md#earn-diamonds) · A first visit to the rewards center
 - [Edit profile](manual/getting-oriented-in-world-hub.md#edit-profile) · Getting oriented in World Hub
 - [Editorial standards and verification](manual/how-to-cite-and-share-a-poker-resource.md#editorial-standards-and-verification) · How to cite and share a poker resource
 - [Ego killer](manual/mental-game-practice-exercises.md#ego-killer) · Mental game practice exercises
@@ -637,6 +629,7 @@ Choose a letter or use Find in your browser. For a private table, hand or accoun
 - [How do I read and reply to direct messages in Poker Arena?](features/how-club-members-stay-in-touch/direct-messages.md) · Feature article
 - [How do I read flop texture before choosing a play?](features/cash-games-practice-exercises/texture-reading.md) · Feature article
 - [How do I read my accuracy by seat on the Position mastery page?](features/range-study-from-the-blinds-to-the-river/position-mastery.md) · Feature article
+- [How do I read my daily, weekly and monthly challenges in Poker Arena?](features/a-first-visit-to-the-rewards-center/challenges.md) · Feature article
 - [How do I read my practice history in the Range Lab?](features/memory-charts-and-coaching/memory-statistics.md) · Feature article
 - [How do I read my Session History and spot a duplicate entry?](features/sessions-records-and-the-dealer-shift/session-history.md) · Feature article
 - [How do I read my training achievements in World Hub?](features/reading-progress-without-chasing-a-score/training-achievements.md) · Feature article
@@ -1003,7 +996,6 @@ Choose a letter or use Find in your browser. For a private table, hand or accoun
 - [Messenger document views](manual/messages-posts-and-community-pages.md#messenger-document-views) · Messages, posts and community pages
 - [Milestones](manual/reading-progress-without-chasing-a-score.md#milestones) · Reading progress without chasing a score
 - [Mind master](manual/mental-game-practice-exercises.md#mind-master) · Mental game practice exercises
-- [Mines](manual/a-first-visit-to-the-rewards-center.md#mines) · A first visit to the rewards center
 - [Minimum Defense Math](manual/advanced-decisions-practice-exercises.md#minimum-defense-math) · Advanced decisions practice exercises
 - [Mixed game placards](manual/directing-a-home-game.md#mixed-game-placards) · Directing a home game
 - [Mixed questions](manual/choosing-a-trivia-challenge.md#mixed-questions) · Choosing a trivia challenge
@@ -1090,7 +1082,6 @@ Choose a letter or use Find in your browser. For a private table, hand or accoun
 - [Player types](manual/a-readers-map-of-the-learning-library.md#player-types) · A reader’s map of the learning library
 - [Player videos](manual/video-study-and-player-discovery.md#player-videos) · Video study and player discovery
 - [Playlist](manual/video-study-and-player-discovery.md#playlist) · Video study and player discovery
-- [Plinko](manual/a-first-visit-to-the-rewards-center.md#plinko) · A first visit to the rewards center
 - [Poker Academy](manual/poker-academy-from-the-first-lesson-to-a-study-group.md#poker-academy) · Poker Academy from the first lesson to a study group
 - [Poker Arena entry](manual/connecting-practice-replays-and-quizzes.md#poker-arena-entry) · Connecting practice, replays and quizzes
 - [Poker Brain](manual/memory-charts-and-coaching.md#poker-brain) · Memory, charts and coaching
@@ -1371,7 +1362,6 @@ Choose a letter or use Find in your browser. For a private table, hand or accoun
 ## U
 
 - [Union data](manual/understanding-club-and-union-reports.md#union-data) · Understanding club and union reports
-- [Union Diamond costs](manual/understanding-club-and-union-reports.md#union-diamond-costs) · Understanding club and union reports
 - [Union games](manual/understanding-club-and-union-reports.md#union-games) · Understanding club and union reports
 - [Union operations](manual/understanding-club-and-union-reports.md#union-operations) · Understanding club and union reports
 - [Union overview](manual/understanding-club-and-union-reports.md#union-overview) · Understanding club and union reports
@@ -1473,8 +1463,6 @@ Choose a letter or use Find in your browser. For a private table, hand or accoun
 - [What should I do if there is a dispute at a live poker table?](features/following-a-tournament-calendar/disputes-at-a-venue.md) · Feature article
 - [What should I do on my first visit to a live poker room?](features/following-a-tournament-calendar/first-visit.md) · Feature article
 - [What should I see between joining a waitlist and taking a seat?](articles/room-arrival.md) · In depth
-- [Wheel operations](manual/a-first-visit-to-the-rewards-center.md#wheel-operations) · A first visit to the rewards center
-- [Wheel](manual/a-first-visit-to-the-rewards-center.md#wheel) · A first visit to the rewards center
 - [When can I treat my chip share as my share of the prize in Chip Lead Math?](features/spins-and-sit-and-go-practice-exercises/chip-lead-math.md) · Feature article
 - [When do I use the settlement dashboard or Settlement History in Poker Arena?](features/reading-a-wallet-or-cashier-record/settlement-dashboard-and-history.md) · Feature article
 - [When is moving all-in with ten big blinds correct?](tools/push-fold-calculator.md) · Tool article
