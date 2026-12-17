@@ -19,39 +19,39 @@ Club Arena appears as Poker Arena on Smarter.Poker. Online tables use play credi
 
 ## Sign in
 
-If your club list looks empty on a new device, compare the profile with the one that received the invitation. A second account can make a valid membership look lost.
+If your club list looks empty on a new device, compare the profile with the one that received the invitation. A second account can make a valid membership look lost. [Read the full article](../features/finding-your-first-table/sign-in.md)
 
 ## Invitation codes
 
-Open the invitation from the person who sent it. Confirm the displayed club name with the host through a separate conversation before requesting entry.
+Open the invitation from the person who sent it. Confirm the displayed club name with the host through a separate conversation before requesting entry. [Read the full article](../features/finding-your-first-table/invitation-codes.md)
 
 ## Arena home
 
-Start by deciding whether you want a particular club or a particular game. A familiar club can have several active tables with different rules.
+Start by deciding whether you want a particular club or a particular game. A familiar club can have several active tables with different rules. [Read the full article](../features/finding-your-first-table/arena-home.md)
 
 ## Club list
 
-Two nearly identical badges can belong to different groups. Match the club identifier with the invitation before looking for a missing table.
+Two nearly identical badges can belong to different groups. Match the club identifier with the invitation before looking for a missing table. [Read the full article](../features/finding-your-first-table/club-list.md)
 
 ## Create a club
 
-Choose a name your players can distinguish in a short list. Agree on the game rules and a contact for disputes before sending the first invite.
+Choose a name your players can distinguish in a short list. Agree on the game rules and a contact for disputes before sending the first invite. [Read the full article](../features/finding-your-first-table/create-a-club.md)
 
 ## Club home
 
-Read the latest announcement alongside the standing rules. A temporary Friday schedule may differ from the usual weekly start.
+Read the latest announcement alongside the standing rules. A temporary Friday schedule may differ from the usual weekly start. [Read the full article](../features/finding-your-first-table/club-home.md)
 
 ## Lobby
 
-Compare the game, blind level and open seats. An empty chair on a table display can still belong to someone returning from a break.
+Compare the game, blind level and open seats. An empty chair on a table display can still belong to someone returning from a break. [Read the full article](../features/finding-your-first-table/lobby.md)
 
 ## Waitlist
 
-Keep seat alerts available while you wait. If your name disappears, look for a seat call or a time limit before joining again.
+Keep seat alerts available while you wait. If your name disappears, look for a seat call or a time limit before joining again. [Read the full article](../features/finding-your-first-table/waitlist.md)
 
 ## Table
 
-Locate the dealer button and the current amount to call. When someone raises, reread the total on the action control before acting on a choice you made earlier.
+Locate the dealer button and the current amount to call. When someone raises, reread the total on the action control before acting on a choice you made earlier. [Read the full article](../features/finding-your-first-table/table.md)
 
 ## Flash Pool
 
@@ -59,7 +59,7 @@ In fast formats, a new deal can change your seat relative to the button. Rebuild
 
 ## Lightning table
 
-Check the blinds and effective stack after a move. A familiar opponent may be playing a different stack in the new hand.
+Check the blinds and effective stack after a move. A familiar opponent may be playing a different stack in the new hand. [Read the full article](../features/finding-your-first-table/lightning-table.md)
 
 ## Club Lightning
 

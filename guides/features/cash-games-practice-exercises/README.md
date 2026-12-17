@@ -1,0 +1,31 @@
+# Cash games practice exercises: individual articles
+
+[All feature articles](../README.md) · [All guides](../../README.md) · [A–Z feature index](../../topics.md)
+
+One article for each part of [Cash games practice exercises](../../manual/cash-games-practice-exercises.md) in the player and organizer manual.
+
+- [How do I work out the price of calling a preflop raise from each blind?](preflop-math.md)
+- [How do I compare continuation bet sizes on the flop?](continuation-bet-sizing.md)
+- [How do I calculate pot odds when I am facing a bet?](facing-a-bet.md)
+- [How do I decide whether a river bet is a value bet?](river-value.md)
+- [How do I calculate the maximum raise in pot-limit Omaha?](omaha-pot-limits.md)
+- [How does position change who acts last after the flop?](position.md)
+- [How do I count the pot and stack depth in a three-bet pot?](three-bet-pots.md)
+- [How do I plan flop bets in a four-bet pot?](four-bet-pots.md)
+- [How do deep stacks change the number of bets left in a cash game hand?](deep-cash-stacks.md)
+- [How do I measure a raise against a short stack in a cash game?](short-cash-stacks.md)
+- [How do I respond when a player leads into the preflop raiser?](facing-a-flop-lead.md)
+- [How do I choose between betting, checking and calling on the river?](river-decisions.md)
+- [How do I size and judge a turn probe bet after the flop checks through?](turn-probe-bets.md)
+- [How do I calculate what a bettor owes after a check-raise?](check-raise-math.md)
+- [How do I calculate the price of an overbet for the caller and the bluffer?](overbets.md)
+- [How do pot odds change when another player has already called?](multiway-pots.md)
+- [How does capped rake change the pot I am playing for?](rake-awareness.md)
+- [How does blind versus blind play differ from true heads-up play?](blind-versus-blind.md)
+- [How does a live straddle change stack depth and preflop prices?](live-straddles.md)
+- [How do I estimate how many hands I can play after a wait for a table?](table-selection-math.md)
+- [How does a mixed strategy work, and how do I practice mixing?](mixed-strategies.md)
+- [How do I read flop texture before choosing a play?](texture-reading.md)
+- [How do I count the cards that can cost a vulnerable hand the lead?](equity-denial.md)
+- [How do I use a check to keep the pot smaller?](pot-control.md)
+- [How do I catch unit errors when doing cash game math?](cash-math-challenge.md)
