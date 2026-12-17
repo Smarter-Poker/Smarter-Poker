@@ -1,6 +1,6 @@
 # Practical poker questions
 
-[All guides](../README.md) · [Find a feature by name](../topics.md) · [Read the poker tool articles](../tools/README.md)
+[All guides](../README.md) · [Find a feature by name](../topics.md) · [Read the poker tool articles](../tools/README.md) · [Read the feature articles](../features/README.md)
 
 ## Account, tracking and dealer work
 

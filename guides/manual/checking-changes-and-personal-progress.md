@@ -13,15 +13,15 @@ Club Arena appears as Poker Arena on Smarter.Poker. Online tables use play credi
 
 ## Bankroll Challenge
 
-Read the official 25 to 1K rules and look up your own challenge status. Use the recorded progress for the challenge rather than inferring it from the current wallet alone.
+Read the official 25 to 1K rules and look up your own challenge status. Use the recorded progress for the challenge rather than inferring it from the current wallet alone. [Read the full article](../features/checking-changes-and-personal-progress/bankroll-challenge.md)
 
 ## Club change history
 
-Identify the first time the new behavior appeared. Compare the previous and current setting with the time of the recorded change before asking another manager to edit it.
+Identify the first time the new behavior appeared. Compare the previous and current setting with the time of the recorded change before asking another manager to edit it. [Read the full article](../features/checking-changes-and-personal-progress/club-change-history.md)
 
 ## Roster export
 
-Select only the records needed for the task. Compare the count with the filtered roster and keep the export away from public spreadsheets and group messages.
+Select only the records needed for the task. Compare the count with the filtered roster and keep the export away from public spreadsheets and group messages. [Read the full article](../features/checking-changes-and-personal-progress/roster-export.md)
 
 ## HUD support
 
@@ -29,7 +29,7 @@ When reporting a display issue, identify the screen, stat label and sample you e
 
 ## Smarter HUD
 
-Read the definition of each statistic and identify the hands that qualify. A player's action frequency can change with position even when their underlying strategy stays the same.
+Read the definition of each statistic and identify the hands that qualify. A player's action frequency can change with position even when their underlying strategy stays the same. [Read the full article](../features/checking-changes-and-personal-progress/smarter-hud.md)
 
 ## Advanced union data
 

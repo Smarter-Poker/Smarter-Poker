@@ -1,6 +1,6 @@
 # Poker tool articles
 
-[All guides](../README.md) · [Practical questions](../articles/README.md) · [Player and organizer manual](../manual/README.md) · [A–Z feature index](../topics.md)
+[All guides](../README.md) · [Practical questions](../articles/README.md) · [Player and organizer manual](../manual/README.md) · [A–Z feature index](../topics.md) · [Read the feature articles](../features/README.md)
 
 One article for each free calculator and planner in the [Smarter.Poker tool library](https://smarter.poker/tools). Each starts from a question, works one example by hand and links to the tool so you can check the answer and change the numbers.
 

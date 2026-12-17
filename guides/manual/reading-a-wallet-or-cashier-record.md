@@ -20,27 +20,27 @@ Club Arena appears as Poker Arena on Smarter.Poker. Online tables use play credi
 
 ## Wallet
 
-Identify the balance type before comparing amounts. Table credits, promotional awards and Diamonds serve different purposes.
+Identify the balance type before comparing amounts. Table credits, promotional awards and Diamonds serve different purposes. [Read the full article](../features/reading-a-wallet-or-cashier-record/wallet.md)
 
 ## Cashier
 
-Confirm the club and player before looking up a record. If the display changes between views, follow the transaction reference to the statement.
+Confirm the club and player before looking up a record. If the display changes between views, follow the transaction reference to the statement. [Read the full article](../features/reading-a-wallet-or-cashier-record/cashier.md)
 
 ## Cashier statements
 
-Start at the opening balance. Trace each posted change once and compare the result with the closing balance, allowing for adjustments.
+Start at the opening balance. Trace each posted change once and compare the result with the closing balance, allowing for adjustments. [Read the full article](../features/reading-a-wallet-or-cashier-record/cashier-statements.md)
 
 ## Transactions
 
-Use the record number, time and status together. Two entries for the same amount may represent different actions.
+Use the record number, time and status together. Two entries for the same amount may represent different actions. [Read the full article](../features/reading-a-wallet-or-cashier-record/transactions.md)
 
 ## Club finances
 
-Compare a point-in-time balance with other balances from that instant. Use the period report for activity that occurred between two dates.
+Compare a point-in-time balance with other balances from that instant. Use the period report for activity that occurred between two dates. [Read the full article](../features/reading-a-wallet-or-cashier-record/club-finances.md)
 
 ## Rakeback
 
-Inspect the eligible activity, rate and period separately. A displayed rate by itself cannot explain a posted amount.
+Inspect the eligible activity, rate and period separately. A displayed rate by itself cannot explain a posted amount. [Read the full article](../features/reading-a-wallet-or-cashier-record/rakeback.md)
 
 ## Financial alerts
 
@@ -52,7 +52,7 @@ Keep the original reference attached to follow-up evidence. A later status chang
 
 ## Disputes
 
-Include a short timeline, the disputed record and the outcome you expected. Use the private channel for the relevant club.
+Include a short timeline, the disputed record and the outcome you expected. Use the private channel for the relevant club. [Read the full article](../features/reading-a-wallet-or-cashier-record/disputes.md)
 
 ## Financial health
 
@@ -60,11 +60,11 @@ Check the age and coverage of a status report. A healthy summary does not resolv
 
 ## Rate audit
 
-Compare the effective date of a rate with the time of the event. A current setting can differ from the one that applied then.
+Compare the effective date of a rate with the time of the event. A current setting can differ from the one that applied then. [Read the full article](../features/reading-a-wallet-or-cashier-record/rate-audit.md)
 
 ## Settlement dashboard and history
 
-Use the dashboard for open periods and history for past records. Match the period identifier when reconciling a correction.
+Use the dashboard for open periods and history for past records. Match the period identifier when reconciling a correction. [Read the full article](../features/reading-a-wallet-or-cashier-record/settlement-dashboard-and-history.md)
 
 ## Credit administration
 

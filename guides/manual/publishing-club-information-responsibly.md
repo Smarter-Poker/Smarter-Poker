@@ -17,27 +17,27 @@ Club Arena appears as Poker Arena on Smarter.Poker. Online tables use play credi
 
 ## Advertising
 
-Choose a specific destination for the reader. A Friday tournament announcement should identify the host, registration window and time zone.
+Choose a specific destination for the reader. A Friday tournament announcement should identify the host, registration window and time zone. [Read the full article](../features/publishing-club-information-responsibly/advertising.md)
 
 ## Marketplace
 
-Read who provides an item and what is included. Check whether access applies to a person or club before comparing offers.
+Read who provides an item and what is included. Check whether access applies to a person or club before comparing offers. [Read the full article](../features/publishing-club-information-responsibly/marketplace.md)
 
 ## Terms of service
 
-Review eligibility, account responsibilities and how play credits work. The published terms also explain the possible presence of AI opponents. [Open Terms of service](https://smarter.poker/hub/club-arena/legal)
+Review eligibility, account responsibilities and how play credits work. The published terms also explain the possible presence of AI opponents. [Open Terms of service](https://smarter.poker/hub/club-arena/legal) [Read the full article](../features/publishing-club-information-responsibly/terms-of-service.md)
 
 ## Promotion rules
 
-Read the dates and qualifying activities alongside the offer. Keep the version that applied when you participated. [Open Promotion rules](https://smarter.poker/hub/club-arena/legal/promotions)
+Read the dates and qualifying activities alongside the offer. Keep the version that applied when you participated. [Open Promotion rules](https://smarter.poker/hub/club-arena/legal/promotions) [Read the full article](../features/publishing-club-information-responsibly/promotion-rules.md)
 
 ## Fair gaming
 
-Use the published standards when raising a concern. Send a precise example through the reporting channel without naming players publicly. [Open Fair gaming](https://smarter.poker/hub/club-arena/legal/fair-gaming)
+Use the published standards when raising a concern. Send a precise example through the reporting channel without naming players publicly. [Open Fair gaming](https://smarter.poker/hub/club-arena/legal/fair-gaming) [Read the full article](../features/publishing-club-information-responsibly/fair-gaming.md)
 
 ## Privacy
 
-Before sharing a replay or profile, check what other people can see. Remove private correspondence from supporting images. [Open Privacy](https://smarter.poker/hub/club-arena/legal/privacy)
+Before sharing a replay or profile, check what other people can see. Remove private correspondence from supporting images. [Open Privacy](https://smarter.poker/hub/club-arena/legal/privacy) [Read the full article](../features/publishing-club-information-responsibly/privacy.md)
 
 ## House ads
 
@@ -49,7 +49,7 @@ For an item inquiry, match the listing to the order reference. Keep personal con
 
 ## Rabbit Hunt
 
-Cards revealed after a hand ends illustrate a possible runout. They cannot change the awarded pot or prove an earlier fold was wrong.
+Cards revealed after a hand ends illustrate a possible runout. They cannot change the awarded pot or prove an earlier fold was wrong. [Read the full article](../features/publishing-club-information-responsibly/rabbit-hunt.md)
 
 ## Diamond support
 

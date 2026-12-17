@@ -15,7 +15,7 @@ Club Arena appears as Poker Arena on Smarter.Poker. Online tables use play credi
 
 ## Shared hand replay
 
-Pause just before the largest bet. Cover the result and write down two plausible hands for each player. Share only the replay intended for that audience.
+Pause just before the largest bet. Cover the result and write down two plausible hands for each player. Share only the replay intended for that audience. [Read the full article](../features/replaying-hands-and-finding-patterns/shared-hand-replay.md)
 
 ## Bonus replay
 
@@ -23,23 +23,23 @@ Record the round and any award shown separately. A replay explains the sequence 
 
 ## Hand history
 
-Search around the table time, allowing for a session that crossed midnight. Match the blinds and seat before treating two similar showdowns as the same hand.
+Search around the table time, allowing for a session that crossed midnight. Match the blinds and seat before treating two similar showdowns as the same hand. [Read the full article](../features/replaying-hands-and-finding-patterns/hand-history.md)
 
 ## Play and review
 
-Pick one decision from the session while you still remember the alternatives. Revisit it later without the distraction of the final result.
+Pick one decision from the session while you still remember the alternatives. Revisit it later without the distraction of the final result. [Read the full article](../features/replaying-hands-and-finding-patterns/play-and-review.md)
 
 ## Session history
 
-A table change can divide an evening into several sessions. Line up start and end times before totaling time played, especially when tables overlap.
+A table change can divide an evening into several sessions. Line up start and end times before totaling time played, especially when tables overlap. [Read the full article](../features/replaying-hands-and-finding-patterns/session-history.md)
 
 ## Player statistics
 
-A three-bet percentage needs an opportunity count. Two raises in four chances and fifty in a hundred have the same percentage and very different uncertainty.
+A three-bet percentage needs an opportunity count. Two raises in four chances and fifty in a hundred have the same percentage and very different uncertainty. [Read the full article](../features/replaying-hands-and-finding-patterns/player-statistics.md)
 
 ## Member record and statistics
 
-Compare a member with their own previous period using one game type. A switch from full tables to short-handed play changes how often the blinds come around.
+Compare a member with their own previous period using one game type. A switch from full tables to short-handed play changes how often the blinds come around. [Read the full article](../features/replaying-hands-and-finding-patterns/member-record-and-statistics.md)
 
 ## Analytics
 

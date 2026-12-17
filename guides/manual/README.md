@@ -1,6 +1,6 @@
 # Smarter.Poker player and organizer manual
 
-[Find a feature A–Z](../topics.md) · [Read practical questions and worked examples](../articles/README.md) · [Read the poker tool articles](../tools/README.md)
+[Find a feature A–Z](../topics.md) · [Read practical questions and worked examples](../articles/README.md) · [Read the poker tool articles](../tools/README.md) · [Read the feature articles](../features/README.md)
 
 Choose a chapter below, then select a question or screen from its contents. Each section has a permanent heading you can share. Private records open through your own account. When a saved shortcut opens a newer lesson or report, follow the destination shown in the app.
 

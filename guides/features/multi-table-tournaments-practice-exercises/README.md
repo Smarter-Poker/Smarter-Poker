@@ -1,0 +1,31 @@
+# Multi-table tournaments practice exercises: individual articles
+
+[All feature articles](../README.md) · [All guides](../../README.md) · [A–Z feature index](../../topics.md)
+
+One article for each part of [Multi-table tournaments practice exercises](../../manual/multi-table-tournaments-practice-exercises.md) in the player and organizer manual.
+
+- [How do I calculate the break-even fold frequency for an all-in shove?](shove-math.md)
+- [How does ICM turn tournament chips into prize equity?](icm-fundamentals.md)
+- [How do I work out who is under pressure on the tournament bubble?](bubble-pressure.md)
+- [How do payout structures change the value of moving up at a final table?](final-table-icm.md)
+- [How is a progressive knockout bounty split when I eliminate a player?](pko-bounty-math.md)
+- [How do I tell which stacks can survive the next orbit in a satellite?](satellite-survival.md)
+- [How do I measure stack depth as tournament blinds rise?](deep-stack-mtt.md)
+- [How many orbits can a short tournament stack survive?](short-stack-mtt.md)
+- [How do I calculate whether a resteal shove is profitable?](resteal-math.md)
+- [How do I size up a squeeze after a raise and one or more callers?](squeeze-math.md)
+- [How do antes change the math of stealing the blinds?](ante-theft.md)
+- [How does seat position affect a big stack applying pressure?](big-stack-pressure.md)
+- [How do I calculate payout jumps at a final table?](ladder-jumps.md)
+- [How do the blinds rotate when a tournament is three-handed?](three-handed-math.md)
+- [Who posts the small blind and who acts first in heads-up play?](heads-up-duel.md)
+- [How are the main pot and side pot built when a short stack is all in for less than the blind?](chip-and-chair.md)
+- [How do I calculate the price of defending the big blind in a tournament?](big-blind-defense.md)
+- [How do the stacks in the blinds change a button open?](button-opening-math.md)
+- [What is a stop and go, and how does it compare with shoving preflop?](stop-and-go.md)
+- [Which bounties can be won in a three-way all-in?](multiway-bounties.md)
+- [How do I calculate the price of calling a check-shove?](check-shove-math.md)
+- [How do I estimate how many hands are left before the blinds go up?](tournament-clock.md)
+- [How do I compare entry times when registering late for a tournament?](registration-math.md)
+- [How do I check that my stack can support three bets across flop, turn and river?](triple-barrel-math.md)
+- [How do I build a final table worksheet for tournament decisions?](tournament-math-challenge.md)

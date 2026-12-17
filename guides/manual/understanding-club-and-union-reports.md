@@ -28,11 +28,11 @@ Agree on the group name, member clubs and responsibilities before starting. Chec
 
 ## Union overview
 
-Identify which clubs are active for the period you are studying. A club that joined midweek can change a comparison with last week.
+Identify which clubs are active for the period you are studying. A club that joined midweek can change a comparison with last week. [Read the full article](../features/understanding-club-and-union-reports/union-overview.md)
 
 ## Union operations
 
-Decide whether a change belongs to a single club or the whole group. Confirm the intended scope with the organizer.
+Decide whether a change belongs to a single club or the whole group. Confirm the intended scope with the organizer. [Read the full article](../features/understanding-club-and-union-reports/union-operations.md)
 
 ## Union Diamond costs
 
@@ -40,35 +40,35 @@ Compare club-level usage with the corresponding union period. Avoid adding the u
 
 ## Union table management
 
-Before opening a shared game, check which clubs can see it and whether another manager already opened a matching table.
+Before opening a shared game, check which clubs can see it and whether another manager already opened a matching table. [Read the full article](../features/understanding-club-and-union-reports/union-table-management.md)
 
 ## Union games
 
-Use the host and table identifier to recognize the same shared game across lobbies. Two club views may represent one table.
+Use the host and table identifier to recognize the same shared game across lobbies. Two club views may represent one table. [Read the full article](../features/understanding-club-and-union-reports/union-games.md)
 
 ## Union data
 
-Check whether a figure counts unique players or club memberships. A player belonging to two clubs can affect these counts differently.
+Check whether a figure counts unique players or club memberships. A player belonging to two clubs can affect these counts differently. [Read the full article](../features/understanding-club-and-union-reports/union-data.md)
 
 ## Union statements
 
-Align the statement dates, reporting unit and club names. Keep the original statement available if a later correction changes the totals.
+Align the statement dates, reporting unit and club names. Keep the original statement available if a later correction changes the totals. [Read the full article](../features/understanding-club-and-union-reports/union-statements.md)
 
 ## Union settlement
 
-Compare each club's statement with the same closed period. Flag unmatched entries to the authorized operator before relying on a summary.
+Compare each club's statement with the same closed period. Flag unmatched entries to the authorized operator before relying on a summary. [Read the full article](../features/understanding-club-and-union-reports/union-settlement.md)
 
 ## Club settlement
 
-Check outstanding items separately from closed ones. A later adjustment should have its own explanation and reference.
+Check outstanding items separately from closed ones. A later adjustment should have its own explanation and reference. [Read the full article](../features/understanding-club-and-union-reports/club-settlement.md)
 
 ## Agent management
 
-Verify the assigned club and roster when responsibility changes. An agent's current list may differ from the historical group in an older report.
+Verify the assigned club and roster when responsibility changes. An agent's current list may differ from the historical group in an older report. [Read the full article](../features/understanding-club-and-union-reports/agent-management.md)
 
 ## Agent dashboard and portal
 
-Start with the selected club and date interval. For a missing member, compare the assignment date with the period under review.
+Start with the selected club and date interval. For a missing member, compare the assignment date with the period under review. [Read the full article](../features/understanding-club-and-union-reports/agent-dashboard-and-portal.md)
 
 ## Further reading
 
