@@ -54,3 +54,7 @@ Return to [Smarter.Poker](https://smarter.poker/) for the public landing page. C
 
 - [Getting oriented in World Hub](manual/getting-oriented-in-world-hub.md)
 - [Player tools and live room displays](manual/player-tools-and-live-room-displays.md)
+
+## Questions from the table
+
+- [How do I find something I used yesterday in World Hub?](articles/world-hub.md)

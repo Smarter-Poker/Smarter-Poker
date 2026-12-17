@@ -34,3 +34,8 @@ Your profile, friends, saved posts and notification settings help you return to 
 - [Messages, posts and community pages](manual/messages-posts-and-community-pages.md)
 - [From the news desk to a saved clip](manual/from-the-news-desk-to-a-saved-clip.md)
 - [Video study and player discovery](manual/video-study-and-player-discovery.md)
+
+## Questions from the table
+
+- [How do I build a study queue from a poker broadcast?](articles/video.md)
+- [How do I share a poker hand without exposing the whole table?](articles/social.md)

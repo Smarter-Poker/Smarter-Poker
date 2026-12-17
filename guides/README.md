@@ -1,5 +1,7 @@
 # Smarter.Poker field guides
 
+[Find a feature A–Z](topics.md) · [Read practical questions and worked examples](articles/README.md)
+
 [Browse the player and organizer manual](manual/README.md) for screen-by-screen help, worked calculator examples and individual practice exercises.
 
 Choose a task or an example. Each guide links to the relevant Smarter.Poker screens, calculations and reference material. Anyone can read these guides. Personal records, club operations and some game modes require sign-in, membership or an appropriate role.

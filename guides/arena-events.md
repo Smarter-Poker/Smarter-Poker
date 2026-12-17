@@ -25,3 +25,7 @@ Hosts can start with [club operations](club-operations.md). Players who want to 
 ## Companion chapters
 
 - [Planning a club night](manual/planning-a-club-night.md)
+
+## Questions from the table
+
+- [How do I check a multi-day Arena tournament before inviting players?](articles/events.md)

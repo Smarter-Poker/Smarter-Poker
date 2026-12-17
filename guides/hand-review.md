@@ -37,3 +37,8 @@ For a second opinion, compare the [equity trainer](https://smarter.poker/hub/tra
 
 - [Making sense of hand analysis and solver results](manual/making-sense-of-hand-analysis-and-solver-results.md)
 - [Calculating a price at the table](manual/calculating-a-price-at-the-table.md)
+
+## Questions from the table
+
+- [How can I ask Jarvis a question that another player can check?](articles/jarvis.md)
+- [How do I use the odds calculator to test a claim about a draw?](articles/odds.md)

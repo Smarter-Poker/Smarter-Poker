@@ -46,3 +46,7 @@ Find a [study group](https://smarter.poker/hub/training/study-group-finder), com
 - [Reading progress without chasing a score](manual/reading-progress-without-chasing-a-score.md)
 - [Connecting practice, replays and quizzes](manual/connecting-practice-replays-and-quizzes.md)
 - [Preflop and format decisions](manual/preflop-and-format-decisions.md)
+
+## Questions from the table
+
+- [How do I compare two strategies in Pro Spot and Range Lab?](articles/spot-lab.md)
