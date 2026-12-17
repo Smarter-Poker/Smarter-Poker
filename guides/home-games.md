@@ -33,3 +33,8 @@ At a staffed venue, separate the queue, tournament and display tasks. The [Club 
 For a room website, review the [embed options](https://smarter.poker/club-commander/embeds). For returning players, read the [comps and promotions guide](https://smarter.poker/club-commander/comps-and-promotions). Operators evaluating a change can compare the same queue workflow against [Bravo Poker Live](https://smarter.poker/club-commander/vs-bravo-poker-live) and [PokerAtlas TableCaptain](https://smarter.poker/club-commander/vs-pokeratlas-tablecaptain).
 
 [All field guides](README.md) · [World Hub](https://smarter.poker/hub) · [Poker Arena](https://smarter.poker/hub/club-arena)
+
+## Companion chapters
+
+- [Finding and hosting a home game](manual/finding-and-hosting-a-home-game.md)
+- [Directing a home game](manual/directing-a-home-game.md)

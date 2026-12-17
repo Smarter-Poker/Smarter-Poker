@@ -50,3 +50,7 @@ For example, a question asks whether a draw has the right price. One player coun
 - [PLO Wraps And Outs Quiz](https://smarter.poker/hub/trivia/quiz/pot-limit-omaha-wraps-and-outs)
 
 [All field guides](README.md) · [World Hub](https://smarter.poker/hub) · [Poker Arena](https://smarter.poker/hub/club-arena)
+
+## Companion chapters
+
+- [Choosing a trivia challenge](manual/choosing-a-trivia-challenge.md)

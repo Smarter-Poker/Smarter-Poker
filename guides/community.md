@@ -28,3 +28,9 @@ For an ongoing group, explore [community pages](https://smarter.poker/hub/pages)
 Your profile, friends, saved posts and notification settings help you return to a discussion. If you are measuring progress, compare your own review notes with the period shown on the [leaderboards](https://smarter.poker/hub/leaderboards). Popularity and decision quality are separate questions.
 
 [All field guides](README.md) · [World Hub](https://smarter.poker/hub) · [Poker Arena](https://smarter.poker/hub/club-arena)
+
+## Companion chapters
+
+- [Messages, posts and community pages](manual/messages-posts-and-community-pages.md)
+- [From the news desk to a saved clip](manual/from-the-news-desk-to-a-saved-clip.md)
+- [Video study and player discovery](manual/video-study-and-player-discovery.md)

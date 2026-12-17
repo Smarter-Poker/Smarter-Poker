@@ -96,3 +96,7 @@ Use the first holding to find a comparison. Look for a second matchup with just 
 - [QQ vs JTs Short Deck 6+](https://smarter.poker/tools/odds/qq-vs-jts-short-deck) · [T9s vs AA Short Deck 6+](https://smarter.poker/tools/odds/t9s-vs-aa-short-deck)
 
 [All field guides](README.md) · [World Hub](https://smarter.poker/hub) · [Poker Arena](https://smarter.poker/hub/club-arena)
+
+## Companion chapters
+
+- [Choosing a reference chart or matchup](manual/choosing-a-reference-chart-or-matchup.md)

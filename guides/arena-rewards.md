@@ -26,3 +26,7 @@ Access to a section does not establish that every activity is open. Check the av
 If a completed record and item inventory disagree, keep the receipt reference, the club, the time and the item name. Send those details privately through [Help Center](https://smarter.poker/hub/club-arena/help). Avoid repeating the same action while a prior result is unresolved. A screenshot shared publicly should never show a private transaction history.
 
 [All field guides](README.md) · [World Hub](https://smarter.poker/hub) · [Poker Arena](https://smarter.poker/hub/club-arena)
+
+## Companion chapters
+
+- [A first visit to the rewards center](manual/a-first-visit-to-the-rewards-center.md)

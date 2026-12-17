@@ -23,3 +23,8 @@ The [Dealer Toke Tracker](https://smarter.poker/features/poker-dealer-toke-track
 Use the [bankroll and reporting overview](https://smarter.poker/features/bankroll-tax-tracker) to locate receipt, document and export features. Compare any [tax calculator](https://smarter.poker/tools/poker-tax-calculator) example with the original records. Keep personal documents out of public hand histories and study groups. Some reporting features require additional access. Check the access screen before planning an export.
 
 [All field guides](README.md) · [World Hub](https://smarter.poker/hub) · [Poker Arena](https://smarter.poker/hub/club-arena)
+
+## Companion chapters
+
+- [Sessions, records and the dealer shift](manual/sessions-records-and-the-dealer-shift.md)
+- [Planning and reviewing a session](manual/planning-and-reviewing-a-session.md)

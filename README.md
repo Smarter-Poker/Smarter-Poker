@@ -1,5 +1,7 @@
 # Smarter.Poker
 
+[Browse the player and organizer manual](guides/manual/README.md) for screen-by-screen help, worked calculator examples and individual practice exercises.
+
 [Smarter.Poker](https://smarter.poker/) brings poker study, play-chip clubs, live venue discovery and room management together. Smarter Software Inc. operates the platform. Core tools are free. Some features require an account, a paid tier or a club role.
 
 ## Start here

@@ -32,3 +32,8 @@ In the [virtual sandbox](https://smarter.poker/features/virtual-poker-sandbox), 
 For a second opinion, compare the [equity trainer](https://smarter.poker/hub/training/equity-calculator) and [hand comparison](https://smarter.poker/hub/training/hand-comparison). The [training guide](training.md) shows how to build a repeatable exercise.
 
 [All field guides](README.md) · [World Hub](https://smarter.poker/hub) · [Poker Arena](https://smarter.poker/hub/club-arena)
+
+## Companion chapters
+
+- [Making sense of hand analysis and solver results](manual/making-sense-of-hand-analysis-and-solver-results.md)
+- [Calculating a price at the table](manual/calculating-a-price-at-the-table.md)

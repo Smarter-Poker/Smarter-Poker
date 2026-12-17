@@ -21,3 +21,7 @@ Read the finishing order, prize schedule and bounty information separately. Comp
 Hosts can start with [club operations](club-operations.md). Players who want to understand a late decision can reconstruct the stacks in the [tournament study guide](tournaments.md).
 
 [All field guides](README.md) · [World Hub](https://smarter.poker/hub) · [Poker Arena](https://smarter.poker/hub/club-arena)
+
+## Companion chapters
+
+- [Planning a club night](manual/planning-a-club-night.md)

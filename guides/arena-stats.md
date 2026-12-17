@@ -24,3 +24,8 @@ Choose a game mode and period in the overview. Compare positions, then open the 
 A **Versus You** figure is limited to the encounters it describes. Club comparisons can include a very different mix of opponents. Keep the comparison window consistent and use the [training guide](training.md) to turn a pattern into a study question. The [fair gaming policy](https://smarter.poker/hub/club-arena/legal/fair-gaming) governs what is permitted during play.
 
 [All field guides](README.md) · [World Hub](https://smarter.poker/hub) · [Poker Arena](https://smarter.poker/hub/club-arena)
+
+## Companion chapters
+
+- [Replaying hands and finding patterns](manual/replaying-hands-and-finding-patterns.md)
+- [Checking changes and personal progress](manual/checking-changes-and-personal-progress.md)

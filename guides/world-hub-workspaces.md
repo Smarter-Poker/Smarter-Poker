@@ -27,3 +27,7 @@ For chart practice, use the [tutorial](https://smarter.poker/hub/preflop-charts/
 Use [Install](https://smarter.poker/hub/install) for the device you are using and sign in to the same account. If the activity you expect is missing, compare the selected club, date filter, game mode and account. For a persistent issue, use [Help](https://smarter.poker/hub/help) and provide a short sequence of actions. Account pages and private messages are intentionally described here without publishing personal URLs.
 
 [All field guides](README.md) · [World Hub](https://smarter.poker/hub) · [Poker Arena](https://smarter.poker/hub/club-arena)
+
+## Companion chapters
+
+- [Shopping, rewards and membership](manual/shopping-rewards-and-membership.md)

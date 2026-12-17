@@ -32,3 +32,8 @@ Revisit a [famous final](https://smarter.poker/hub/training/famous-finals) or tr
 - [15BB SB Vs BB Push Fold Nash Chart](https://smarter.poker/tools/push-fold/15bb-sb-vs-bb-push-fold) · [20BB BTN Push Fold Nash Chart Guide](https://smarter.poker/tools/push-fold/20bb-btn-push-fold)
 
 [All field guides](README.md) · [World Hub](https://smarter.poker/hub) · [Poker Arena](https://smarter.poker/hub/club-arena)
+
+## Companion chapters
+
+- [Preparing for a tournament with other players](manual/preparing-for-a-tournament-with-other-players.md)
+- [Understanding tournament structures and payouts](manual/understanding-tournament-structures-and-payouts.md)
