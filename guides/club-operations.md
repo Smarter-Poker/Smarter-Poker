@@ -36,3 +36,11 @@ For a disputed hand, preserve the hand reference, table, time and the exact acti
 [Help Center](https://smarter.poker/hub/club-arena/help) · [Legal Center](https://smarter.poker/hub/club-arena/legal) · [Terms](https://smarter.poker/hub/club-arena/legal/tos) · [Club membership guide](poker-arena.md)
 
 [All field guides](README.md) · [World Hub](https://smarter.poker/hub) · [Poker Arena](https://smarter.poker/hub/club-arena)
+
+## Companion chapters
+
+- [How club members stay in touch](manual/how-club-members-stay-in-touch.md)
+- [Running the membership desk](manual/running-the-membership-desk.md)
+- [Understanding club and union reports](manual/understanding-club-and-union-reports.md)
+- [Reading a wallet or cashier record](manual/reading-a-wallet-or-cashier-record.md)
+- [Publishing club information responsibly](manual/publishing-club-information-responsibly.md)

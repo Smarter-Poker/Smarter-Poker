@@ -72,3 +72,12 @@ Use a mixed exercise after practicing a single topic. If performance falls, note
 - [Tournament Prep](https://smarter.poker/hub/training/play/tournament-prep)
 
 [All field guides](README.md) · [World Hub](https://smarter.poker/hub) · [Poker Arena](https://smarter.poker/hub/club-arena)
+
+## Companion chapters
+
+- [Cash games practice exercises](manual/cash-games-practice-exercises.md)
+- [Multi-table tournaments practice exercises](manual/multi-table-tournaments-practice-exercises.md)
+- [Spins and sit-and-go practice exercises](manual/spins-and-sit-and-go-practice-exercises.md)
+- [Mental game practice exercises](manual/mental-game-practice-exercises.md)
+- [Advanced decisions practice exercises](manual/advanced-decisions-practice-exercises.md)
+- [Mixed skills practice exercises](manual/mixed-skills-practice-exercises.md)

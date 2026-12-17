@@ -37,3 +37,12 @@ Find a [study group](https://smarter.poker/hub/training/study-group-finder), com
 [Drill finder](drills.md) · [Hand review](hand-review.md) · [Tournament study](tournaments.md)
 
 [All field guides](README.md) · [World Hub](https://smarter.poker/hub) · [Poker Arena](https://smarter.poker/hub/club-arena)
+
+## Companion chapters
+
+- [Memory, charts and coaching](manual/memory-charts-and-coaching.md)
+- [Building a repeatable training session](manual/building-a-repeatable-training-session.md)
+- [Range study from the blinds to the river](manual/range-study-from-the-blinds-to-the-river.md)
+- [Reading progress without chasing a score](manual/reading-progress-without-chasing-a-score.md)
+- [Connecting practice, replays and quizzes](manual/connecting-practice-replays-and-quizzes.md)
+- [Preflop and format decisions](manual/preflop-and-format-decisions.md)

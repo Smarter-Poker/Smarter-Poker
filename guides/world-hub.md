@@ -49,3 +49,8 @@ Search [all features](https://smarter.poker/features), [site search](https://sma
 Return to [Smarter.Poker](https://smarter.poker/) for the public landing page. Check the [official rules](https://smarter.poker/legal/official-rules) for promotions and contests. For signed-in tools, read [where to find your own records](world-hub-workspaces.md).
 
 [All field guides](README.md) · [World Hub](https://smarter.poker/hub) · [Poker Arena](https://smarter.poker/hub/club-arena)
+
+## Companion chapters
+
+- [Getting oriented in World Hub](manual/getting-oriented-in-world-hub.md)
+- [Player tools and live room displays](manual/player-tools-and-live-room-displays.md)

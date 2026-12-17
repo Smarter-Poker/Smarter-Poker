@@ -50,3 +50,8 @@ Next, see [running a club](club-operations.md) or [reviewing a completed hand](h
 - [Wallet, rewards and marketplace records](arena-rewards.md)
 
 [All field guides](README.md) · [World Hub](https://smarter.poker/hub) · [Poker Arena](https://smarter.poker/hub/club-arena)
+
+## Companion chapters
+
+- [Opening the right invitation or shared link](manual/opening-the-right-invitation-or-shared-link.md)
+- [Finding your first table](manual/finding-your-first-table.md)

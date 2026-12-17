@@ -95,3 +95,7 @@ Match the stack, position, variant and fee assumptions. Check whether each resul
 - [Smarter.Poker Vs PLO Mastermind](https://smarter.poker/compare/smarter-poker-vs-plo-mastermind)
 
 [All field guides](README.md) · [World Hub](https://smarter.poker/hub) · [Poker Arena](https://smarter.poker/hub/club-arena)
+
+## Companion chapters
+
+- [Choosing a product for a particular job](manual/choosing-a-product-for-a-particular-job.md)

@@ -69,3 +69,7 @@ Review a format, look up a player or find a different starting point.
 - [Poker Myths Debunked](https://smarter.poker/learn/poker-myths-debunked) · [Roadmaps](https://smarter.poker/learn/roadmaps)
 
 [All field guides](README.md) · [World Hub](https://smarter.poker/hub) · [Poker Arena](https://smarter.poker/hub/club-arena)
+
+## Companion chapters
+
+- [A reader’s map of the learning library](manual/a-readers-map-of-the-learning-library.md)

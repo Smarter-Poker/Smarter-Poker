@@ -31,3 +31,10 @@ For broader research, browse [states](https://smarter.poker/poker-rooms/states),
 For a narrower field, compare [tonight’s events](https://smarter.poker/daily-tournaments/tonight), [guaranteed tournaments](https://smarter.poker/daily-tournaments/guaranteed), [Omaha events](https://smarter.poker/daily-tournaments/plo) and [seniors events](https://smarter.poker/daily-tournaments/seniors). Check age requirements and the exact tournament variant in the event details.
 
 [All field guides](README.md) · [World Hub](https://smarter.poker/hub) · [Poker Arena](https://smarter.poker/hub/club-arena)
+
+## Companion chapters
+
+- [Finding a room and following a tour](manual/finding-a-room-and-following-a-tour.md)
+- [Using Club Commander at a live venue](manual/using-club-commander-at-a-live-venue.md)
+- [Daily rewards and local poker plans](manual/daily-rewards-and-local-poker-plans.md)
+- [Following a tournament calendar](manual/following-a-tournament-calendar.md)

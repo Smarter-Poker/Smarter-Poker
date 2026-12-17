@@ -53,3 +53,7 @@ Work through the four courses in a phase together. At the end of each phase, pic
 Try a [format quiz](https://smarter.poker/tools/format-quiz) if you are deciding what to play. Use the [poker IQ test](https://smarter.poker/tools/poker-iq-test) as a starting point for a review list. A score applies to those questions, not to your expected results at a table. Compare [game formats](https://smarter.poker/games), [rule explanations](https://smarter.poker/rules) and [learning roadmaps](https://smarter.poker/learn/roadmaps), then choose a [training session](training.md).
 
 [All field guides](README.md) · [World Hub](https://smarter.poker/hub) · [Poker Arena](https://smarter.poker/hub/club-arena)
+
+## Companion chapters
+
+- [Poker Academy from the first lesson to a study group](manual/poker-academy-from-the-first-lesson-to-a-study-group.md)

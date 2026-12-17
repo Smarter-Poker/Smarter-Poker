@@ -23,3 +23,8 @@ Try a question with an answer you can independently verify. For example, what eq
 Keep private hand records, messages, balances and contact information out of public examples. Review the [terms](https://smarter.poker/terms), [privacy policy](https://smarter.poker/privacy) and any dataset-specific license before republishing material.
 
 [All field guides](README.md) · [World Hub](https://smarter.poker/hub) · [Poker Arena](https://smarter.poker/hub/club-arena)
+
+## Companion chapters
+
+- [Reading the magazine and Weekly Wire](manual/reading-the-magazine-and-weekly-wire.md)
+- [How to cite and share a poker resource](manual/how-to-cite-and-share-a-poker-resource.md)
