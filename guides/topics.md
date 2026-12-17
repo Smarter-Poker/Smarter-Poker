@@ -954,6 +954,7 @@ Choose a letter or use Find in your browser. For a private table, hand or accoun
 - [Limp-Raise Math](manual/spins-and-sit-and-go-practice-exercises.md#limp-raise-math) · Spins and sit-and-go practice exercises
 - [Live broadcasts](manual/from-the-news-desk-to-a-saved-clip.md#live-broadcasts) · From the news desk to a saved clip
 - [Live HUD Sync](manual/making-sense-of-hand-analysis-and-solver-results.md#live-hud-sync) · Making sense of hand analysis and solver results
+- [Live poker rooms in the United States: December 2026 data study](research/live-poker-rooms-2026.md) · Research
 - [Live Straddles](manual/cash-games-practice-exercises.md#live-straddles) · Cash games practice exercises
 - [Live tells](manual/a-readers-map-of-the-learning-library.md#live-tells) · A reader’s map of the learning library
 - [Live trivia embed](manual/how-to-cite-and-share-a-poker-resource.md#live-trivia-embed) · How to cite and share a poker resource

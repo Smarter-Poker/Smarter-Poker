@@ -90,6 +90,18 @@ for folder in INDEXED:
         if words < 120:
             problems.append(f"{rel}: only {words} words")
 
+# Translations: every translated article is in its folder index and has an
+# English original at the same path, so the language switch never dead-ends.
+for f in sorted(glob.glob(os.path.join(ROOT, "es", "**", "*.md"), recursive=True)):
+    rel = os.path.relpath(f, ROOT)
+    if os.path.basename(f) == "README.md":
+        continue
+    idx = os.path.join(os.path.dirname(f), "README.md")
+    if not os.path.exists(idx) or f"]({os.path.basename(f)})" not in open(idx, encoding="utf-8").read():
+        problems.append(f"{rel}: not listed in its folder index")
+    if not os.path.exists(os.path.join(ROOT, rel[3:])):
+        problems.append(f"{rel}: no English original at {rel[3:]}")
+
 if "--external" in sys.argv:
     def status(url):
         for _ in range(2):
