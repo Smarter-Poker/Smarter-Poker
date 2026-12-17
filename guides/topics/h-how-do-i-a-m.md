@@ -1,0 +1,260 @@
+# Smarter.Poker feature index: How do I (A to M)
+
+[Feature index](../topics.md) · [All guides](../README.md)
+
+[A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · **H** · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md)
+
+250 "How do I" questions whose next word starts with A to M. The rest are on [How do I (N to Z)](h-how-do-i-n-z.md); other H entries are on [the H page](h.md). For a private table, hand or account, follow the instructions using your own signed-in profile.
+
+- [How do I accept a squad invitation or join with a code?](../features/using-club-commander-at-a-live-venue/squad-invitation.md) · Feature article
+- [How do I accept an employee invitation to link my account to a venue?](../features/player-tools-and-live-room-displays/employee-invitation.md) · Feature article
+- [How do I add and manage friends in Poker Arena?](../features/how-club-members-stay-in-touch/friends.md) · Feature article
+- [How do I add friends and handle friend requests on Smarter.Poker?](../features/messages-posts-and-community-pages/friends.md) · Feature article
+- [How do I answer cash game trivia questions accurately?](../features/choosing-a-trivia-challenge/cash-game-questions.md) · Feature article
+- [How do I approach ICM trivia questions about pay jumps?](../features/choosing-a-trivia-challenge/icm-questions.md) · Feature article
+- [How do I approve or decline a club applicant in Poker Arena?](../features/running-the-membership-desk/applicants.md) · Feature article
+- [How do I ask Jarvis to explain a decision?](../features/making-sense-of-hand-analysis-and-solver-results/jarvis.md) · Feature article
+- [How do I assign two actions to one hand in the Mixed Strategy Lab game?](../features/mixed-skills-practice-exercises/mixed-strategy-lab.md) · Feature article
+- [How do I avoid unit mistakes in Time Attack trivia?](../features/choosing-a-trivia-challenge/time-attack.md) · Feature article
+- [How do I book an advert for my club in Poker Arena?](../features/publishing-club-information-responsibly/advertising.md) · Feature article
+- [How do I browse current poker promotions in World Hub?](../features/shopping-rewards-and-membership/promotions.md) · Feature article
+- [How do I browse home games by state?](../features/finding-and-hosting-a-home-game/home-game-locations.md) · Feature article
+- [How do I browse issues in the Smarter.Poker magazine library?](../features/reading-the-magazine-and-weekly-wire/magazine-library.md) · Feature article
+- [How do I browse my club's shop in the Marketplace?](../features/shopping-rewards-and-membership/club-shop.md) · Feature article
+- [How do I browse poker rooms by state and city in the location directory?](../features/finding-a-room-and-following-a-tour/location-directory.md) · Feature article
+- [How do I browse poker video channels in the channel directory?](../features/reading-the-magazine-and-weekly-wire/channel-directory.md) · Feature article
+- [How do I build a blind structure that ends on time?](../tools/blind-structure-calculator.md) · Tool article
+- [How do I build a final table worksheet for tournament decisions?](../features/multi-table-tournaments-practice-exercises/tournament-math-challenge.md) · Feature article
+- [How do I build a review routine that tests real recall in the Study Habits game?](../features/mental-game-practice-exercises/study-habits.md) · Feature article
+- [How do I build a study queue from a poker broadcast?](../articles/video.md) · In depth
+- [How do I build and save a custom drill in the Drill builder?](../features/building-a-repeatable-training-session/drill-builder.md) · Feature article
+- [How do I build and share a group quiz for my poker group?](../features/connecting-practice-replays-and-quizzes/group-quiz.md) · Feature article
+- [How do I calculate expected value step by step in the EV Calculations game?](../features/advanced-decisions-practice-exercises/ev-calculations.md) · Feature article
+- [How do I calculate my win rate in big blinds per 100?](../tools/poker-winrate-calculator.md) · Tool article
+- [How do I calculate payout jumps at a final table?](../features/multi-table-tournaments-practice-exercises/ladder-jumps.md) · Feature article
+- [How do I calculate pot odds when I am facing a bet?](../features/cash-games-practice-exercises/facing-a-bet.md) · Feature article
+- [How do I calculate stack-to-pot ratio in the SPR drill?](../features/range-study-from-the-blinds-to-the-river/stack-to-pot-ratio.md) · Feature article
+- [How do I calculate starting depth, orbit cost and the next break in the Tournament Prep game?](../features/mixed-skills-practice-exercises/tournament-prep.md) · Feature article
+- [How do I calculate the break-even fold frequency for an all-in shove?](../features/multi-table-tournaments-practice-exercises/shove-math.md) · Feature article
+- [How do I calculate the EV of a call in the Expected Value drill?](../features/making-sense-of-hand-analysis-and-solver-results/expected-value-trainer.md) · Feature article
+- [How do I calculate the maximum raise in pot-limit Omaha?](../features/cash-games-practice-exercises/omaha-pot-limits.md) · Feature article
+- [How do I calculate the price of an overbet for the caller and the bluffer?](../features/cash-games-practice-exercises/overbets.md) · Feature article
+- [How do I calculate the price of calling a check-shove?](../features/multi-table-tournaments-practice-exercises/check-shove-math.md) · Feature article
+- [How do I calculate the price of defending the big blind in a tournament?](../features/multi-table-tournaments-practice-exercises/big-blind-defense.md) · Feature article
+- [How do I calculate the stack to pot ratio before choosing a line in the SPR Mastery game?](../features/advanced-decisions-practice-exercises/spr-mastery.md) · Feature article
+- [How do I calculate the value of a bet that can be called?](../tools/multi-street-ev-calculator.md) · Tool article
+- [How do I calculate tournament equity with the ICM calculator?](../features/preparing-for-a-tournament-with-other-players/icm-calculator.md) · Feature article
+- [How do I calculate what a bettor owes after a check-raise?](../features/cash-games-practice-exercises/check-raise-math.md) · Feature article
+- [How do I calculate whether a resteal shove is profitable?](../features/multi-table-tournaments-practice-exercises/resteal-math.md) · Feature article
+- [How do I catch a poker decision that is driven by ego in the Ego Killer game?](../features/mental-game-practice-exercises/ego-killer.md) · Feature article
+- [How do I catch an automatic poker decision before I act in the Autopilot Escape game?](../features/mental-game-practice-exercises/autopilot-escape.md) · Feature article
+- [How do I catch unit errors when doing cash game math?](../features/cash-games-practice-exercises/cash-math-challenge.md) · Feature article
+- [How do I challenge a study partner to an Academy duel?](../features/poker-academy-from-the-first-lesson-to-a-study-group/academy-duel.md) · Feature article
+- [How do I change a scheduled home game and let players know?](../features/finding-and-hosting-a-home-game/manage-game-night.md) · Feature article
+- [How do I change my club's settings safely in Poker Arena?](../features/running-the-membership-desk/club-settings.md) · Feature article
+- [How do I change my Poker Arena settings and fix a missing alert?](../features/how-club-members-stay-in-touch/settings.md) · Feature article
+- [How do I change Poker Trivia settings before a timed round?](../features/choosing-a-trivia-challenge/trivia-settings.md) · Feature article
+- [How do I change which Smarter.Poker emails I receive?](../features/reading-the-magazine-and-weekly-wire/email-preferences.md) · Feature article
+- [How do I check a calculation with the poker formula library?](../features/a-readers-map-of-the-learning-library/formula-library.md) · Feature article
+- [How do I check a flagged leak in the Weakness Scanner?](../features/reading-progress-without-chasing-a-score/weakness-scanner.md) · Feature article
+- [How do I check a multi-day Arena tournament before inviting players?](../articles/events.md) · In depth
+- [How do I check a returning player offer from Smarter.Poker before accepting it?](../features/opening-the-right-invitation-or-shared-link/returning-player-offers.md) · Feature article
+- [How do I check a union's weekly accounting in Poker Arena?](../features/understanding-club-and-union-reports/union-settlement.md) · Feature article
+- [How do I check and open a club invitation link on Smarter.Poker?](../features/opening-the-right-invitation-or-shared-link/club-invitations.md) · Feature article
+- [How do I check another player's page before I connect with them?](../features/getting-oriented-in-world-hub/player-page.md) · Feature article
+- [How do I check home game listings for my city?](../features/finding-and-hosting-a-home-game/city-listings.md) · Feature article
+- [How do I check how my rakeback was calculated in Poker Arena?](../features/reading-a-wallet-or-cashier-record/rakeback.md) · Feature article
+- [How do I check in at a poker venue with Club Commander?](../features/using-club-commander-at-a-live-venue/venue-check-in.md) · Feature article
+- [How do I check league standings and verify a points total?](../features/using-club-commander-at-a-live-venue/league-standings.md) · Feature article
+- [How do I check my club's weekly accounting record in Poker Arena?](../features/understanding-club-and-union-reports/club-settlement.md) · Feature article
+- [How do I check my inputs in the poker equity calculators?](../features/player-tools-and-live-room-displays/equity-tools.md) · Feature article
+- [How do I check my status in the 25 To 1K Bankroll Challenge in Poker Arena?](../features/checking-changes-and-personal-progress/bankroll-challenge.md) · Feature article
+- [How do I check my tournament results in Poker Arena?](../features/planning-a-club-night/results.md) · Feature article
+- [How do I check my VIP membership and benefits in Poker Arena?](../features/a-first-visit-to-the-rewards-center/vip.md) · Feature article
+- [How do I check my visit history at live poker venues?](../features/using-club-commander-at-a-live-venue/visit-history.md) · Feature article
+- [How do I check that my stack can support three bets across flop, turn and river?](../features/multi-table-tournaments-practice-exercises/triple-barrel-math.md) · Feature article
+- [How do I check that two ICM calculators agree before relying on one?](../features/choosing-a-product-for-a-particular-job/icm-tools.md) · Feature article
+- [How do I check the details of an upcoming home game session?](../features/finding-and-hosting-a-home-game/game-detail.md) · Feature article
+- [How do I check the source and method behind a claim on Smarter.Poker?](../features/how-to-cite-and-share-a-poker-resource/editorial-standards-and-verification.md) · Feature article
+- [How do I check upcoming poker series schedules on Smarter.Poker?](../features/following-a-tournament-calendar/upcoming-series.md) · Feature article
+- [How do I check what a badge requires on the Poker Arena Achievements page?](../features/a-first-visit-to-the-rewards-center/achievements.md) · Feature article
+- [How do I check whether a Poker Arena promotion applies to me?](../features/a-first-visit-to-the-rewards-center/promotions.md) · Feature article
+- [How do I check whether a population tendency applies to my spot in the Population Reads game?](../features/advanced-decisions-practice-exercises/population-reads.md) · Feature article
+- [How do I check whether my confidence in a read is backed by evidence in the Confidence Builder game?](../features/mental-game-practice-exercises/confidence.md) · Feature article
+- [How do I check which boards my opening range connects with in the Board Coverage game?](../features/advanced-decisions-practice-exercises/board-coverage.md) · Feature article
+- [How do I check which rate applied at the time of an event in Poker Arena?](../features/reading-a-wallet-or-cashier-record/rate-audit.md) · Feature article
+- [How do I check who published a video on a Video Library channel page?](../features/video-study-and-player-discovery/channel.md) · Feature article
+- [How do I check who wrote or verified a page on Smarter.Poker?](../features/how-to-cite-and-share-a-poker-resource/authors.md) · Feature article
+- [How do I choose a lesson from the Poker Academy lesson library?](../features/poker-academy-from-the-first-lesson-to-a-study-group/lesson-library.md) · Feature article
+- [How do I choose a quiz from the free quiz library?](../features/connecting-practice-replays-and-quizzes/quiz-library.md) · Feature article
+- [How do I choose a training game on Smarter.Poker?](../features/player-tools-and-live-room-displays/training-games.md) · Feature article
+- [How do I choose and follow a poker study roadmap?](../features/a-readers-map-of-the-learning-library/roadmaps.md) · Feature article
+- [How do I choose between betting, checking and calling on the river?](../features/cash-games-practice-exercises/river-decisions.md) · Feature article
+- [How do I choose or create an avatar on Smarter.Poker?](../features/getting-oriented-in-world-hub/avatars.md) · Feature article
+- [How do I choose the right denominator for an aggression frequency in Aggression Math?](../features/spins-and-sit-and-go-practice-exercises/aggression-math.md) · Feature article
+- [How do I choose which Club Commander updates I receive?](../features/using-club-commander-at-a-live-venue/profile-preferences.md) · Feature article
+- [How do I choose which outlets appear in my Smarter.Poker news feed?](../features/from-the-news-desk-to-a-saved-clip/news-sources.md) · Feature article
+- [How do I choose which Smarter.Poker notifications reach my phone?](../features/getting-oriented-in-world-hub/notification-settings.md) · Feature article
+- [How do I claim the Daily Bonus in Poker Arena?](../features/a-first-visit-to-the-rewards-center/bonuses.md) · Feature article
+- [How do I claim trivia achievements and see what is left to earn?](../features/choosing-a-trivia-challenge/trivia-achievements.md) · Feature article
+- [How do I combine blockers, a mixed frequency and a bet size in the Strategy Math Challenge game?](../features/advanced-decisions-practice-exercises/strategy-math-challenge.md) · Feature article
+- [How do I compare an opening raise in big blinds before and after the blinds double in Hyper Opens?](../features/spins-and-sit-and-go-practice-exercises/hyper-opens.md) · Feature article
+- [How do I compare board textures in the aggregate reports explorer?](../features/making-sense-of-hand-analysis-and-solver-results/aggregate-reports.md) · Feature article
+- [How do I compare continuation bet sizes on the flop?](../features/cash-games-practice-exercises/continuation-bet-sizing.md) · Feature article
+- [How do I compare entry times when registering late for a tournament?](../features/multi-table-tournaments-practice-exercises/registration-math.md) · Feature article
+- [How do I compare fee structures on the Rake solutions page?](../features/making-sense-of-hand-analysis-and-solver-results/rake-solutions.md) · Feature article
+- [How do I compare figures on the research benchmarks page?](../features/how-to-cite-and-share-a-poker-resource/benchmarks.md) · Feature article
+- [How do I compare free strategy study tools on Smarter.Poker?](../features/choosing-a-product-for-a-particular-job/strategy-study-alternatives.md) · Feature article
+- [How do I compare games inside one Training category?](../features/building-a-repeatable-training-session/category.md) · Feature article
+- [How do I compare items in the Poker Arena Club Marketplace?](../features/publishing-club-information-responsibly/marketplace.md) · Feature article
+- [How do I compare knockout bounty calculators fairly?](../features/choosing-a-product-for-a-particular-job/knockout-calculators.md) · Feature article
+- [How do I compare live poker room finders before planning a night out?](../features/choosing-a-product-for-a-particular-job/room-finders.md) · Feature article
+- [How do I compare Omaha trainers and calculators on Smarter.Poker?](../features/choosing-a-product-for-a-particular-job/omaha-trainers.md) · Feature article
+- [How do I compare online poker club platforms for a private game with friends?](../features/choosing-a-product-for-a-particular-job/club-platforms.md) · Feature article
+- [How do I compare players on the best poker players of all time page?](../features/a-readers-map-of-the-learning-library/player-profiles-and-rankings.md) · Feature article
+- [How do I compare poker courses before committing to one?](../features/choosing-a-product-for-a-particular-job/courses.md) · Feature article
+- [How do I compare poker game variants in the variants guide?](../features/a-readers-map-of-the-learning-library/game-variants.md) · Feature article
+- [How do I compare poker rooms side by side?](../features/daily-rewards-and-local-poker-plans/compare-venues.md) · Feature article
+- [How do I compare poker rooms within one city?](../features/finding-a-room-and-following-a-tour/city-guide.md) · Feature article
+- [How do I compare poker series and the events inside one stop?](../features/finding-a-room-and-following-a-tour/poker-series.md) · Feature article
+- [How do I compare preflop charts and range trainers?](../features/choosing-a-product-for-a-particular-job/chart-training.md) · Feature article
+- [How do I compare scores fairly on the trivia leaderboard?](../features/choosing-a-trivia-challenge/trivia-leaderboard.md) · Feature article
+- [How do I compare stake levels using the stakes guide?](../features/a-readers-map-of-the-learning-library/stakes.md) · Feature article
+- [How do I compare the rooms I deal at with Venue Intel?](../features/sessions-records-and-the-dealer-shift/venues.md) · Feature article
+- [How do I compare the same hand at two positions in the preflop chart browser?](../features/range-study-from-the-blinds-to-the-river/range-explorer.md) · Feature article
+- [How do I compare the strongest hands each player can hold in the Nut Advantage game?](../features/advanced-decisions-practice-exercises/nut-advantage.md) · Feature article
+- [How do I compare training reports and scorecards without misreading them?](../features/reading-progress-without-chasing-a-score/training-reports-and-scorecards.md) · Feature article
+- [How do I compare two expected values with different units in the Solver Output Math game?](../features/advanced-decisions-practice-exercises/solver-output-math.md) · Feature article
+- [How do I compare two hands in the Equity calculator?](../features/making-sense-of-hand-analysis-and-solver-results/equity-calculator.md) · Feature article
+- [How do I compare two hands in the matchup directory?](../features/a-readers-map-of-the-learning-library/matchups.md) · Feature article
+- [How do I compare two hands on the same board with Hand comparison?](../features/making-sense-of-hand-analysis-and-solver-results/hand-comparison.md) · Feature article
+- [How do I compare two strategies in Pro Spot and Range Lab?](../articles/spot-lab.md) · In depth
+- [How do I compare upcoming live tournaments in Club Commander?](../features/using-club-commander-at-a-live-venue/tournament-listings.md) · Feature article
+- [How do I compare VIP plans side by side?](../features/shopping-rewards-and-membership/compare-plans.md) · Feature article
+- [How do I complete the Session warmup checklist?](../features/building-a-repeatable-training-session/session-warmup.md) · Feature article
+- [How do I convert a hand history without changing the pot?](../tools/hand-converter.md) · Tool article
+- [How do I count the cards that can cost a vulnerable hand the lead?](../features/cash-games-practice-exercises/equity-denial.md) · Feature article
+- [How do I count the combinations in a small range in the Range Construction game?](../features/advanced-decisions-practice-exercises/range-construction.md) · Feature article
+- [How do I count the pot and stack depth in a three-bet pot?](../features/cash-games-practice-exercises/three-bet-pots.md) · Feature article
+- [How do I create a cash table for my club in Poker Arena?](../features/planning-a-club-night/create-a-table.md) · Feature article
+- [How do I create a club in Poker Arena?](../features/finding-your-first-table/create-a-club.md) · Feature article
+- [How do I create a community page for a club, series or creator?](../features/messages-posts-and-community-pages/create-a-page.md) · Feature article
+- [How do I create a home game group in Club Commander?](../features/finding-and-hosting-a-home-game/create-a-home-game.md) · Feature article
+- [How do I create a squad for a live poker night?](../features/using-club-commander-at-a-live-venue/create-a-squad.md) · Feature article
+- [How do I decide whether a bluff catcher is worth a call in the Bluff Catcher game?](../features/mixed-skills-practice-exercises/bluff-catcher.md) · Feature article
+- [How do I decide whether a poker room is worth the drive tonight?](../articles/rooms.md) · In depth
+- [How do I decide whether a river bet is a value bet?](../features/cash-games-practice-exercises/river-value.md) · Feature article
+- [How do I derive the minimum defence frequency from a bet size in the Minimum Defense Math game?](../features/advanced-decisions-practice-exercises/minimum-defense-math.md) · Feature article
+- [How do I describe Smarter.Poker accurately when writing about it?](../features/how-to-cite-and-share-a-poker-resource/about-facts-and-press.md) · Feature article
+- [How do I download practice packs for offline study?](../features/building-a-repeatable-training-session/practice-downloads.md) · Feature article
+- [How do I edit my Club Commander profile details?](../features/using-club-commander-at-a-live-venue/profile-editing.md) · Feature article
+- [How do I edit my Poker Arena profile and read another player's profile?](../features/how-club-members-stay-in-touch/profiles.md) · Feature article
+- [How do I edit my Smarter.Poker profile and confirm the change?](../features/getting-oriented-in-world-hub/edit-profile.md) · Feature article
+- [How do I embed a club's live floor board on a website?](../features/how-to-cite-and-share-a-poker-resource/club-embed.md) · Feature article
+- [How do I embed a daily poker tournament schedule on my site?](../features/how-to-cite-and-share-a-poker-resource/daily-schedule-embed.md) · Feature article
+- [How do I embed a poker calculator in an article?](../tools/embeds.md) · Tool article
+- [How do I embed a poker quiz on my own site?](../features/connecting-practice-replays-and-quizzes/quiz-embeds.md) · Feature article
+- [How do I embed a poker tournament series schedule?](../features/how-to-cite-and-share-a-poker-resource/series-embeds.md) · Feature article
+- [How do I embed a poker trivia topic quiz in a lesson?](../features/how-to-cite-and-share-a-poker-resource/topic-quiz-embed.md) · Feature article
+- [How do I embed a poker venue's live schedule on a website?](../features/how-to-cite-and-share-a-poker-resource/venue-embed.md) · Feature article
+- [How do I embed the Poker Academy spot check on my page?](../features/how-to-cite-and-share-a-poker-resource/academy-spot-embed.md) · Feature article
+- [How do I estimate how many hands are left before the blinds go up?](../features/multi-table-tournaments-practice-exercises/tournament-clock.md) · Feature article
+- [How do I estimate how many hands I can play after a wait for a table?](../features/cash-games-practice-exercises/table-selection-math.md) · Feature article
+- [How do I exclude a player from my club in Poker Arena?](../features/running-the-membership-desk/blacklist.md) · Feature article
+- [How do I export a club roster safely in Poker Arena?](../features/checking-changes-and-personal-progress/roster-export.md) · Feature article
+- [How do I export my Bankroll Manager records?](../features/sessions-records-and-the-dealer-shift/export.md) · Feature article
+- [How do I file and track a dispute in Poker Arena?](../features/reading-a-wallet-or-cashier-record/disputes.md) · Feature article
+- [How do I filter Club Data to compare results in Poker Arena?](../features/running-the-membership-desk/advanced-club-data.md) · Feature article
+- [How do I filter live poker tournaments by state?](../features/daily-rewards-and-local-poker-plans/tournament-filters-by-state.md) · Feature article
+- [How do I find a daily poker tournament for a specific date?](../features/finding-a-room-and-following-a-tour/daily-tournaments.md) · Feature article
+- [How do I find a live poker room in the Club Commander venue directory?](../features/using-club-commander-at-a-live-venue/venue-directory.md) · Feature article
+- [How do I find a member in the club player list in Poker Arena?](../features/running-the-membership-desk/members-and-players.md) · Feature article
+- [How do I find a page with Smarter.Poker search or the site map?](../features/how-to-cite-and-share-a-poker-resource/search-and-site-map.md) · Feature article
+- [How do I find a poker league I can actually attend?](../features/using-club-commander-at-a-live-venue/leagues.md) · Feature article
+- [How do I find a poker room near me with the Poker Near Me lobby?](../features/finding-a-room-and-following-a-tour/poker-near-me-lobby.md) · Feature article
+- [How do I find a poker room near my destination?](../features/player-tools-and-live-room-displays/room-discovery.md) · Feature article
+- [How do I find a poker tournament I can still reach tonight?](../features/following-a-tournament-calendar/tonight.md) · Feature article
+- [How do I find a recorded hand in my Club Commander hand library?](../features/using-club-commander-at-a-live-venue/hand-library.md) · Feature article
+- [How do I find a ruling in the poker rules directory?](../features/a-readers-map-of-the-learning-library/rules-directory.md) · Feature article
+- [How do I find a specific hand in my Poker Arena hand history?](../features/replaying-hands-and-finding-patterns/hand-history.md) · Feature article
+- [How do I find a specific video in the poker video archive?](../features/reading-the-magazine-and-weekly-wire/video-archive.md) · Feature article
+- [How do I find a strategy lesson in the Smarter.Poker learning library?](../features/a-readers-map-of-the-learning-library/learning-topics.md) · Feature article
+- [How do I find a useful poker video in the Video Library?](../features/video-study-and-player-discovery/video-library.md) · Feature article
+- [How do I find an older story in the poker news archive?](../features/reading-the-magazine-and-weekly-wire/news-archive.md) · Feature article
+- [How do I find an organizer's official page in the Pages directory?](../features/messages-posts-and-community-pages/pages-directory.md) · Feature article
+- [How do I find and cite a reference in the Solutions browser?](../features/making-sense-of-hand-analysis-and-solver-results/solutions.md) · Feature article
+- [How do I find and register for a club tournament in Poker Arena?](../features/planning-a-club-night/club-tournaments.md) · Feature article
+- [How do I find daily poker tournaments near me on Smarter.Poker?](../features/following-a-tournament-calendar/local-daily-events.md) · Feature article
+- [How do I find home games near me when location access is off?](../features/finding-and-hosting-a-home-game/nearby-games.md) · Feature article
+- [How do I find live poker rooms that spread a particular game?](../features/following-a-tournament-calendar/rooms-by-game.md) · Feature article
+- [How do I find lower entry poker tournaments and work out the real cost?](../features/following-a-tournament-calendar/lower-entry-events.md) · Feature article
+- [How do I find my way around the World Hub home screen?](../features/getting-oriented-in-world-hub/world-hub-home.md) · Feature article
+- [How do I find my weakest positions in the Preflop Charts statistics?](../features/memory-charts-and-coaching/chart-statistics.md) · Feature article
+- [How do I find my weakest trivia topic in My Trivia Stats?](../features/choosing-a-trivia-challenge/trivia-statistics.md) · Feature article
+- [How do I find Omaha tournaments and check which Omaha game they are?](../features/following-a-tournament-calendar/omaha-events.md) · Feature article
+- [How do I find or create a study group?](../features/preparing-for-a-tournament-with-other-players/study-group-finder.md) · Feature article
+- [How do I find or manage a poker home game on Smarter.Poker?](../features/finding-and-hosting-a-home-game/home-games-directory.md) · Feature article
+- [How do I find or organise a home poker game on Smarter.Poker?](../features/player-tools-and-live-room-displays/home-poker-games.md) · Feature article
+- [How do I find out who changed a member's role or status in my Poker Arena club?](../features/checking-changes-and-personal-progress/club-change-history.md) · Feature article
+- [How do I find poker tournaments in my city this weekend?](../features/daily-rewards-and-local-poker-plans/city-weekend-guide.md) · Feature article
+- [How do I find rooms in my state that spread a particular poker game?](../features/daily-rewards-and-local-poker-plans/games-by-state.md) · Feature article
+- [How do I find seniors poker tournaments and confirm I qualify?](../features/following-a-tournament-calendar/seniors-events.md) · Feature article
+- [How do I find something I used yesterday in World Hub?](../articles/world-hub.md) · In depth
+- [How do I find the fold rate that makes a bluff break even in the Indifference Theory game?](../features/advanced-decisions-practice-exercises/indifference-theory.md) · Feature article
+- [How do I find the right club in the Poker Arena club list?](../features/finding-your-first-table/club-list.md) · Feature article
+- [How do I find the right game in the Smarter.Poker Training library?](../features/building-a-repeatable-training-session/training-library.md) · Feature article
+- [How do I find videos of a specific player in the Video Library?](../features/video-study-and-player-discovery/player-directory.md) · Feature article
+- [How do I follow a travelling poker tour from stop to stop?](../features/finding-a-room-and-following-a-tour/poker-tours.md) · Feature article
+- [How do I follow new magazine issues with a feed reader?](../features/reading-the-magazine-and-weekly-wire/magazine-feed.md) · Feature article
+- [How do I follow Smarter.Poker updates in a feed reader?](../features/how-to-cite-and-share-a-poker-resource/news-feed.md) · Feature article
+- [How do I follow the weekly Study plan?](../features/building-a-repeatable-training-session/study-plan.md) · Feature article
+- [How do I get a hand reviewed by the Jarvis poker coach?](../features/player-tools-and-live-room-displays/poker-coaching.md) · Feature article
+- [How do I get back to a home game I already joined in Club Commander?](../features/finding-and-hosting-a-home-game/commander-home-games.md) · Feature article
+- [How do I get from World Hub to Poker Arena, and when should I use it?](../features/connecting-practice-replays-and-quizzes/poker-arena-entry.md) · Feature article
+- [How do I get help or contact support in Poker Arena?](../features/how-club-members-stay-in-touch/help.md) · Feature article
+- [How do I get help or contact support on Smarter.Poker?](../features/getting-oriented-in-world-hub/help.md) · Feature article
+- [How do I get more from the Quiz gauntlet?](../features/preparing-for-a-tournament-with-other-players/quiz-gauntlet.md) · Feature article
+- [How do I get started with Club Commander before a live poker session?](../features/using-club-commander-at-a-live-venue/club-commander.md) · Feature article
+- [How do I get the most from a single Poker Academy topic lesson?](../features/poker-academy-from-the-first-lesson-to-a-study-group/topic-lesson.md) · Feature article
+- [How do I gift a VIP membership to a friend?](../features/shopping-rewards-and-membership/gift-membership.md) · Feature article
+- [How do I grade my poker decisions separately from the outcome in the Result Detachment game?](../features/mental-game-practice-exercises/result-detachment.md) · Feature article
+- [How do I hand over club management with Club Control in Poker Arena?](../features/running-the-membership-desk/club-control.md) · Feature article
+- [How do I install Smarter.Poker on my phone or tablet?](../features/getting-oriented-in-world-hub/install.md) · Feature article
+- [How do I invite players to my club in Poker Arena?](../features/how-club-members-stay-in-touch/invitations.md) · Feature article
+- [How do I join a club with an invitation code or link in Poker Arena?](../features/finding-your-first-table/invitation-codes.md) · Feature article
+- [How do I join a home game from an invitation link or code?](../features/finding-and-hosting-a-home-game/join-a-home-game.md) · Feature article
+- [How do I join a live broadcast as an invited guest?](../features/from-the-news-desk-to-a-saved-clip/guest-viewing.md) · Feature article
+- [How do I join and leave a Lightning game in Poker Arena?](../features/finding-your-first-table/lightning-table.md) · Feature article
+- [How do I join and track a Club Commander waitlist from my phone?](../features/using-club-commander-at-a-live-venue/waitlist.md) · Feature article
+- [How do I judge a timing tell against an opponent's normal behaviour in the Tell Blindness game?](../features/mental-game-practice-exercises/tell-blindness.md) · Feature article
+- [How do I keep my decision timing consistent with the Timing Discipline game?](../features/mental-game-practice-exercises/timing.md) · Feature article
+- [How do I keep track of my home games in My Poker Nights?](../features/daily-rewards-and-local-poker-plans/my-poker-nights.md) · Feature article
+- [How do I keep two Poker Arena tables straight?](../articles/multitable.md) · In depth
+- [How do I keep units straight across mixed questions in the Poker Math Gauntlet game?](../features/mixed-skills-practice-exercises/poker-math-gauntlet.md) · Feature article
+- [How do I keep useful poker records with the poker as a business guide?](../features/a-readers-map-of-the-learning-library/record-keeping.md) · Feature article
+- [How do I log a dealing shift and work out tips per hour?](../features/sessions-records-and-the-dealer-shift/shift.md) · Feature article
+- [How do I log a tilt trigger in the Mental Journal?](../features/reading-progress-without-chasing-a-score/mental-journal.md) · Feature article
+- [How do I look up a poker term in Poker Lingo?](../features/poker-academy-from-the-first-lesson-to-a-study-group/poker-lingo.md) · Feature article
+- [How do I look up a poker term in the Smarter.Poker glossary?](../features/a-readers-map-of-the-learning-library/glossary.md) · Feature article
+- [How do I look up a poker term in the Training glossary?](../features/building-a-repeatable-training-session/training-glossary.md) · Feature article
+- [How do I look up a record in a Poker Arena club Cashier?](../features/reading-a-wallet-or-cashier-record/cashier.md) · Feature article
+- [How do I look up a starting hand in the hand library?](../features/a-readers-map-of-the-learning-library/hand-library.md) · Feature article
+- [How do I look up an exact spot with Custom solve?](../features/making-sense-of-hand-analysis-and-solver-results/custom-solve.md) · Feature article
+- [How do I make a steady decision when the clock feels urgent in the Pressure Chamber game?](../features/mental-game-practice-exercises/pressure.md) · Feature article
+- [How do I make a table readable on a small screen?](../articles/table-controls.md) · In depth
+- [How do I make a table tent sign for my poker room?](../features/reading-the-magazine-and-weekly-wire/table-tent.md) · Feature article
+- [How do I manage a club's agents in Poker Arena?](../features/understanding-club-and-union-reports/agent-management.md) · Feature article
+- [How do I manage a community page I own?](../features/messages-posts-and-community-pages/manage-a-page.md) · Feature article
+- [How do I manage a squad's roster and join the waitlist together?](../features/using-club-commander-at-a-live-venue/squad-details.md) · Feature article
+- [How do I manage my club's running tables in Poker Arena?](../features/planning-a-club-night/table-management.md) · Feature article
+- [How do I manage my home game roster and plan for a full table?](../features/finding-and-hosting-a-home-game/roster.md) · Feature article
+- [How do I manage my notifications in Poker Arena?](../features/how-club-members-stay-in-touch/notification-center.md) · Feature article
+- [How do I manage shared tables for a union in Poker Arena?](../features/understanding-club-and-union-reports/union-table-management.md) · Feature article
+- [How do I manage, switch or end my VIP membership?](../features/shopping-rewards-and-membership/manage-membership.md) · Feature article
+- [How do I measure a raise against a short stack in a cash game?](../features/cash-games-practice-exercises/short-cash-stacks.md) · Feature article
+- [How do I measure stack depth as tournament blinds rise?](../features/multi-table-tournaments-practice-exercises/deep-stack-mtt.md) · Feature article
+- [How do I measure the effect of fixing one opponent behaviour in the Node Locking game?](../features/advanced-decisions-practice-exercises/node-locking.md) · Feature article
+- [How do I message or video call another player on Smarter.Poker?](../features/player-tools-and-live-room-displays/messenger-and-video-calls.md) · Feature article
+- [How do I model a rake structure with the Custom rake calculator?](../features/making-sense-of-hand-analysis-and-solver-results/custom-rake.md) · Feature article
+
+[Back to top](../topics.md)

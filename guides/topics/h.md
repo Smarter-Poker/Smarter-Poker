@@ -1,0 +1,125 @@
+# Smarter.Poker feature index: H
+
+[Feature index](../topics.md) · [All guides](../README.md)
+
+[A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · **H** · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md)
+
+115 entries starting with H, plus 508 "How do I" questions on [How do I (A to M)](h-how-do-i-a-m.md) and [How do I (N to Z)](h-how-do-i-n-z.md). For a private table, hand or account, follow the instructions using your own signed-in profile.
+
+- [Hand analyzer](../manual/making-sense-of-hand-analysis-and-solver-results.md#hand-analyzer) · Making sense of hand analysis and solver results
+- [Hand comparison](../manual/making-sense-of-hand-analysis-and-solver-results.md#hand-comparison) · Making sense of hand analysis and solver results
+- [Hand converter](../manual/preflop-and-format-decisions.md#hand-converter) · Preflop and format decisions
+- [Hand detail](../manual/using-club-commander-at-a-live-venue.md#hand-detail) · Using Club Commander at a live venue
+- [Hand history upload](../manual/making-sense-of-hand-analysis-and-solver-results.md#hand-history-upload) · Making sense of hand analysis and solver results
+- [Hand history](../manual/replaying-hands-and-finding-patterns.md#hand-history) · Replaying hands and finding patterns
+- [Hand history](../manual/sessions-records-and-the-dealer-shift.md#hand-history) · Sessions, records and the dealer shift
+- [Hand Lab](../manual/making-sense-of-hand-analysis-and-solver-results.md#hand-lab) · Making sense of hand analysis and solver results
+- [Hand library](../manual/a-readers-map-of-the-learning-library.md#hand-library) · A reader’s map of the learning library
+- [Hand library](../manual/using-club-commander-at-a-live-venue.md#hand-library) · Using Club Commander at a live venue
+- [Hand Math Lab](../manual/mixed-skills-practice-exercises.md#hand-math-lab) · Mixed skills practice exercises
+- [Hand rankings](../manual/a-readers-map-of-the-learning-library.md#hand-rankings) · A reader’s map of the learning library
+- [Hand review](../manual/planning-a-club-night.md#hand-review) · Planning a club night
+- [Heads-Up Duel](../manual/multi-table-tournaments-practice-exercises.md#heads-up-duel) · Multi-table tournaments practice exercises
+- [Heads-up push or fold](../manual/preflop-and-format-decisions.md#heads-up-push-or-fold) · Preflop and format decisions
+- [Head-to-head lobby](../manual/preparing-for-a-tournament-with-other-players.md#head-to-head-lobby) · Preparing for a tournament with other players
+- [Head-to-head trivia](../manual/choosing-a-trivia-challenge.md#head-to-head-trivia) · Choosing a trivia challenge
+- [Help](../manual/getting-oriented-in-world-hub.md#help) · Getting oriented in World Hub
+- [Help](../manual/how-club-members-stay-in-touch.md#help) · How club members stay in touch
+- [Hold’em matchup pages](../manual/choosing-a-reference-chart-or-matchup.md#holdem-matchup-pages) · Choosing a reference chart or matchup
+- [Home game code](../manual/opening-the-right-invitation-or-shared-link.md#home-game-code) · Opening the right invitation or shared link
+- [Home Game Director](../manual/directing-a-home-game.md#home-game-director) · Directing a home game
+- [Home game kit](../manual/directing-a-home-game.md#home-game-kit) · Directing a home game
+- [Home game locations](../manual/finding-and-hosting-a-home-game.md#home-game-locations) · Finding and hosting a home game
+- [Home Games directory](../manual/finding-and-hosting-a-home-game.md#home-games-directory) · Finding and hosting a home game
+- [Home poker games](../manual/player-tools-and-live-room-displays.md#home-poker-games) · Player tools and live room displays
+- [Host dashboard](../manual/finding-and-hosting-a-home-game.md#host-dashboard) · Finding and hosting a home game
+- [Host listing](../manual/finding-and-hosting-a-home-game.md#host-listing) · Finding and hosting a home game
+- [House ads](../manual/publishing-club-information-responsibly.md#house-ads) · Publishing club information responsibly
+- [How are the main pot and side pot built when a short stack is all in for less than the blind?](../features/multi-table-tournaments-practice-exercises/chip-and-chair.md) · Feature article
+- [How big should a three-bet be?](../tools/3bet-calculator.md) · Tool article
+- [How can a club publish a weekly poker reading list?](../articles/media.md) · In depth
+- [How can a correct poker decision lose several times in a row in the Variance Zen game?](../features/mental-game-practice-exercises/variance-zen.md) · Feature article
+- [How can I ask Jarvis a question that another player can check?](../articles/jarvis.md) · In depth
+- [How do antes change the math of stealing the blinds?](../features/multi-table-tournaments-practice-exercises/ante-theft.md) · Feature article
+- [How do club messages work in Poker Arena?](../features/how-club-members-stay-in-touch/club-messages.md) · Feature article
+- [How do club staff carry out a fair play review in Poker Arena?](../features/running-the-membership-desk/fair-play-review.md) · Feature article
+- [How do club staff manage the club inbox in Poker Arena?](../features/how-club-members-stay-in-touch/club-inbox.md) · Feature article
+- [How do club staff review a flagged hand in Poker Arena?](../features/planning-a-club-night/hand-review.md) · Feature article
+- [How do club staff review player reports and hand over between shifts in Poker Arena?](../features/running-the-membership-desk/club-reports.md) · Feature article
+- [How do courses and phases unlock in the Poker Academy?](../features/poker-academy-from-the-first-lesson-to-a-study-group/course-and-phase.md) · Feature article
+- [How do Daily Goals track my training for the day?](../features/building-a-repeatable-training-session/daily-goals.md) · Feature article
+- [How do daily rewards and the World Hub Passport work?](../features/daily-rewards-and-local-poker-plans/daily-rewards.md) · Feature article
+- [How do deep stacks change the number of bets left in a cash game hand?](../features/cash-games-practice-exercises/deep-cash-stacks.md) · Feature article
+- [How do freerolls work on Smarter.Poker, and what do I need to qualify?](../features/following-a-tournament-calendar/freerolls.md) · Feature article
+- [How do payout structures change the value of moving up at a final table?](../features/multi-table-tournaments-practice-exercises/final-table-icm.md) · Feature article
+- [How do poker room comps and dealer tipping work, and how do I track them?](../features/following-a-tournament-calendar/comps-and-tipping.md) · Feature article
+- [How do pot odds change when another player has already called?](../features/cash-games-practice-exercises/multiway-pots.md) · Feature article
+- [How do side pots work when three players are all-in?](../tools/side-pot-calculator.md) · Tool article
+- [How do the blinds rotate when a tournament is three-handed?](../features/multi-table-tournaments-practice-exercises/three-handed-math.md) · Feature article
+- [How do the local practice rankings in the Range Lab work?](../features/memory-charts-and-coaching/memory-leaderboard.md) · Feature article
+- [How do the Memory Games recall drills work?](../features/memory-charts-and-coaching/memory-games.md) · Feature article
+- [How do the stacks in the blinds change a button open?](../features/multi-table-tournaments-practice-exercises/button-opening-math.md) · Feature article
+- [How do the World Hub community leaderboards work?](../features/memory-charts-and-coaching/leaderboards.md) · Feature article
+- [How do Training Streaks work?](../features/building-a-repeatable-training-session/streaks.md) · Feature article
+- [How do Training tournaments work and how do I choose one?](../features/preparing-for-a-tournament-with-other-players/training-tournaments.md) · Feature article
+- [How does a club's Promo Vault work in Poker Arena?](../features/a-first-visit-to-the-rewards-center/promo-vault.md) · Feature article
+- [How does a dealer reconcile a shift with several downs?](../articles/dealer.md) · In depth
+- [How does a live straddle change stack depth and preflop prices?](../features/cash-games-practice-exercises/live-straddles.md) · Feature article
+- [How does a mixed strategy work, and how do I practice mixing?](../features/cash-games-practice-exercises/mixed-strategies.md) · Feature article
+- [How does a poker room claim its existing listing on Poker Near Me?](../features/daily-rewards-and-local-poker-plans/claim-a-venue.md) · Feature article
+- [How does a poker room request print copies of the magazine?](../features/reading-the-magazine-and-weekly-wire/magazine-for-poker-rooms.md) · Feature article
+- [How does a straddle change stack depth?](../tools/straddle-calculator.md) · Tool article
+- [How does bet size change the caller's price and the folds a bluff needs in the Bet Sizing Theory game?](../features/advanced-decisions-practice-exercises/bet-sizing-theory.md) · Feature article
+- [How does blind versus blind play differ from true heads-up play?](../features/cash-games-practice-exercises/blind-versus-blind.md) · Feature article
+- [How does capped rake change the pot I am playing for?](../features/cash-games-practice-exercises/rake-awareness.md) · Feature article
+- [How does Endless mode in Poker Trivia work, and when should I stop?](../features/choosing-a-trivia-challenge/endless-mode.md) · Feature article
+- [How does ICM turn tournament chips into prize equity?](../features/multi-table-tournaments-practice-exercises/icm-fundamentals.md) · Feature article
+- [How does markup work when selling tournament action?](../tools/staking-calculator.md) · Tool article
+- [How does one visible card change the number of combinations in the Suit & Blocker Lab game?](../features/advanced-decisions-practice-exercises/blocker-logic.md) · Feature article
+- [How does position change who acts last after the flop?](../features/cash-games-practice-exercises/position.md) · Feature article
+- [How does push or fold change heads-up?](../tools/heads-up-push-fold-calculator.md) · Tool article
+- [How does seat position affect a big stack applying pressure?](../features/multi-table-tournaments-practice-exercises/big-stack-pressure.md) · Feature article
+- [How does Survival mode in Poker Trivia end a run?](../features/choosing-a-trivia-challenge/survival-mode.md) · Feature article
+- [How does the community leaderboard for training rank players?](../features/reading-progress-without-chasing-a-score/community-leaderboard.md) · Feature article
+- [How does the Daily challenge work, and why does my first answer matter?](../features/building-a-repeatable-training-session/daily-challenge.md) · Feature article
+- [How does the Poker Academy placement test work?](../features/poker-academy-from-the-first-lesson-to-a-study-group/placement-test.md) · Feature article
+- [How does the Smarter Rewards center work?](../features/shopping-rewards-and-membership/smarter-rewards.md) · Feature article
+- [How does the Smarter.Poker practice table work from first hand to results?](../features/building-a-repeatable-training-session/practice-table.md) · Feature article
+- [How does the table waitlist work in Poker Arena?](../features/finding-your-first-table/waitlist.md) · Feature article
+- [How is a progressive knockout bounty split when I eliminate a player?](../features/multi-table-tournaments-practice-exercises/pko-bounty-math.md) · Feature article
+- [How is the Smarter.Poker Marketplace organised?](../features/shopping-rewards-and-membership/marketplace.md) · Feature article
+- [How long can a winning poker player lose?](../tools/variance-calculator.md) · Tool article
+- [How many buy-ins should a bankroll hold?](../tools/bankroll-calculator.md) · Tool article
+- [How many extra chips does a button limp cost three-handed versus heads-up in Button Limps?](../features/spins-and-sit-and-go-practice-exercises/button-limps.md) · Feature article
+- [How many hands do I need before trusting a leak report?](../tools/gto-leak-finder.md) · Tool article
+- [How many orbits can a short tournament stack survive?](../features/multi-table-tournaments-practice-exercises/short-stack-mtt.md) · Feature article
+- [How many orbits can my stack survive?](../tools/m-ratio-calculator.md) · Tool article
+- [How many outs does a wrap have in Omaha?](../tools/plo-outs-calculator.md) · Tool article
+- [How many poker chips do I need for a home game?](../tools/home-game-kit.md) · Tool article
+- [How much equity do I need to call a bet?](../tools/pot-odds-calculator.md) · Tool article
+- [How much is a bounty worth in chips?](../tools/bounty-calculator.md) · Tool article
+- [How much is a card room promotion worth per hour?](../tools/promo-ev-calculator.md) · Tool article
+- [How much is a change in an opponent's fold rate worth in the Exploit Math game?](../features/advanced-decisions-practice-exercises/exploit-math.md) · Feature article
+- [How much is a pot-sized raise in pot-limit Omaha?](../tools/plo-bet-calculator.md) · Tool article
+- [How much rake am I paying per hour?](../tools/rake-calculator.md) · Tool article
+- [How much should I raise after a player limps?](../tools/iso-calculator.md) · Tool article
+- [How often does ace-king beat a pocket pair?](../tools/poker-odds-calculator.md) · Tool article
+- [How often must a bluff catcher be good to call?](../tools/bluff-catching-calculator.md) · Tool article
+- [How should a home tournament split the prize pool?](../tools/payout-calculator.md) · Tool article
+- [How should I read GTO trivia questions and their frequencies?](../features/choosing-a-trivia-challenge/gto-questions.md) · Feature article
+- [How should I read my player statistics in Poker Arena?](../features/replaying-hands-and-finding-patterns/player-statistics.md) · Feature article
+- [How should I read the best cash game poker players list?](../features/a-readers-map-of-the-learning-library/cash-game-players.md) · Feature article
+- [How should I record a series that spans two trips?](../articles/trips.md) · In depth
+- [How should I use the live poker tells guide?](../features/a-readers-map-of-the-learning-library/live-tells.md) · Feature article
+- [How sure can I be of my win rate?](../tools/winrate-confidence-calculator.md) · Tool article
+- [How to cite a poker result or embed a useful example](../publishing.md) · Field guide
+- [How to compare poker hands without memorizing percentages](../matchups.md) · Field guide
+- [How to host a recurring poker night without losing track of seats](../home-games.md) · Field guide
+- [How to read the Smarter HUD and review player statistics](../arena-stats.md) · Field guide
+- [How to review a poker hand after play](../hand-review.md) · Field guide
+- [How to start a private poker club with friends](../poker-arena.md) · Field guide
+- [HUD statistics](../manual/a-readers-map-of-the-learning-library.md#hud-statistics) · A reader’s map of the learning library
+- [HUD support](../manual/checking-changes-and-personal-progress.md#hud-support) · Checking changes and personal progress
+- [Hyper Opens](../manual/spins-and-sit-and-go-practice-exercises.md#hyper-opens) · Spins and sit-and-go practice exercises
+
+[Back to top](../topics.md)
