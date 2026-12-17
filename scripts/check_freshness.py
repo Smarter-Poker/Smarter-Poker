@@ -18,7 +18,7 @@ check_guides.py; a guide that quietly drifts from its screen was not caught by
 anything. This closes that gap. Guides with no mapped source file are listed
 in the report as untracked rather than silently assumed fresh.
 """
-import json, os, subprocess, sys, urllib.request
+import json, os, subprocess, sys, urllib.parse, urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 BASELINE = os.path.join(HERE, "freshness-baseline.json")
@@ -27,17 +27,34 @@ LABEL = "guides-freshness"
 TITLE = "Guides whose screens have changed"
 
 
-def tree(repo):
+def _get(url):
     headers = {"Accept": "application/vnd.github+json", "User-Agent": "guides-freshness"}
     token = os.environ.get("GITHUB_TOKEN")
     if token:
         headers["Authorization"] = f"Bearer {token}"
-    req = urllib.request.Request(f"https://api.github.com/repos/{repo}/git/trees/HEAD?recursive=1", headers=headers)
-    with urllib.request.urlopen(req, timeout=60) as r:
-        data = json.load(r)
-    if data.get("truncated"):
-        raise SystemExit(f"{repo}: tree listing truncated; cannot check freshness reliably")
-    return {e["path"]: e["sha"] for e in data["tree"] if e["type"] == "blob"}
+    with urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=60) as r:
+        return json.load(r)
+
+
+def blobs(repo, paths):
+    """Current blob SHA of each path, read one directory at a time.
+
+    A recursive tree of the whole repository is too large for the Poker Arena
+    repo: GitHub truncates it, and the first run of this check failed on that
+    (2026-12-17). Listing only the directories the guides point at stays far
+    below every limit. A directory listing that hits GitHub's 1,000-entry cap
+    is an error, not a partial answer.
+    """
+    out = {}
+    for directory in sorted({os.path.dirname(p) for p in paths}):
+        quoted = urllib.parse.quote(directory)
+        entries = _get(f"https://api.github.com/repos/{repo}/contents/{quoted}")
+        if len(entries) >= 1000:
+            raise RuntimeError(f"{repo}:{directory} lists 1,000 entries or more; listing may be incomplete")
+        for e in entries:
+            if e.get("type") == "file":
+                out[e["path"]] = e["sha"]
+    return out
 
 
 def main():
@@ -45,7 +62,7 @@ def main():
     trees, unreadable = {}, []
     for repo in sorted({v["repo"] for v in baseline.values()}):
         try:
-            trees[repo] = tree(repo)
+            trees[repo] = blobs(repo, [v["path"] for v in baseline.values() if v["repo"] == repo])
         except Exception as exc:  # an unreadable repo is reported, never read as "fresh"
             unreadable.append(f"{repo}: {exc}")
     changed, missing = [], []
