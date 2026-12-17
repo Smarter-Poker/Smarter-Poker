@@ -5,7 +5,6 @@
 Club Arena appears as Poker Arena on Smarter.Poker. Online tables use play credits and may include AI opponents. Club and union controls depend on your role.
 
 - [Shared hand replay](#shared-hand-replay)
-- [Bonus replay](#bonus-replay)
 - [Hand history](#hand-history)
 - [Play and review](#play-and-review)
 - [Session history](#session-history)
@@ -16,10 +15,6 @@ Club Arena appears as Poker Arena on Smarter.Poker. Online tables use play credi
 ## Shared hand replay
 
 Pause just before the largest bet. Cover the result and write down two plausible hands for each player. Share only the replay intended for that audience. [Read the full article](../features/replaying-hands-and-finding-patterns/shared-hand-replay.md)
-
-## Bonus replay
-
-Record the round and any award shown separately. A replay explains the sequence while the account record answers whether a credit posted.
 
 ## Hand history
 
