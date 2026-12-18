@@ -2,9 +2,9 @@
 
 [Research](../research.md) · [All guides](../README.md) · [A–Z feature index](../topics.md)
 
-The newest edition of the Smarter.Poker live poker room study is 2026-Q4, with data as of December 18, 2026: [Live Poker Rooms in the United States: December 2026 Data Study](live-poker-rooms-2026.md). This page always shows the newest edition's headline figures; each edition keeps its own permanent page.
+The newest edition of the Smarter.Poker live poker room study is 2026-Q4-rehearsal, with data as of December 18, 2026: [Live Poker Rooms in the United States: December 2026 Data Study](live-poker-rooms/2026-q4-rehearsal.md). This page always shows the newest edition's headline figures; each edition keeps its own permanent page.
 
-## Key Findings, 2026-Q4
+## Key Findings, 2026-Q4-rehearsal
 
 - The Smarter.Poker venue directory held 524 active, non-suppressed US poker room records on December 18, 2026, spread across 42 states. Casinos account for 263 (50.2%), poker clubs for 238 (45.4%) and charity rooms for 23 (4.4%).
 - Texas has the most records at 92 (17.6% of the total), and 88 of those are poker clubs. The five largest states (Texas, California, Washington, Nevada and Florida) hold 264 records, or 50.4%.
@@ -17,6 +17,7 @@ The newest edition of the Smarter.Poker live poker room study is 2026-Q4, with d
 
 | Edition | Data date | Rooms | States | Study |
 |---|---|---|---|---|
+| 2026-Q4-rehearsal | December 18, 2026 | 524 | 42 | [Live Poker Rooms in the United States: December 2026 Data Study](live-poker-rooms/2026-q4-rehearsal.md) |
 | 2026-Q4 | December 18, 2026 | 524 | 42 | [Live Poker Rooms in the United States: December 2026 Data Study](live-poker-rooms-2026.md) |
 
 ## Methodology
@@ -32,6 +33,6 @@ Each edition is one snapshot of the public venue directory API at smarter.poker/
 
 ## How to Cite
 
-To quote a figure, cite the dated edition, which never changes: Smarter.Poker (2026). Live Poker Rooms in the United States: December 2026 Data Study. Edition 2026-Q4, data as of December 18, 2026. https://smarter.poker/guides/research/live-poker-rooms-2026
+To quote a figure, cite the dated edition, which never changes: Smarter.Poker (2026). Live Poker Rooms in the United States: December 2026 Data Study. Edition 2026-Q4-rehearsal, data as of December 18, 2026. https://smarter.poker/guides/research/live-poker-rooms/2026-q4-rehearsal
 
 To point readers to the newest release, link this page: https://smarter.poker/guides/research/live-poker-rooms
