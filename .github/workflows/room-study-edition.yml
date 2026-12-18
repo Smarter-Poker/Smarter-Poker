@@ -1,0 +1,141 @@
+name: Live poker room study edition
+
+# Prepares the next edition of the live poker room study and opens a pull
+# request with it. It never merges and never publishes: a person reviews the
+# pull request, and the pages reach smarter.poker only after that merge and the
+# World Hub guide sync (docs/maintaining-the-guides.md).
+#
+# It fails loudly. If the public venue directory cannot be read, or the room
+# count fell by more than 10% since the last edition, the run fails and an
+# issue labelled room-study is opened (or commented on if one is open).
+
+on:
+  schedule:
+    # 15:23 UTC on the 15th of the last month of each quarter.
+    - cron: "23 15 15 3,6,9,12 *"
+  workflow_dispatch:
+    inputs:
+      rehearsal:
+        description: "Rehearsal: build <quarter>-rehearsal and open a draft pull request that must not be merged"
+        type: boolean
+        default: false
+      simulate_failure:
+        description: "Rehearse a failure and the issue it opens"
+        type: choice
+        options: [none, source-unreachable, row-drop]
+        default: none
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+concurrency:
+  group: room-study-edition
+  cancel-in-progress: false
+
+jobs:
+  edition:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      REHEARSAL: ${{ inputs.rehearsal == true && 'true' || 'false' }}
+      SIMULATE: ${{ inputs.simulate_failure || 'none' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch the directory and build the edition
+        id: build
+        run: |
+          args=""
+          if [ "$REHEARSAL" = "true" ] || [ "$SIMULATE" != "none" ]; then args="$args --rehearsal"; fi
+          if [ "$SIMULATE" = "source-unreachable" ]; then args="$args --source https://room-study-rehearsal.invalid/api/poker/venues"; fi
+          if [ "$SIMULATE" = "row-drop" ]; then args="$args --simulate-row-drop"; fi
+          python3 scripts/room_study.py new-edition $args
+
+      - name: Run the same checks a pull request runs
+        if: steps.build.outputs.created == 'true'
+        run: |
+          python3 scripts/check_guides.py
+          python3 scripts/room_study.py check
+          python3 -m unittest discover -s tests
+
+      - name: Say why there is nothing to release
+        if: steps.build.outputs.created != 'true'
+        env:
+          REASON: ${{ steps.build.outputs.reason }}
+        run: echo "No new edition - $REASON" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Open the pull request for review
+        if: steps.build.outputs.created == 'true'
+        env:
+          EDITION: ${{ steps.build.outputs.edition }}
+          PAGE: ${{ steps.build.outputs.page }}
+          ROOMS: ${{ steps.build.outputs.rooms }}
+          PREVIOUS: ${{ steps.build.outputs.previous_rooms }}
+          DATA_DATE: ${{ steps.build.outputs.data_date }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          branch="room-study/$(echo "$EDITION" | tr 'A-Z' 'a-z')-${{ github.run_id }}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$branch"
+          git add guides/research
+          git commit -m "Live poker room study: $EDITION edition (data as of $DATA_DATE)"
+          git push origin "$branch"
+          title="Live poker room study: $EDITION edition"
+          draft=""
+          note="Review the figures, then merge. Nothing is published until this is merged and the World Hub guide sync is run."
+          if [ "$REHEARSAL" = "true" ]; then
+            title="[Rehearsal - do not merge] $title"
+            draft="--draft"
+            note="This is a rehearsal of the release workflow. Do not merge it. Close it and delete the branch."
+          fi
+          {
+            echo "Built by the scheduled workflow from the public venue directory on $DATA_DATE ($RUN_URL)."
+            echo
+            echo "- Edition: $EDITION"
+            echo "- Page: guides/$PAGE"
+            echo "- Rooms in the study: $ROOMS (last edition: $PREVIOUS)"
+            echo "- The structure check, the room study check and the unit tests passed in the workflow run before this was opened."
+            echo
+            echo "$note"
+            echo
+            echo "GitHub does not start pull request checks for a pull request opened by a workflow. To run them here as well, close and reopen this pull request."
+          } > "$RUNNER_TEMP/body.md"
+          gh pr create --base main --head "$branch" --title "$title" --body-file "$RUNNER_TEMP/body.md" $draft
+          gh pr view "$branch" --json url --jq '"Opened " + .url' >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Open an issue when the release could not be prepared
+        if: failure()
+        env:
+          KIND: ${{ steps.build.outputs.failure_kind }}
+          REASON: ${{ steps.build.outputs.failure_reason }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          prefix=""
+          if [ "$REHEARSAL" = "true" ] || [ "$SIMULATE" != "none" ]; then prefix="[Rehearsal] "; fi
+          case "$KIND" in
+            SourceUnreachable) what="the venue directory could not be read" ;;
+            RowCountDrop) what="the room count fell by more than 10%" ;;
+            "") what="the workflow failed before or after the build step" ;;
+            *) what="the data could not support the study" ;;
+          esac
+          title="${prefix}Live poker room study: $what"
+          {
+            echo "The scheduled release of the live poker room study did not produce an edition."
+            echo
+            echo "- What happened: $what"
+            echo "- Detail: ${REASON:-see the run log}"
+            echo "- Run: $RUN_URL"
+            echo
+            echo "No pull request was opened and nothing was published. Fix the cause, then run the workflow again from the Actions tab."
+          } > "$RUNNER_TEMP/issue.md"
+          gh label create room-study --color 1d76db --description "Live poker room study releases" 2>/dev/null || true
+          open=$(gh issue list --label room-study --state open --search "$title in:title" --json number --jq '.[0].number // empty')
+          if [ -n "$open" ]; then
+            gh issue comment "$open" --body-file "$RUNNER_TEMP/issue.md"
+          else
+            gh issue create --title "$title" --label room-study --body-file "$RUNNER_TEMP/issue.md"
+          fi
