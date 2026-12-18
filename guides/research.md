@@ -6,7 +6,8 @@ Use [About](https://smarter.poker/about) for the publisher, check the date and s
 
 ## Original data studies
 
-- [Live Poker Rooms in the United States: December 2026 Data Study](research/live-poker-rooms-2026.md), with its [analysis script and CSV tables](https://github.com/Smarter-Poker/Smarter-Poker/tree/main/guides/research/live-poker-rooms-2026-data)
+- [Live Poker Rooms in the United States: Latest Data Study](research/live-poker-rooms.md), repeated each quarter, with every edition listed
+- [Live Poker Rooms in the United States: December 2026 Data Study](research/live-poker-rooms-2026.md), the 2026-Q4 edition, with its [snapshot and CSV tables](https://github.com/Smarter-Poker/Smarter-Poker/tree/main/guides/research/live-poker-rooms-data/2026-Q4) and the [analysis script](https://github.com/Smarter-Poker/Smarter-Poker/blob/main/scripts/room_study.py)
 
 ## Who prepared the material?
 

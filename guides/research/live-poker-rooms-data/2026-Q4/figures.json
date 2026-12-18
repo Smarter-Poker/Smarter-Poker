@@ -1,0 +1,118 @@
+{
+ "absent_states": [
+  "AL",
+  "AK",
+  "DC",
+  "HI",
+  "ID",
+  "SC",
+  "TN",
+  "UT",
+  "VT"
+ ],
+ "confidence": {
+  "high": 169,
+  "medium": 10,
+  "unverified": 345
+ },
+ "confidence_other": 0,
+ "coverage": {
+  "daily_tournaments": 204,
+  "games_offered": 494,
+  "has_tournaments": 389,
+  "hours_weekday": 353,
+  "hours_weekend": 122,
+  "next_tournament_preview": 93,
+  "poker_tables": 109,
+  "stakes_cash": 475,
+  "state": 524,
+  "venue_type": 524
+ },
+ "daily_guaranteed_pct": 13.4,
+ "daily_listings": 320,
+ "daily_median": 100.0,
+ "daily_overlap": 0,
+ "daily_q1": 60.0,
+ "daily_q3": 160.0,
+ "daily_rooms": 204,
+ "excluded": 5,
+ "games_rooms": 494,
+ "games_unmapped": {
+  "3-Card Poker": 1,
+  "Gin": 1,
+  "Roulette": 1,
+  "Spanish 21": 1,
+  "Tournaments": 1
+ },
+ "hours_247": 181,
+ "hours_247_by_state": [
+  [
+   "CA",
+   38
+  ],
+  [
+   "TX",
+   20
+  ],
+  [
+   "NV",
+   16
+  ],
+  [
+   "WA",
+   16
+  ]
+ ],
+ "hours_missing": 171,
+ "hours_repeated": "10:00am - 2:00am",
+ "hours_repeated_rooms": 122,
+ "hours_repeated_weekend": "10:00am - 4:00am",
+ "hours_repeated_weekend_rooms": 119,
+ "hours_rooms": 353,
+ "max_bb_rooms": 458,
+ "max_bb_three_or_less": 312,
+ "most_games": 6,
+ "multi_game": 161,
+ "only_nlh": 266,
+ "plo_no_nlh": 57,
+ "preview_buyins": 93,
+ "preview_daytime": 54,
+ "preview_evening": 39,
+ "preview_guaranteed": 7,
+ "preview_max": 400,
+ "preview_mean": 101.76,
+ "preview_median": 80.0,
+ "preview_median_guarantee": 3000,
+ "preview_min": 5,
+ "preview_q1": 40.0,
+ "preview_q3": 130.0,
+ "preview_top_game": "NLH",
+ "preview_top_game_events": 93,
+ "previews": 93,
+ "records": 529,
+ "single_states": [
+  "AR",
+  "GA",
+  "ME",
+  "NE",
+  "RI",
+  "WY"
+ ],
+ "stakes_bare_rooms": 371,
+ "stakes_inverted": 1,
+ "stakes_labeled_rooms": 104,
+ "stakes_omaha_rooms": 60,
+ "stakes_plo_in_games_field": 162,
+ "stakes_rooms": 475,
+ "stakes_unread": 4,
+ "states": 42,
+ "top10": 366,
+ "top5": 264,
+ "top_level": "1/2",
+ "top_level_any_game": 419,
+ "top_level_rooms": 407,
+ "tournament_detail_rooms": 297,
+ "tournament_flag": 389,
+ "universe": 524,
+ "verified_dates": 149
+}

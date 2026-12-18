@@ -15,6 +15,10 @@ jobs:
       - uses: actions/checkout@v4
       - name: Links, anchors, index coverage and style
         run: python3 scripts/check_guides.py
+      - name: Room study pages, tables and figures match the analysis script
+        run: python3 scripts/room_study.py check
+      - name: Room study release guards
+        run: python3 -m unittest discover -s tests
   external-links:
     if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
