@@ -11,7 +11,13 @@ The [World Hub](https://smarter.poker/hub) opens on a short carousel. One card l
 - **Training Games, Tools & More** opens the study side: training, the Personal Assistant, poker tools, the Bankroll Manager, the academy and charts, along with Club Commander and Poker Near Me.
 - **Social Media, News & Videos** opens the community side: the social feed, news, the video library and trivia.
 
-Swipe or use the arrows to move between cards, then tap a card to open it. Inside a group, the back control returns you to the first carousel. A **Recently Visited** strip keeps the places you opened last within reach.
+Swipe or use the arrows to move between cards, then tap a card to open it. Inside a group, the back control returns you to the first carousel. A strip below the cards keeps the places you opened last within reach. It reads **Recent And Suggested** until you have opened enough places to fill it.
+
+Beside the search bar, three buttons change how the screen behaves:
+
+- **Carousel View** shows the large swiping cards.
+- **Grid View** shows every card at once.
+- **What's This?** explains a card or header control when you tap it, without opening it. Tap **Done** to finish.
 
 ## Picking a destination by task
 
@@ -21,7 +27,9 @@ Swipe or use the arrows to move between cards, then tap a card to open it. Insid
 | Visit a card room in person | Poker Near Me |
 | Sit at a private online table | Poker Arena |
 
-If you already know the name of a game or tool, open search and type it. The search box reads **Search Hub, Training Games, Tools...** and lists matching hub destinations and training games.
+If you already know the name of a game or tool, tap **Search Smarter.Poker** and type it. On a small phone the bar reads **Search**. Matching destinations and training games are listed as you type, and a small spelling mistake still finds the right place.
+
+**Explore All Features** opens the same list without typing. It groups every destination by category, and it also holds **My Favorites**, short steps under **How Do I**, and **Display And Language** for text size, contrast, motion and language.
 
 ## Choosing which cards appear
 
