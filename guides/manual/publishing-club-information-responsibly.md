@@ -2,7 +2,7 @@
 
 [Manual](README.md) · [All guides](../README.md) · [Open Poker Arena](https://smarter.poker/hub/club-arena)
 
-Club Arena appears as Poker Arena on Smarter.Poker. Online tables use play credits and may include AI opponents. Club and union controls depend on your role.
+Club Arena appears as Poker Arena on Smarter.Poker. Online tables use club play credits with no cash redemption value. Club and union controls depend on your role.
 
 - [Advertising](#advertising)
 - [Marketplace](#marketplace)
@@ -24,7 +24,7 @@ Read who provides an item and what is included. Check whether access applies to 
 
 ## Terms of service
 
-Review eligibility, account responsibilities and how play credits work. The published terms also explain the possible presence of AI opponents. [Open Terms of service](https://smarter.poker/hub/club-arena/legal) [Read the full article](../features/publishing-club-information-responsibly/terms-of-service.md)
+Review eligibility, account responsibilities, fair play standards and how play credits work. [Open Terms of service](https://smarter.poker/hub/club-arena/legal) [Read the full article](../features/publishing-club-information-responsibly/terms-of-service.md)
 
 ## Promotion rules
 

@@ -11,7 +11,7 @@ You want to practice, and World Hub offers both a training library and a route i
 | Play hands at a table with members of a private club | Poker Arena |
 | Work on one decision at a time, alone | The training library |
 
-Poker Arena is where private clubs run their tables. Play there uses play credits and club chips, and tables may include AI opponents. The training library holds individual drills that grade each answer and do not need a club.
+Poker Arena is where private clubs run their tables. Play there uses play credits and club chips across scheduled events and ring games. The training library holds individual drills that grade each answer and do not need a club.
 
 ## The Poker Arena entry page
 

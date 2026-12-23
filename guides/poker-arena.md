@@ -2,7 +2,7 @@
 
 A group that meets every Thursday has two decisions to make before it deals a hand. Will everyone be playing online, or sitting together in one room? And does the group want a standing table or an event that ends with one winner?
 
-For an online club, open [Poker Arena](https://smarter.poker/hub/club-arena). Some menus and older links call it Club Arena. It is the same destination. The games use play chips with no cash value. The [terms](https://smarter.poker/hub/club-arena/legal/tos) explain that games may include AI opponents. For a table at someone's house, use [Home Games](home-games.md) to organize seats and times instead.
+For an online club, open [Poker Arena](https://smarter.poker/hub/club-arena). Some menus and older links call it Club Arena. It is the same destination. The games use play chips with no cash value, and the [terms](https://smarter.poker/hub/club-arena/legal/tos) explain how play credits and club memberships work. For a table at someone's house, use [Home Games](home-games.md) to organize seats and times instead.
 
 ## Join the right group
 

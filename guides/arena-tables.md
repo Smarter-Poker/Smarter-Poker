@@ -1,6 +1,6 @@
 # Choosing a Poker Arena table and reading the action
 
-Open [Poker Arena](https://smarter.poker/hub/club-arena), enter your club and inspect the table information before choosing a seat. A table labelled 1/2 tells you the blinds. It says little about how the next hand will play until you know the variant, stack limits and optional rules. Games use play credits. The [Arena terms](https://smarter.poker/hub/club-arena/legal/tos) explain that tables may include AI opponents.
+Open [Poker Arena](https://smarter.poker/hub/club-arena), enter your club and inspect the table information before choosing a seat. A table labelled 1/2 tells you the blinds. It says little about how the next hand will play until you know the variant, stack limits and optional rules. Games use play credits, and the [Arena terms](https://smarter.poker/hub/club-arena/legal/tos) cover eligibility and account conduct.
 
 ## Four variants that look similar at first
 
