@@ -8,7 +8,7 @@ You want to talk through a hand with a friend from your club, and typing it all 
 
 Open [Messenger and video calls](https://smarter.poker/features/poker-messenger-video-calls). **Open Poker Messenger** opens your conversations, and **View Plain-Text Spec** opens a plain text description.
 
-Under **Core Capabilities & Architecture**, the cards include **FaceTime Video Table Rooms**, **Spatial Audio Voice Chat**, **Direct & Group Poker Messaging**, **Zero App Store Downloads** and **Cross-Device Call Handoff**.
+Under **Core Capabilities & Architecture**, the cards include **Live Video Table Rooms**, **Spatial Audio Voice Chat**, **Direct & Group Poker Messaging**, **Zero App Store Downloads** and **Cross-Device Call Handoff**.
 
 **How It Works** lists three steps:
 
