@@ -18,7 +18,6 @@ The document is organized under headings that include:
 - **Chips Are Club Play Credits**
 - **Promo Play Through**
 - **Fair Play**
-- **AI Opponents**
 - **Content And Conduct**
 - **Termination**
 - **Limitation Of Liability**
@@ -29,7 +28,6 @@ The document is organized under headings that include:
 
 **How play credits work.** The terms state that chips are club play credits. They belong to a club and are used at that club's tables. Diamonds are described separately, as a virtual currency for use inside the platform only.
 
-**AI opponents.** The terms explain that online tables may include AI opponents. Read that section so you know what to expect at a table.
 
 **Fair play.** Players must play fairly, without unauthorized automated tools and without colluding. Breaking these rules can lead to suspension or termination.
 
