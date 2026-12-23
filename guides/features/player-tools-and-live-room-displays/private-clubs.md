@@ -8,13 +8,13 @@ Six friends who used to play at one kitchen table now live in different cities a
 
 Open [Private clubs](https://smarter.poker/features/private-poker-clubs). **Launch Club Arena** opens Poker Arena, and **View Plain-Text Spec** opens a plain text description.
 
-Under **Core Capabilities & Architecture**, the cards include **Custom Ring Games & Tournaments**, **Multi-Club Union Arena**, **FaceTime Video Table Rooms** and **Zero App Store Downloads**.
+Under **Core Capabilities & Architecture**, the cards include **Custom Ring Games & Tournaments**, **Multi-Club Union Arena**, **Live Video Table Rooms** and **Zero App Store Downloads**.
 
 **How It Works** lists three steps:
 
 1. **Create Your Poker Club In Seconds.** Choose a club name and set up ring games or tournaments with your blind levels.
 2. **Invite Members or Join Unions.** Share club invitation links, or connect the club to a union.
-3. **Host Games With Live FaceTime Felt.** Run games with built in video chat and hand history links.
+3. **Host Games With Live Video Felt.** Run games with built in video chat and hand history links.
 
 **Frequently Asked Questions** follows.
 
