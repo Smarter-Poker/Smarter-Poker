@@ -28,9 +28,9 @@ When you equip an avatar the gallery asks **Where To Apply?** with three answers
 
 This lets you keep a real photo for friends and a character at the tables, or the reverse.
 
-## Creating a custom avatar
+## Your saved custom avatars
 
-Tap **Create Custom Avatar** to build one of your own. A finished custom avatar appears at the top of the gallery as **Active Custom Avatar** once equipped. To remove one, use **Delete This Avatar** and confirm.
+Creating a new custom avatar is not available right now. One you already saved appears at the top of the gallery as **Active Custom Avatar** once equipped. To remove one, use **Delete This Avatar** and confirm.
 
 ## Picking an image that survives the circle
 
