@@ -11,7 +11,7 @@ From your own profile tap **Edit Profile**. The same button sits in **Settings**
 ## What you can change
 
 - **Cover Photo**: use **Add Cover Photo** or **Change Cover**, then **Reposition** to slide the image into place.
-- Profile picture: tap the camera badge on the picture. **Build A Custom Avatar** opens the avatar tools.
+- Profile picture: tap the camera badge on the picture.
 - **Location**: **City**, **State** and **Country**.
 - **Contact & Social**: **Email**, **Phone**, **Website** and usernames for **Twitter/X**, **Instagram**, **TikTok** and **Telegram**.
 
