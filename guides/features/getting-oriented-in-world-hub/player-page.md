@@ -34,5 +34,5 @@ When you post about a hand or a finish, link the profile you verified. Naming th
 ## Related reading
 
 - [How do I edit my Smarter.Poker profile and confirm the change?](edit-profile.md)
-- [How do I choose or create an avatar on Smarter.Poker?](avatars.md)
+- [How do I choose an avatar on Smarter.Poker?](avatars.md)
 - [Player page](../../manual/getting-oriented-in-world-hub.md#player-page) in the player and organizer manual

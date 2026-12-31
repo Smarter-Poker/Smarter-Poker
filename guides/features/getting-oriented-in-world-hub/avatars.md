@@ -1,4 +1,4 @@
-# How do I choose or create an avatar on Smarter.Poker?
+# How do I choose an avatar on Smarter.Poker?
 
 [Getting oriented in World Hub](README.md) · [All guides](../../README.md) · [A–Z feature index](../../topics.md)
 

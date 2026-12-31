@@ -32,6 +32,6 @@ The name shown to other players can also be set in **Settings** under **Privacy*
 
 ## Related reading
 
-- [How do I choose or create an avatar on Smarter.Poker?](avatars.md)
+- [How do I choose an avatar on Smarter.Poker?](avatars.md)
 - [Where are the account settings in World Hub and what does each section do?](settings.md)
 - [Edit profile](../../manual/getting-oriented-in-world-hub.md#edit-profile) in the player and organizer manual
