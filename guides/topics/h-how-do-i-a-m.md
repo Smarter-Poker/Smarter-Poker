@@ -90,7 +90,7 @@
 - [How do I choose a training game on Smarter.Poker?](../features/player-tools-and-live-room-displays/training-games.md) · Feature article
 - [How do I choose and follow a poker study roadmap?](../features/a-readers-map-of-the-learning-library/roadmaps.md) · Feature article
 - [How do I choose between betting, checking and calling on the river?](../features/cash-games-practice-exercises/river-decisions.md) · Feature article
-- [How do I choose or create an avatar on Smarter.Poker?](../features/getting-oriented-in-world-hub/avatars.md) · Feature article
+- [How do I choose an avatar on Smarter.Poker?](../features/getting-oriented-in-world-hub/avatars.md) · Feature article
 - [How do I choose the right denominator for an aggression frequency in Aggression Math?](../features/spins-and-sit-and-go-practice-exercises/aggression-math.md) · Feature article
 - [How do I choose which Club Commander updates I receive?](../features/using-club-commander-at-a-live-venue/profile-preferences.md) · Feature article
 - [How do I choose which outlets appear in my Smarter.Poker news feed?](../features/from-the-news-desk-to-a-saved-clip/news-sources.md) · Feature article

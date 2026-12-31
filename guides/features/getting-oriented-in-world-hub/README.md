@@ -10,7 +10,7 @@ One article for each part of [Getting oriented in World Hub](../../manual/gettin
 - [What does my own Smarter.Poker profile look like to other players?](profile.md)
 - [How do I check another player's page before I connect with them?](player-page.md)
 - [How do I edit my Smarter.Poker profile and confirm the change?](edit-profile.md)
-- [How do I choose or create an avatar on Smarter.Poker?](avatars.md)
+- [How do I choose an avatar on Smarter.Poker?](avatars.md)
 - [Where are the account settings in World Hub and what does each section do?](settings.md)
 - [How do I choose which Smarter.Poker notifications reach my phone?](notification-settings.md)
 - [How do I read and manage my notifications in World Hub?](notifications.md)
